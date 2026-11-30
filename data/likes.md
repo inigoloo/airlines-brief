@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-11-30T08:23+00:00
+# Likes del portal (últimos 45 días) · generado 2026-11-30T09:22+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -32,11 +32,12 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 1 ♥ · 2026-11-24 · CUS · Destacada · aiScore 40 · CAPA · Aer Lingus lleva el wifi gratis de Starlink a Europa y prevé 29 aviones de corto radio
 - 1 ♥ · 2026-11-25 · FLT · Destacada · aiScore 70 · Simple Flying · British Airways releva a sus cuatrimotores con 18 Airbus A350-1000 y seis más pendientes
 - 1 ♥ · 2026-11-25 · REG · Destacada · aiScore 60 · Hosteltur · España suministró 152.000 toneladas de SAF en 2025, un 2,59% frente al 2% exigido por la UE
+- 1 ♥ · 2026-11-28 · STR · Destacada · aiScore 56 · Cinco Días (Head Topics) · Plus Ultra busca comprador entre aerolíneas pequeñas como Iberojet para esquivar a Competencia
 
 ## Likes por sección (noticias · likes)
 
+- STR: 34 noticias · 15 likes
 - FIN: 44 noticias · 14 likes
-- STR: 34 noticias · 14 likes
 - NET: 69 noticias · 6 likes
 - FLT: 36 noticias · 3 likes
 - CUS: 18 noticias · 1 likes
@@ -47,7 +48,7 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 158 · 40
+- Destacada: 158 · 41
 - Breve: 134 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
