@@ -17824,23 +17824,90 @@
  },
  {
   "id": "b-heathrow-tasa-aterrizaje-777",
-  "kind": "brief",
-  "title": "Simple Flying analiza cuánto cobra Heathrow a las aerolíneas por aterrizar un Boeing 777",
-  "summary": "El análisis plantea que el número de pasajeros puede pesar más en la tarifa que el propio avión.",
-  "en": {
-   "title": "Simple Flying looks at how much Heathrow charges airlines to land a Boeing 777",
-   "summary": "The analysis argues that passenger numbers may weigh more on the charge than the aircraft itself."
-  },
+  "title": "Heathrow cobra 12.962,40 libras en tasas de pasajeros por un Boeing 777 con 300 viajeros",
+  "category": "APT",
+  "publishedAt": "2026-11-30",
   "source": "Simple Flying",
   "url": "https://simpleflying.com/heres-how-much-london-heathrow-charges-airlines-to-land-a-boeing-777/",
-  "thumb": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795909031894.png",
-  "publishedAt": "2026-11-30",
-  "category": "APT",
-  "aiScore": 40,
-  "iagImpact": "directo",
+  "summary": "Un análisis de Simple Flying con las tarifas de 2026 calcula que un 777-300ER de largo radio con 300 pasajeros paga en Heathrow 12.962,40 libras solo en tasas por pasajero. Con una tasa de NOx ilustrativa, la factura sube a unas 13.472,70 libras.",
+  "body": [
+   {
+    "t": "Simple Flying publicó el 30 de noviembre un análisis, firmado por Antonio Di Trapani, sobre lo que paga una aerolínea por operar un Boeing 777 en Londres-Heathrow según las condiciones de uso y el tarifario de 2026 del aeropuerto. El cálculo sitúa las tasas por pasajero como la principal partida de la factura, por delante de las ligadas al avión.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Cada pasajero de origen que sale de Heathrow paga 49,10 libras si vuela fuera de Europa, 21,36 libras si va a Europa y 13,86 libras en vuelos domésticos; en conexión, las tarifas bajan a 29,46, 12,82 y 6,93 libras. En el ejemplo de un 777-300ER de largo radio con 300 viajeros, 210 de origen y 90 en conexión, la suma es de 10.311 más 2.651,40 libras: 12.962,40 libras.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Las tasas por movimiento se cobran desde 2020 tanto en el despegue como en el aterrizaje y dependen del peso máximo al despegue, de las emisiones de NOx de los motores y del ruido certificado. Para aviones de más de 16 toneladas van de 722,28 libras por movimiento diurno en la categoría de ruido más baja a 43.336,50 libras en la más alta, y se multiplican por cinco u ocho en operaciones no programadas de noche.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Al aterrizar se facturan además 20,09 libras por kilo de NOx y 0,04 libras por kilo de emisiones de carbono. Con una media ilustrativa de 25,4 kilos de NOx, el medio calcula unas 510,30 libras, lo que eleva el total a unas 13.472,70 libras antes de sumar movimientos, carbono, estacionamiento y asistencia a pasajeros con movilidad reducida, que cuesta entre 1,66 y 8,29 libras por pasajero. Los aviones de fuselaje ancho tienen 90 minutos de estacionamiento gratis y después pagan 103,24 libras por cada 15 minutos.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El análisis recuerda que la CAA fijó para 2026 un ingreso máximo medio estimado de 23,71 libras por pasajero en el marco regulatorio H7, frente a las 25,28 libras previstas antes del recurso ante la CMA, y que es un tope medio y no una tasa por viajero. El periodo H7 termina el 31 de diciembre de 2026 y el acuerdo H8 marcará las tasas desde 2027. Según el medio, el consejero delegado de IAG, Luis Gallego, ha advertido de que la tercera pista podría quedarse vacía si las tasas resultan excesivas.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Simple Flying",
+    "url": "https://simpleflying.com/heres-how-much-london-heathrow-charges-airlines-to-land-a-boeing-777/",
+    "date": "2026-11-30"
+   },
+   {
+    "name": "AviNews (avi-go)",
+    "url": "https://avi-go.com/news/articles/5657a6241161453166f614c2262ef6a6",
+    "date": "2026-11-30"
+   }
+  ],
+  "why": "Heathrow es el hub de British Airways: el peso de las tasas por pasajero en el largo radio y el paso al marco regulatorio H8 en 2027 condicionan los costes de IAG en su principal aeropuerto.",
+  "iagImpact": "indirecto",
   "europe": true,
-  "addedAt": "2026-11-30T11:07:51Z",
-  "addedBy": "claude"
+  "aiScore": 50,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/e2e952c6-38a3-48d5-b495-6e9778dcb226.png",
+  "imageId": "b-heathrow-tasa-aterrizaje-777",
+  "photoSource": "Simple Flying (Wikimedia Commons)",
+  "addedAt": "2026-11-30T12:28:35Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "bars",
+   "title": "Tasa por pasajero de origen en Heathrow, 2026 (libras)",
+   "bars": [
+    {
+     "l": "Fuera de Europa",
+     "v": 49.1,
+     "t": "49,10 £"
+    },
+    {
+     "l": "Europa",
+     "v": 21.36,
+     "t": "21,36 £"
+    },
+    {
+     "l": "Doméstico",
+     "v": 13.86,
+     "t": "13,86 £"
+    }
+   ]
+  }
  },
  {
   "id": "b-air-india-delhi-sydney-11-semanales",
@@ -17939,6 +18006,63 @@
      "t": "On 19 October the court approved DIP financing of up to €350m, of which airBaltic used €78.925m to buy eight A220s and seven engines, according to LETA. On 24 November the Latvian government gave provisional approval to a guarantee of up to €175m, which still requires authorisation from parliament and the European Commission. In 2025 the group had revenue of €779.344m, lost €44.337m and carried 5.2 million passengers; the Latvian state owns 88.37% and Lufthansa 10%."
     }
    ]
+  }
+ },
+ {
+  "id": "bankinter-iag-precio-objetivo-6-2",
+  "title": "Bankinter eleva a 6,2 euros el precio objetivo de IAG y reitera su recomendación de compra",
+  "category": "FIN",
+  "publishedAt": "2026-11-30",
+  "source": "Bolsamanía",
+  "url": "https://www.bolsamania.com/noticias/analisis-fundamental/bankinter-sube-precio-objetivo-reitera-compra-iag-multiples-fortalezas--24319678.html",
+  "summary": "Los analistas de Bankinter suben de 5,3 a 6,2 euros por acción su precio objetivo para IAG y mantienen la recomendación de compra. Destacan su demanda sólida, el balance saneado y unas coberturas de combustible que le ahorraron 1.252 millones hasta septiembre.",
+  "body": [
+   {
+    "t": "Bankinter ha elevado su precio objetivo para IAG de 5,3 a 6,2 euros por acción y reitera la recomendación de compra, según publicó Bolsamanía el 30 de noviembre. El medio recoge que, pese a su elevada correlación con la guerra en Irán, los analistas consideran que el grupo «cuenta con múltiples fortalezas»: demanda sólida, rentabilidad sostenida, balance saneado y coberturas de combustible.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Según el informe, las coberturas generaron ganancias de 1.252 millones de euros en los nueve primeros meses de 2026, con lo que el coste de combustible se quedó en 6.400 millones, frente a los 7.652 millones que habría supuesto sin ellas. En el último trimestre, el gasto en combustible subió un 30% interanual, lo que provocó una caída del EBIT del 15,9%.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "En el balance, Bankinter subraya que IAG sigue reduciendo su deuda neta, que baja hasta 4.200 millones de euros desde los 5.948 millones del cierre de 2025, y que la ratio de deuda financiera neta sobre EBITDA pasa de 0,8 a 0,6 veces.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Para el cuarto trimestre de 2026 los analistas prevén un crecimiento elevado de la demanda y señalan que el grupo tiene garantizado el 85% de las reservas del próximo trimestre. También valoran la diversificación de su red, sin exposición a Oriente Medio y muy poca a Asia, y sostienen que una menor tensión geopolítica y la moderación del crudo le beneficiarán de forma significativa.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Bolsamanía",
+    "url": "https://www.bolsamania.com/noticias/analisis-fundamental/bankinter-sube-precio-objetivo-reitera-compra-iag-multiples-fortalezas--24319678.html",
+    "date": "2026-11-30"
+   }
+  ],
+  "why": "La revisión muestra cómo pesan en la valoración bursátil de IAG las coberturas de combustible, la caída de la deuda y la fortaleza de la demanda en un año marcado por el queroseno caro.",
+  "iagImpact": "directo",
+  "europe": true,
+  "aiScore": 50,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/407dc57b-073b-4fe3-a3bc-68cd3a2cb4dc.jpeg",
+  "imageId": "bankinter-iag-precio-objetivo-6-2",
+  "photoSource": "RTÉ",
+  "addedAt": "2026-11-30T12:28:35Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "6,2 €",
+   "label": "nuevo precio objetivo de Bankinter para IAG",
+   "sub": "antes, 5,3 €"
   }
  }
 ]
