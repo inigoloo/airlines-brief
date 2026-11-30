@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-11-27T18:23+00:00
+# Likes del portal (últimos 45 días) · generado 2026-11-30T07:29+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -35,11 +35,11 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Likes por sección (noticias · likes)
 
-- FIN: 43 noticias · 14 likes
-- STR: 33 noticias · 14 likes
+- FIN: 42 noticias · 14 likes
+- STR: 32 noticias · 14 likes
 - NET: 62 noticias · 6 likes
-- FLT: 35 noticias · 3 likes
-- CUS: 19 noticias · 1 likes
+- FLT: 34 noticias · 3 likes
+- CUS: 18 noticias · 1 likes
 - REG: 17 noticias · 1 likes
 - TUR: 8 noticias · 1 likes
 - MRO: 36 noticias · 0 likes
@@ -47,17 +47,13 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 156 · 40
+- Destacada: 152 · 40
 - Breve: 121 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
 
-- 2026-10-13 · FLT · aiScore 70 · Airbus entrega 547 aviones hasta septiembre; Boeing gana el mes en pedidos
 - 2026-10-22 · FIN · aiScore 80 · American logra ingresos récord en el 3T, pero el combustible la lleva a prever pérdidas en 2026
-- 2026-10-15 · CUS · aiScore 78 · Cuatro escenarios para la reserva de vuelos en la era de la IA agéntica
 - 2026-10-19 · FLT · aiScore 87 · Iberia apunta a 150 aviones, con unos 70 de largo radio
-- 2026-10-15 · FIN · aiScore 80 · JP Morgan ve a IAG como la aerolínea europea mejor preparada ante el alza del queroseno
-- 2026-10-14 · STR · aiScore 88 · Lufthansa se impone a Air France-KLM en la privatización de TAP con una oferta por el 44,9%
 - 2026-10-21 · FIN · aiScore 90 · United: ingresos récord en el 3T, pero el combustible recorta el beneficio y la guía del 4T
 - 2026-10-27 · FLT · aiScore 82 · Boeing reduce su pérdida a 116 M$ en el 3T y eleva su cartera a un récord de 745.000 M$
 - 2026-10-28 · FIN · aiScore 72 · Aena gana 1.774,7 millones hasta septiembre (+12,4%) con 257,2 millones de pasajeros en España
@@ -77,3 +73,7 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 2026-11-20 · APT · aiScore 75 · Air Europa recurre ante el Supremo el DORA III de Aena por frenar su crecimiento en Barajas
 - 2026-11-22 · FIN · aiScore 72 · airBaltic avisa al juez de que puede quedarse sin caja en la primera quincena de diciembre
 - 2026-11-21 · APT · aiScore 70 · Aena se dice «sorprendida» por el recurso de Air Europa contra el DORA III y apela al consenso
+- 2026-11-24 · APT · aiScore 74 · Air Europa recurre el DORA III en el Supremo: sus terminales de Barajas limitan sus A350
+- 2026-11-24 · REG · aiScore 74 · Los Comunes preparan un informe muy crítico con la tercera pista de Heathrow, según el FT
+- 2026-11-25 · APT · aiScore 70 · El Supremo admite el recurso de El Prat contra el DORA III y las obras previas a la ampliación
+- 2026-11-26 · FIN · aiScore 72 · El queroseno caro recorta los márgenes de IAG, Ryanair y easyJet y complica los planes de 2027
