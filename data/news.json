@@ -17498,22 +17498,88 @@
  },
  {
   "id": "b-air-europa-madrid-dusseldorf-dos-diarios",
-  "kind": "brief",
-  "title": "Air Europa recupera la ruta Madrid-Düsseldorf con dos vuelos diarios desde el 30 de noviembre",
-  "summary": "La aerolínea refuerza su presencia en Alemania con el enlace entre Madrid y Düsseldorf, que opera con dos frecuencias diarias desde el 30 de noviembre.",
-  "en": {
-   "title": "Air Europa brings back its Madrid-Düsseldorf route with two daily flights from 30 November",
-   "summary": "The airline is strengthening its presence in Germany with the Madrid-Düsseldorf link, which operates two daily frequencies from 30 November."
-  },
-  "source": "Democrata",
-  "url": "https://www.democrata.es/en/economy/air-europa-strengthens-germany-with-a-new-link-madrid-duesseldorf-from-november-30/",
-  "publishedAt": "2026-11-28",
+  "title": "Air Europa estrena Madrid-Düsseldorf con dos vuelos diarios y más de 260.000 plazas al año",
   "category": "NET",
-  "aiScore": 50,
+  "publishedAt": "2026-11-28",
+  "source": "Agenttravel",
+  "url": "https://www.agenttravel.es/noticia-065047_Air-Europa-refuerza-su-red-europea-con-su-nueva-ruta-a-Dusseldorf.html",
+  "summary": "Air Europa inaugura el lunes 30 de noviembre la ruta Madrid-Düsseldorf, con dos frecuencias diarias en cada sentido operadas con Boeing 737. Sumará más de 260.000 asientos y más de 1.400 vuelos al año, y Düsseldorf pasa a ser su tercera ciudad alemana.",
+  "body": [
+   {
+    "t": "Air Europa activa el lunes 30 de noviembre su nueva conexión entre Madrid y Düsseldorf, con dos vuelos diarios en cada sentido. La aerolínea opera la ruta con aviones Boeing 737, como el resto de sus rutas europeas, según informaron Agenttravel el 28 de noviembre y Revista Travel Manager el día del estreno.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Los vuelos salen de Madrid a las 07:05 y a las 15:10, y de Düsseldorf a las 10:45 y a las 18:50. Con este horario, la ruta sumará más de 260.000 asientos y más de 1.400 vuelos al año. Los pasajeros pueden conectar en el hub de Madrid-Barajas con destinos en España, África y América.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Düsseldorf se convierte en la tercera ciudad alemana de la red de Air Europa, junto a Frankfurt y Múnich. Revista Travel Manager destaca que la ciudad es un gran centro de negocios y de ferias, lo que da valor a la ruta para los viajes corporativos y el segmento MICE.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La ruta forma parte de las siete que la aerolínea abre en 2026, año de su 40º aniversario: Oviedo, Sevilla, Ginebra, Johannesburgo y Düsseldorf, a las que se sumarán El Salvador y Barranquilla en diciembre. En agosto, al informar de la nueva ruta, aviation.direct señaló que Iberia y su matriz IAG ya operaban el enlace.",
+    "s": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Agenttravel",
+    "url": "https://www.agenttravel.es/noticia-065047_Air-Europa-refuerza-su-red-europea-con-su-nueva-ruta-a-Dusseldorf.html",
+    "date": "2026-11-28"
+   },
+   {
+    "name": "Revista Travel Manager",
+    "url": "https://revistatravelmanager.com/air-europa-estrena-ruta-entre-madrid-y-dusseldorf/",
+    "date": "2026-11-30"
+   },
+   {
+    "name": "aviation.direct",
+    "url": "https://aviation.direct/air-europa-baut-streckennetz-zwischen-madrid-und-duesseldorf-aus",
+    "date": "2026-08-20"
+   }
+  ],
+  "why": "Air Europa entra en una ruta de negocios que ya opera Iberia desde Madrid y suma plazas a Alemania para alimentar su hub de Barajas: más competencia directa con IAG en el tráfico corporativo y de conexión.",
   "iagImpact": "indirecto",
   "europe": true,
-  "addedAt": "2026-11-30T08:09:22Z",
-  "addedBy": "claude"
+  "aiScore": 50,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/106b6693-6175-4539-8259-6075281db703.jpeg",
+  "imageId": "b-air-europa-madrid-dusseldorf-dos-diarios",
+  "photoSource": "Agenttravel",
+  "addedAt": "2026-11-30T11:29:06Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "route",
+   "title": "Madrid-Düsseldorf, dos vuelos diarios",
+   "badge": "Desde el 30-nov",
+   "points": [
+    {
+     "code": "MAD",
+     "city": "Madrid",
+     "lat": 40.47,
+     "lon": -3.56
+    },
+    {
+     "code": "DUS",
+     "city": "Düsseldorf",
+     "lat": 51.29,
+     "lon": 6.77
+    }
+   ]
+  }
  },
  {
   "id": "b-smartwings-londres-amsterdam-pegasus",
@@ -17693,7 +17759,6 @@
   "publishedAt": "2026-11-29",
   "category": "FIN",
   "aiScore": 62,
-  "promote": true,
   "iagImpact": "indirecto",
   "europe": true,
   "paywall": true,
@@ -17775,5 +17840,67 @@
   "aiScore": 35,
   "addedAt": "2026-11-30T11:07:51Z",
   "addedBy": "claude"
+ },
+ {
+  "id": "airbaltic-consorcio-acmi-lufthansa-18-a220",
+  "title": "Un consorcio europeo quiere quedarse los contratos de airBaltic con Lufthansa y 18 Airbus A220",
+  "category": "STR",
+  "publishedAt": "2026-11-30",
+  "source": "Aviation A2Z",
+  "url": "https://aviationa2z.com/index.php/2026/11/30/european-consortium-eyes-airbaltic-lufthansa-deals-and-18-a220s/",
+  "summary": "Un consorcio de inversores europeos ofreció hacerse con los contratos de wet-lease de airBaltic con Lufthansa y 18 aviones arrendados, según documentos del Chapter 11. Según Octus, crearía la sociedad ACMI Riga y dice que podría proteger hasta 700 empleos.",
+  "body": [
+   {
+    "t": "Un consorcio de inversores europeos de aviación ofreció hacerse con los contratos ACMI (avión, tripulación, mantenimiento y seguro) que airBaltic tiene con Lufthansa y con 18 aviones arrendados. La oferta aparece en una anotación del 6 de octubre en las facturas de honorarios que el bufete Willkie Farr & Gallagher, abogado del comité de acreedores no garantizados, presentó el 24 de noviembre ante el tribunal de Nueva York que lleva el Chapter 11 de la aerolínea letona.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Los documentos no adjuntan la oferta ni revelan quién forma el consorcio, sus condiciones económicas ni si es vinculante. Aviation A2Z, citando a Octus, publica este lunes que el grupo crearía una nueva sociedad, ACMI Riga, que la operación la encabeza el estratega de aviación Oleg Evdokimov con el respaldo de varios inversores europeos y que la propuesta se envió directamente al primer ministro de Letonia. Según esa misma fuente, el consorcio sostiene que podría proteger hasta 700 empleos de airBaltic.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El negocio ACMI generó 157,5 millones de euros en 2025, alrededor del 20% de los ingresos, según Octus. El 9 de noviembre airBaltic anunció un acuerdo de wet-lease a más largo plazo con el Grupo Lufthansa para hasta seis A220-300 en verano y cuatro en invierno, frente a los hasta 21 del acuerdo anterior.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El tribunal aprobó el 19 de octubre una financiación DIP de hasta 350 millones de euros, de la que airBaltic usó 78,925 millones para comprar ocho A220 y siete motores, según LETA. El Gobierno letón aprobó en principio el 24 de noviembre un aval de hasta 175 millones, que necesita la autorización del Parlamento y de la Comisión Europea. En 2025 el grupo facturó 779,344 millones de euros, perdió 44,337 millones y transportó 5,2 millones de pasajeros; el Estado letón posee el 88,37% y Lufthansa, el 10%.",
+    "s": [
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Aviation A2Z",
+    "url": "https://aviationa2z.com/index.php/2026/11/30/european-consortium-eyes-airbaltic-lufthansa-deals-and-18-a220s/",
+    "date": "2026-11-30"
+   },
+   {
+    "name": "BNN (LETA)",
+    "url": "https://bnn-news.com/latvia/european-aviation-investor-consortium-reveals-interest-in-taking-over-airbaltic-s-acmi-contracts-2vgupes",
+    "date": "2026-11-26"
+   }
+  ],
+  "why": "Si airBaltic se trocea, el negocio de wet-lease que da capacidad a Lufthansa cambiaría de manos: otra señal de la ola de quiebras y ventas de activos que concentra el mercado europeo en los grandes grupos.",
+  "europe": true,
+  "aiScore": 62,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/b12e3058-15d6-4ebc-bb0f-70d9d5083258.jpeg",
+  "imageId": "airbaltic-consorcio-acmi-lufthansa-18-a220",
+  "photoSource": "BNN (LETA)",
+  "addedAt": "2026-11-30T11:29:06Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "18",
+   "label": "aviones A220 en la oferta del consorcio",
+   "sub": "más los contratos ACMI con Lufthansa"
+  }
  }
 ]
