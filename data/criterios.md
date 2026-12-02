@@ -16,6 +16,7 @@ Toda noticia que trate de **España** (aerolíneas, aeropuertos, Aena, rutas, re
   - Incidencias operativas puntuales sin impacto duradero ni en la estrategia: averías, colas, retrasos de un día. Ejemplo: «Una avería del tren T4-T4S de Barajas provoca colas».
   - Negocio de empresas españolas fuera de España que no afecta al mercado español ni a IAG: financiación, concesiones o filiales en el extranjero. Ejemplo: «Aena coloca bonos en Brasil para financiar Galeão».
   Sí son Destacada: rutas y capacidad, tasas y regulación (DORA), inversiones y obras de aeropuertos españoles, demanda y reservas, conflictos laborales con impacto, estrategia y resultados.
+  - Tráfico y rutas de los aeropuertos españoles, también los regionales (2-dic-2026): balances de pasajeros, rutas nuevas, aerolíneas que llegan o se van. Son Destacada aunque no sean de las más importantes: van en portada, pero al final, con un aiScore de 45–55. Ejemplo: «El aeropuerto de Bilbao suma 16 nuevas rutas de aerolíneas y alcanza los 6,64 millones de pasajeros» (Hosteltur, 2-dic-2026). No entró ni como Breve y debía ser Destacada. Varias noticias del mismo aeropuerto en pocos días (p. ej. Bilbao–Malta y el balance de rutas) se juntan en una sola.
 
 ## Tienen peso (aiScore de 70 o más, y candidatas claras a Destacada y a la newsletter)
 
