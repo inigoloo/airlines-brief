@@ -60,6 +60,10 @@ def is_ma(t):
     return bool(MA_CO.search(t) and MA_KW.search(t)) and not MA_NOT.search(t)
 
 
+ES_APT = re.compile(r"\b(aeropuertos? (de|del) (Bilbao|Madrid|Barcelona|M[áa]laga|Palma|Valencia|Sevilla|Alicante|Gran Canaria|Tenerife|Ibiza|Menorca|Lanzarote|Fuerteventura|Santiago|Vigo|A Coruña|Asturias|Santander|Zaragoza|Girona|Reus|Murcia|Almer[íi]a|Granada|Jerez|Vitoria|San Sebasti[áa]n|Pamplona|Valladolid|Le[óo]n|Badajoz|Castell[óo]n|Melilla|Ceuta)|Barajas|El Prat|Loiu|Son Sant Joan|Aena|aeropuertos? español(es)?|aeropuertos? de Aena)\b", re.I)
+APT_TRAFFIC = re.compile(r"\b(rutas?|pasajeros|tr[áa]fico|conexi(o|ó)n(es)?|conectividad|vuelos? directos?|frecuencias|destinos|aerol[íi]neas)\b", re.I)
+
+
 def is_results(t):
     """Resultados financieros de IAG, Air Europa, Aena o un competidor directo: siempre arriba."""
     return bool(RESULTS_CO.search(t) and RESULTS_KW.search(t))
@@ -68,6 +72,8 @@ def is_results(t):
 def prio_of(it):
     t = f"{it['title']} {it.get('excerpt', '')}"
     p = sum(w for w, r in PRIO_RULES if r.search(t))
+    if ES_APT.search(t) and APT_TRAFFIC.search(t):
+        p += 2   # tráfico y rutas de aeropuertos españoles: a revisar siempre (Destacada al final de portada, criterios.md)
     if is_results(it["title"]):
         p += 8   # resultados de IAG, Air Europa, Aena o competidores directos (criterios.md)
     if BIG_ES.search(it.get("source", "")):
