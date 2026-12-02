@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-02T10:23+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-02T11:23+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -16,6 +16,7 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 2 ♥ · 2026-11-17 · FIN · Destacada · aiScore 74 · Skift · El fin de los derechos de CO2 gratuitos eleva la factura de carbono de IAG, AF-KLM y Lufthansa
 - 2 ♥ · 2026-11-24 · NET · Destacada · aiScore 55 · Nexotur · Iberia y Air Europa descartan recortar plazas en verano pese a la subida del queroseno
 - 2 ♥ · 2026-11-25 · FIN · Destacada · aiScore 80 · Reuters · easyJet hunde un 89% su beneficio anual por el combustible y no da previsiones por Apollo
+- 2 ♥ · 2026-12-01 · FIN · Destacada · aiScore 70 · Cinco Días · Scope ve a IAG, Lufthansa y AF-KLM más resistentes que las low cost a la crisis del combustible
 - 1 ♥ · 2026-10-20 · STR · Destacada · aiScore 92 · The National (Bloomberg) · Ryanair anticipa la mayor subida de tarifas de la historia en Europa: hasta un 20% en 2027
 - 1 ♥ · 2026-10-28 · NET · Destacada · aiScore 45 · Iberia · Iberia amplía un 20% sus plazas a Andalucía y topa tarifas a 99 euros tras el accidente de Urda
 - 1 ♥ · 2026-11-09 · FLT · Destacada · aiScore 72 · AeroTime · Boeing recortará un 5% de la plantilla de aviones comerciales por el retraso en su producción
@@ -34,24 +35,23 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 1 ♥ · 2026-11-25 · REG · Destacada · aiScore 60 · Hosteltur · España suministró 152.000 toneladas de SAF en 2025, un 2,59% frente al 2% exigido por la UE
 - 1 ♥ · 2026-11-28 · STR · Destacada · aiScore 56 · Cinco Días (Head Topics) · Plus Ultra busca comprador entre aerolíneas pequeñas como Iberojet para esquivar a Competencia
 - 1 ♥ · 2026-12-01 · FIN · Destacada · aiScore 62 · Expansión · JPMorgan elige a IAG como su aerolínea favorita del transporte europeo para 2027
-- 1 ♥ · 2026-12-01 · FIN · Destacada · aiScore 70 · Cinco Días · Scope ve a IAG, Lufthansa y AF-KLM más resistentes que las low cost a la crisis del combustible
 
 ## Likes por sección (noticias · likes)
 
-- FIN: 51 noticias · 16 likes
-- STR: 37 noticias · 15 likes
-- NET: 74 noticias · 6 likes
-- FLT: 37 noticias · 3 likes
-- CUS: 18 noticias · 1 likes
-- REG: 22 noticias · 1 likes
-- TUR: 9 noticias · 1 likes
+- FIN: 52 noticias · 17 likes
+- STR: 39 noticias · 15 likes
+- NET: 77 noticias · 6 likes
+- FLT: 39 noticias · 3 likes
+- CUS: 20 noticias · 1 likes
+- REG: 24 noticias · 1 likes
+- TUR: 11 noticias · 1 likes
 - MRO: 43 noticias · 0 likes
-- APT: 29 noticias · 0 likes
+- APT: 31 noticias · 0 likes
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 173 · 43
-- Breve: 147 · 0
+- Destacada: 181 · 44
+- Breve: 155 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
 
