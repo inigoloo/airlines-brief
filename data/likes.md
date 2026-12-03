@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-03T08:23+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-03T09:23+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -35,12 +35,13 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 1 ♥ · 2026-11-25 · FLT · Destacada · aiScore 70 · Simple Flying · British Airways releva a sus cuatrimotores con 18 Airbus A350-1000 y seis más pendientes
 - 1 ♥ · 2026-11-25 · REG · Destacada · aiScore 60 · Hosteltur · España suministró 152.000 toneladas de SAF en 2025, un 2,59% frente al 2% exigido por la UE
 - 1 ♥ · 2026-11-28 · STR · Destacada · aiScore 56 · Cinco Días (Head Topics) · Plus Ultra busca comprador entre aerolíneas pequeñas como Iberojet para esquivar a Competencia
+- 1 ♥ · 2026-11-30 · NET · Destacada · aiScore 64 · IATA · La demanda aérea mundial cae un 0,3% en octubre y Europa resiste con un 86,9% de ocupación
 
 ## Likes por sección (noticias · likes)
 
 - FIN: 52 noticias · 18 likes
 - STR: 39 noticias · 15 likes
-- NET: 79 noticias · 6 likes
+- NET: 79 noticias · 7 likes
 - FLT: 39 noticias · 3 likes
 - CUS: 20 noticias · 1 likes
 - REG: 24 noticias · 1 likes
@@ -50,7 +51,7 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 185 · 45
+- Destacada: 185 · 46
 - Breve: 153 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
