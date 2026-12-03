@@ -74,6 +74,12 @@ Toda noticia que trate de **España** (aerolíneas, aeropuertos, Aena, rutas, re
 - Si el vigilante detecta algo (resultados, una compra o fusión, o una Breve que debe ser Destacada) y la pasada de Destacadas está prevista en los próximos 30 minutos (11:40 de lunes a viernes; 8:40 los lunes), no lanza la tarea: lo apunta en data/agenda.json, en la lista "paraLaPasada" ({hora, tipo: "nueva"|"convertir", empresa, hecho, titular, medio, url, id}).
 - La tarea de Destacadas, al empezar cualquier pasada, lee "paraLaPasada" de data/agenda.json y trata esas noticias PRIMERO, por delante del resto de candidatas (las de tipo "convertir" se convierten conservando su id, como si lo pidiera el vigilante). No modifica data/agenda.json (la lista la limpia el vigilante en su pasada siguiente); en el resumen dice qué hizo con cada una.
 
+## Búsqueda (e): barrido generalista de la tarea de Destacadas (3-dic-2026)
+- Además de las búsquedas (a)–(d) de su mensaje, la tarea de Destacadas hace SIEMPRE una búsqueda (e), en cada pasada que no sea del vigilante: dos WebSearch generalistas, «noticias aerolíneas <fecha de hoy>» (español) y «airline news <fecha de hoy en inglés>» (inglés), sin limitarse a nuestras fuentes.
+- Solo con lo que devuelve la búsqueda (titular, medio, fecha y fragmento; sin abrir páginas para filtrar), quédate con lo que esté dentro de la ventana, tenga peso según estos criterios y no esté ya en el portal ni en feeds/candidates.txt. Eso se trata como una candidata más (verificar, foto, artículo; o Breve si no llega). Si no aparece nada así, sigue sin más.
+- En el resumen, una línea: «Barrido (e): <qué encontró y qué hizo con ello>» o «Barrido (e): nada nuevo». Si un mismo medio aparece varias veces con noticias que no teníamos, dilo para valorar añadirlo como feed.
+- La tarea de Breves no hace este barrido.
+
 ## Horario de las tareas y segunda pasada del lunes (25-nov-2026)
 - Horario (hora de Madrid). De lunes a viernes: recogida 11:28, Destacadas 11:40, Breves 12:05, traducción 12:35. Los lunes, además, la cadena de la mañana: recogida 8:28, Destacadas 8:40, Breves 9:05, traducción 9:35. Las horas que citen los mensajes de las tareas (9:00, 9:45, 10:13…) quedan sustituidas por estas.
 - Lunes, pasada de las 8:40/9:05: es la del fin de semana (ventana de 72 horas, cupos de lunes, reparto por sábado y domingo).
