@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-03T10:29+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-03T11:23+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -9,6 +9,7 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 4 ♥ · 2026-11-06 · FIN · Destacada · aiScore 90 · Proactive (Yahoo) · IAG gana 1.730 M€ en el 3T, un 16% menos, por el combustible y mantiene su margen del 12%
 - 3 ♥ · 2026-10-27 · STR · Destacada · aiScore 66 · Grupo Iberia · Iberia incorpora a la japonesa ITOCHU como socio minoritario de IAG Engine Tech, su nuevo negocio de motores
 - 3 ♥ · 2026-11-12 · FIN · Destacada · aiScore 72 · AskTraders · Wizz Air gana un 66,6% menos en el semestre por el combustible pese a ingresar un 13,8% más
+- 3 ♥ · 2026-12-01 · FIN · Destacada · aiScore 62 · Expansión · JPMorgan elige a IAG como su aerolínea favorita del transporte europeo para 2027
 - 2 ♥ · 2026-11-02 · STR · Destacada · aiScore 86 · ECO · Portugal firma el 3 de noviembre la venta de hasta el 49,9% de TAP a Lufthansa por 1.201 M€
 - 2 ♥ · 2026-11-09 · FIN · Destacada · aiScore 70 · Raconteur · Las aerolíneas europeas agotan sus coberturas de combustible barato de cara a 2027
 - 2 ♥ · 2026-11-09 · STR · Destacada · aiScore 68 · City AM · Gallego (IAG) avisa de que los mandatos de SAF pueden «matar» la aviación europea
@@ -16,7 +17,6 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 2 ♥ · 2026-11-17 · FIN · Destacada · aiScore 74 · Skift · El fin de los derechos de CO2 gratuitos eleva la factura de carbono de IAG, AF-KLM y Lufthansa
 - 2 ♥ · 2026-11-24 · NET · Destacada · aiScore 55 · Nexotur · Iberia y Air Europa descartan recortar plazas en verano pese a la subida del queroseno
 - 2 ♥ · 2026-11-25 · FIN · Destacada · aiScore 80 · Reuters · easyJet hunde un 89% su beneficio anual por el combustible y no da previsiones por Apollo
-- 2 ♥ · 2026-12-01 · FIN · Destacada · aiScore 62 · Expansión · JPMorgan elige a IAG como su aerolínea favorita del transporte europeo para 2027
 - 2 ♥ · 2026-12-01 · FIN · Destacada · aiScore 70 · Cinco Días · Scope ve a IAG, Lufthansa y AF-KLM más resistentes que las low cost a la crisis del combustible
 - 1 ♥ · 2026-10-20 · STR · Destacada · aiScore 92 · The National (Bloomberg) · Ryanair anticipa la mayor subida de tarifas de la historia en Europa: hasta un 20% en 2027
 - 1 ♥ · 2026-10-28 · NET · Destacada · aiScore 45 · Iberia · Iberia amplía un 20% sus plazas a Andalucía y topa tarifas a 99 euros tras el accidente de Urda
@@ -37,23 +37,25 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 1 ♥ · 2026-11-28 · STR · Destacada · aiScore 56 · Cinco Días (Head Topics) · Plus Ultra busca comprador entre aerolíneas pequeñas como Iberojet para esquivar a Competencia
 - 1 ♥ · 2026-11-30 · NET · Destacada · aiScore 64 · IATA · La demanda aérea mundial cae un 0,3% en octubre y Europa resiste con un 86,9% de ocupación
 - 1 ♥ · 2026-12-02 · STR · Destacada · aiScore 62 · The Irish Times · Aer Lingus negocia con los sindicatos 500 salidas voluntarias antes del 12 de diciembre
+- 1 ♥ · 2026-12-03 · MRO · Destacada · aiScore 40 · AviTrader · IAG Engine Tech ficha a Laïla Nouasri, de Air Canada, para dirigir su estrategia de proveedores
+- 1 ♥ · 2026-12-03 · FLT · Destacada · aiScore 64 · El Español · Air Europa tendrá en propiedad parte de sus A350 y recibe ocho Boeing 737 MAX en 2026
 
 ## Likes por sección (noticias · likes)
 
-- FIN: 52 noticias · 18 likes
-- STR: 39 noticias · 16 likes
-- NET: 79 noticias · 7 likes
-- FLT: 39 noticias · 3 likes
-- CUS: 20 noticias · 1 likes
-- REG: 24 noticias · 1 likes
-- TUR: 11 noticias · 1 likes
-- MRO: 43 noticias · 0 likes
-- APT: 31 noticias · 0 likes
+- FIN: 54 noticias · 19 likes
+- STR: 43 noticias · 16 likes
+- NET: 81 noticias · 7 likes
+- FLT: 40 noticias · 4 likes
+- CUS: 23 noticias · 1 likes
+- MRO: 50 noticias · 1 likes
+- REG: 26 noticias · 1 likes
+- TUR: 13 noticias · 1 likes
+- APT: 33 noticias · 0 likes
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 185 · 47
-- Breve: 153 · 0
+- Destacada: 191 · 50
+- Breve: 172 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
 
