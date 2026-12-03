@@ -390,7 +390,7 @@
    "pendiente": "autorización de la Comisión Europea y cierre de la compra",
    "desde": "2026-11-11",
    "rumores": 0,
-   "ultimaBusqueda": "2026-12-02 18:22"
+   "ultimaBusqueda": "2026-12-03 18:22"
   },
   {
    "tema": "Entrada de Lufthansa en TAP",
@@ -399,7 +399,7 @@
    "pendiente": "autorizaciones y cierre de la compra del 49,9%",
    "desde": "2026-11-02",
    "rumores": 0,
-   "ultimaBusqueda": "2026-12-02 18:22"
+   "ultimaBusqueda": "2026-12-03 18:22"
   },
   {
    "tema": "Futuro de Plus Ultra (venta, cierre o rescate)",
@@ -407,8 +407,8 @@
    "palabras": "Plus Ultra",
    "pendiente": "decisión de la SEPI, posible venta a Iberojet o concurso",
    "desde": "2026-11-23",
-   "rumores": 7,
-   "ultimaBusqueda": "2026-12-03 13:25"
+   "rumores": 9,
+   "ultimaBusqueda": "2026-12-03 18:22"
   },
   {
    "tema": "Air Europa: rescate, Turkish Airlines y procesos judiciales",
@@ -416,8 +416,17 @@
    "palabras": "Air Europa.*(Turkish|rescate|SEPI)|Turkish.*Air Europa",
    "pendiente": "entrada o ampliación de Turkish, devolución del rescate, resoluciones judiciales",
    "desde": "2026-11-01",
+   "rumores": 2,
+   "ultimaBusqueda": "2026-12-03 18:22"
+  },
+  {
+   "tema": "Venta de Volotea (proceso de compradores)",
+   "empresas": "Volotea, Lexaudit, SEPI",
+   "palabras": "Volotea.*(compr|venta|oferta|acreedor|Lexaudit)",
+   "pendiente": "ofertas de compradores, negociación con acreedores y SEPI",
+   "desde": "2026-12-03",
    "rumores": 3,
-   "ultimaBusqueda": "2026-12-03 13:25"
+   "ultimaBusqueda": "2026-12-03 18:22"
   }
  ],
  "urgentesVistos": [
@@ -681,6 +690,13 @@
    "id": "b-turoperadores-reservas-2027",
    "titulo": "Turoperadores: reservas 2027",
    "accion": "conversion-lanzada"
+  },
+  {
+   "fecha": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/wizz-air-maximise-revenues-fuel",
+   "titulo": "Wizz Air acts to maximise revenues amid high fuel costs (no es resultado)",
+   "accion": "no-urgente"
   }
- ]
+ ],
+ "paraLaPasada": []
 }
