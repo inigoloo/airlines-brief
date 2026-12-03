@@ -70,6 +70,10 @@ Toda noticia que trate de **España** (aerolíneas, aeropuertos, Aena, rutas, re
 - Si la tarea de Breves publica una Breve con peso de Destacada (España, IAG o Air Europa con peso de negocio, o cualquier otra con peso), le pone "promote": true. El vigilante, en su pasada horaria siguiente, lanza la tarea de Destacadas para convertirla ese mismo día (conservando el id).
 - La tarea de Destacadas, cuando el vigilante le pide convertir Breves, lo hace aunque no tengan "promote" ni aiScore de 60, salvo las excepciones de la regla general (incidencias de un día, negocio de empresas españolas fuera de España, carga que no sea de IAG Cargo).
 
+## Lista «para la próxima pasada» del vigilante (3-dic-2026)
+- Si el vigilante detecta algo (resultados, una compra o fusión, o una Breve que debe ser Destacada) y la pasada de Destacadas está prevista en los próximos 30 minutos (11:40 de lunes a viernes; 8:40 los lunes), no lanza la tarea: lo apunta en data/agenda.json, en la lista "paraLaPasada" ({hora, tipo: "nueva"|"convertir", empresa, hecho, titular, medio, url, id}).
+- La tarea de Destacadas, al empezar cualquier pasada, lee "paraLaPasada" de data/agenda.json y trata esas noticias PRIMERO, por delante del resto de candidatas (las de tipo "convertir" se convierten conservando su id, como si lo pidiera el vigilante). Al terminar, vacía la lista en el mismo commit (puede modificar data/agenda.json solo para eso) y, en el resumen, dice qué hizo con cada una.
+
 ## Horario de las tareas y segunda pasada del lunes (25-nov-2026)
 - Horario (hora de Madrid). De lunes a viernes: recogida 11:28, Destacadas 11:40, Breves 12:05, traducción 12:35. Los lunes, además, la cadena de la mañana: recogida 8:28, Destacadas 8:40, Breves 9:05, traducción 9:35. Las horas que citen los mensajes de las tareas (9:00, 9:45, 10:13…) quedan sustituidas por estas.
 - Lunes, pasada de las 8:40/9:05: es la del fin de semana (ventana de 72 horas, cupos de lunes, reparto por sábado y domingo).
