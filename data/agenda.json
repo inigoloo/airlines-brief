@@ -407,8 +407,8 @@
    "palabras": "Plus Ultra",
    "pendiente": "decisión de la SEPI, posible venta a Iberojet o concurso",
    "desde": "2026-11-23",
-   "rumores": 4,
-   "ultimaBusqueda": "2026-12-02 13:22"
+   "rumores": 7,
+   "ultimaBusqueda": "2026-12-03 13:25"
   },
   {
    "tema": "Air Europa: rescate, Turkish Airlines y procesos judiciales",
@@ -416,8 +416,8 @@
    "palabras": "Air Europa.*(Turkish|rescate|SEPI)|Turkish.*Air Europa",
    "pendiente": "entrada o ampliación de Turkish, devolución del rescate, resoluciones judiciales",
    "desde": "2026-11-01",
-   "rumores": 5,
-   "ultimaBusqueda": "2026-12-02 18:22"
+   "rumores": 3,
+   "ultimaBusqueda": "2026-12-03 13:25"
   }
  ],
  "urgentesVistos": [
@@ -582,7 +582,8 @@
    "fecha": "2026-12-02",
    "id": "b-ryanair-airbus-flota-lauda",
    "titulo": "Ryanair negocia con Airbus ampliar flota de Lauda (aiScore 62)",
-   "accion": "conversion-lanzada"
+   "accion": "reintento-lanzado",
+   "hora": "2026-12-03T12:25:57Z"
   },
   {
    "fecha": "2026-12-02",
@@ -646,6 +647,13 @@
    "id": "b-volotea-busca-comprador",
    "titulo": "Volotea busca comprador",
    "accion": "conversion-lanzada"
+  },
+  {
+   "fecha": "2026-12-03",
+   "id": "b-ryanair-airbus-flota-lauda",
+   "titulo": "Ryanair negocia con Airbus ampliar la flota de Lauda (reintento de conversión)",
+   "accion": "reintento-lanzado",
+   "hora": "2026-12-03T12:25:57Z"
   }
  ]
 }
