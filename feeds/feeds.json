@@ -285,6 +285,15 @@
    "topic": "aerolineas",
    "google": true,
    "max": 40
+  },
+  {
+   "name": "Google News – competidores (Ryanair, easyJet, Lufthansa, AF-KLM, Wizz)",
+   "url": "https://news.google.com/rss/search?q=Ryanair+OR+easyJet+OR+Lufthansa+OR+%22Air+France-KLM%22+OR+Aravel+OR+%22Wizz+Air%22+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "google": true,
+   "max": 40,
+   "exclude": "\\bshares? (rose|fell|up|down)\\b|stock (price|forecast)|price target|deal of the day|cheap flights?"
   }
  ]
 }

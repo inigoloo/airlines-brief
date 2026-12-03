@@ -64,6 +64,10 @@ ES_APT = re.compile(r"\b(aeropuertos? (de|del) (Bilbao|Madrid|Barcelona|M[áa]la
 APT_TRAFFIC = re.compile(r"\b(rutas?|pasajeros|tr[áa]fico|conexi(o|ó)n(es)?|conectividad|vuelos? directos?|frecuencias|destinos|aerol[íi]neas)\b", re.I)
 
 
+CORP_CO = re.compile(r"\b(IAG|Iberia|British Airways|Vueling|Aer Lingus|LEVEL|Air Europa|Globalia|Ryanair|easyJet|Lufthansa|Air France|KLM|Aravel|Wizz|Volotea|Jet2|TAP)\b", re.I)
+CORP_KW = re.compile(r"\b(cambia de nombre|nuevo nombre|nueva (marca|identidad)|identidad corporativa|rebrand\w*|renames?|new name|corporate (name|identity)|tribunal(es)?|Audiencia Nacional|Supremo|sentencia|juzgado|demanda(s|do)?|ilegal(es)?|court|ruling|lawsuit|legal (challenge|process|action)|Bruselas|Comisi[óo]n Europea|European Commission|\bCNMC\b|\bCMA\b|antitrust|competencia|competition (authority|probe)|propiedad|accionariado|ownership|shareholding|consejero delegado|CEO|presidente|chief executive|dimite|nombra(miento)?|appoint\w*|steps down)\b", re.I)
+
+
 def is_results(t):
     """Resultados financieros de IAG, Air Europa, Aena o un competidor directo: siempre arriba."""
     return bool(RESULTS_CO.search(t) and RESULTS_KW.search(t))
@@ -74,6 +78,8 @@ def prio_of(it):
     p = sum(w for w, r in PRIO_RULES if r.search(t))
     if ES_APT.search(t) and APT_TRAFFIC.search(t):
         p += 2   # tráfico y rutas de aeropuertos españoles: a revisar siempre (Destacada al final de portada, criterios.md)
+    if CORP_CO.search(t) and CORP_KW.search(t):
+        p += 5   # IAG, Air Europa o competidores: identidad corporativa, tribunales, regulación UE, propiedad, dirección (criterios.md)
     if is_results(it["title"]):
         p += 8   # resultados de IAG, Air Europa, Aena o competidores directos (criterios.md)
     if BIG_ES.search(it.get("source", "")):

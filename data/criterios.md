@@ -88,6 +88,7 @@ Las tareas no funcionan sábado ni domingo, así que el lunes tiene que cubrir t
 - No priorices lo más reciente por ser reciente: reparte por días y elige por peso dentro de cada día.
 
 ## Comprobación final obligatoria (antes del commit)
+- NINGUNA CANDIDATA DE AIR EUROPA O IAG SIN MOTIVO (3-dic-2026): antes del commit, lista con Python las candidatas dentro de la ventana que mencionen a Air Europa/Globalia o a IAG y sus aerolíneas (Iberia, Iberia Express, British Airways, Vueling, Aer Lingus, LEVEL, Avios, IAG Cargo) y que no estén en el portal (ni por URL ni por el mismo hecho). Cada una tiene que entrar (Destacada según la regla general; si es menor, al final de portada con aiScore bajo) o quedar fuera por un motivo de estos criterios (promoción, incidencia de un día, duplicado, negocio fuera de España, carga…), que anotas en el resumen. Ejemplo: «Air Europa amplía su red europea con su nueva ruta a Düsseldorf» (2-dic-2026, prioridad 7) se quedó fuera sin motivo y debía entrar.
 
 Antes de hacer commit, repasa UNA POR UNA las noticias que vas a añadir o convertir y compáralas con este archivo:
 - Si alguna es de un tipo que aquí «pesa menos» o «no interesa» (por ejemplo, carga aérea que no sea IAG Cargo), no la publiques como Destacada: déjala como Breve o descártala, y anótalo en el resumen.
