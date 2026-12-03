@@ -1,7 +1,7 @@
 // GET /api/email -> the next edition, ready for Outlook: { issue, sendDate, subject, html, images: [absolute urls], items: [...] }
 // Same selection rules as the "Próxima edición" view of the web (index.html: selection / emailHTML) and tools/brief.py.
 // Used by the weekly script on the editor's computer, which builds an Outlook draft with the images embedded.
-import { json, editions, config, asset, assetExists, readVotes, madridToday, addDays } from "../../cf/lib.js";
+import { json, editions, saveEdition, config, asset, assetExists, readVotes, madridToday, addDays } from "../../cf/lib.js";
 
 const CATS = { FIN: "Finanzas", STR: "Estrategia", CUS: "Cliente", NET: "Red", FLT: "Flota", MRO: "MRO", APT: "Red", REG: "Estrategia", TUR: "Cliente" };
 const MONTHS = ["ENE","FEB","MAR","ABR","MAY","JUN","JUL","AGO","SEP","OCT","NOV","DIC"];
@@ -24,8 +24,10 @@ export async function onRequestGet({ request, env }){
     Object.values(votes || {}).forEach(({ v }) => Object.entries(v || {}).forEach(([nid, val]) => { if(val === 1) t[nid] = (t[nid] || 0) + 1; }));
     const net = n => t[n.id] || 0;
 
-    const sent = new Set(); (eds || []).forEach(e => (e.newsIds || []).forEach(id => sent.add(id)));
     const we = cfg.nextSend || today, ws = addDays(we, -(+cfg.windowDays || 7));
+    // Editions already sent (the one auto-recorded for this same send date doesn't count: regenerating the draft gives the same thing)
+    const past = (eds || []).filter(e => e.forSend !== we), mine = (eds || []).find(e => e.forSend === we);
+    const sent = new Set(); past.forEach(e => (e.newsIds || []).forEach(id => sent.add(id)));
     // Same defaults as the web (index.html state.cfg)
     const X = +cfg.threshold || 2, min = +cfg.minItems || 6, max = +cfg.maxItems || 6;
     // Editor's manual changes for this edition (ignored once the send date changes)
@@ -50,10 +52,16 @@ export async function onRequestGet({ request, env }){
       it.img = (await assetExists(env, request, `/img/email/${n.id}.jpg`)) ? `${base}/img/email/${n.id}.jpg` : `${base}/img/${n.imageId}.jpg`;
     }));
 
-    const issue = String((eds || []).length + 1).padStart(2, "0");
+    const num = mine ? +mine.issue : past.length + 1, issue = String(num).padStart(2, "0");
     const portal = cfg.portalUrl || base;
     const html = emailHTML({ items, issue, date: fmtDate(we), portal, base });
     const images = [`${base}/img/ntt-data.png`, ...items.map(x => x.img).filter(Boolean)];
+    // Generating the Outlook draft = sending it: record the edition automatically (same id if the draft is regenerated).
+    // ?preview=1 only shows it, without recording.
+    if(!new URL(request.url).searchParams.has("preview") && items.length){
+      await saveEdition(env, { id: mine ? mine.id : "issue-" + String(num).padStart(3, "0"), issue: num, sentAt: new Date().toISOString(), forSend: we, auto: true,
+        newsIds: items.map(x => x.n.id), items: items.map(x => ({ id: x.n.id, title: x.n.title, source: x.n.source, origin: x.origin, net: x.net })) });
+    }
     return json({
       issue, sendDate: we, window: { from: ws, to: addDays(we, -1) },
       subject: `The Airlines Brief · Nº ${issue} · ${fmtDate(we)}`,

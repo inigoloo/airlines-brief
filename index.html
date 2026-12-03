@@ -741,7 +741,10 @@ function recencyBoost(n){ const age = Math.round((Date.parse(todayISO()) - Date.
 // Europa un poco, y lo que no toca ni a Europa ni a IAG (Asia, EE. UU., Oriente Medio…) baja (criterio del editor, 25-nov-2026).
 function nearBonus(n){ return n.iagImpact === "directo" ? 15 : n.iagImpact === "indirecto" ? 10 : n.europe ? 6 : -12; }
 function prio(n){ return tier(n)*101 + (n.aiScore||0) + nearBonus(n) + recencyBoost(n); }
-function sentIds(){ const s = new Set(); state.editions.forEach(e => (e.newsIds||[]).forEach(id => s.add(id))); return s; }
+// Editions already sent; the one auto-recorded when the Outlook draft was generated for the current send date doesn't count yet
+function pastEditions(){ return state.editions.filter(e => !e.forSend || e.forSend !== state.cfg.nextSend); }
+function nextIssue(){ const m = state.editions.find(e => e.forSend && e.forSend === state.cfg.nextSend); return m ? +m.issue : pastEditions().length + 1; }
+function sentIds(){ const s = new Set(); pastEditions().forEach(e => (e.newsIds||[]).forEach(id => s.add(id))); return s; }
 // Weekly edition: news published from the previous send day (Monday) to the day before this send (Sunday); same rule as tools/brief.py.
 function windowStart(){
   const send = state.cfg.nextSend || todayISO();
@@ -1209,14 +1212,14 @@ async function queueWrite(){
 
 /* ---------- Board ---------- */
 function renderBoard(){
-  const issue = String(state.editions.length + 1).padStart(2,"0");
+  const issue = String(nextIssue()).padStart(2,"0");
   // Lectores (y clientes) no reciben la newsletter: la cabecera no menciona ediciones
   $("#edline").textContent = "Market Intelligence";
 }
 
 /* ---------- Email ---------- */
 function emailHTML(items){
-  const issue = String(state.editions.length + 1).padStart(2,"0");
+  const issue = String(nextIssue()).padStart(2,"0");
   const date = state.cfg.nextSend ? fmtDate(state.cfg.nextSend) : "";
   const portal = state.cfg.portalUrl || "";
   const badge = (origin, net) => origin === "votes" ? `<span style="display:inline-block;padding:2px 8px;border-radius:3px;background:#E3F3EA;color:#1B7A4B;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;">&#9829; ${net} ${net===1?"voto":"votos"}</span>` : "";
@@ -1307,7 +1310,7 @@ $("#copy").addEventListener("click", () => {
   if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(() => flash($("#e-msg"),"HTML copiado."), fallback); else fallback();
 });
 $("#dl").addEventListener("click", async () => {
-  try{ await downloads.save({filename:`airlines-brief-${String(state.editions.length+1).padStart(2,"0")}.html`, data:$("#htmlout").value}); flash($("#e-msg"),"Archivo guardado"); }
+  try{ await downloads.save({filename:`airlines-brief-${String(nextIssue()).padStart(2,"0")}.html`, data:$("#htmlout").value}); flash($("#e-msg"),"Archivo guardado"); }
   catch(e){ if(e?.code !== "declined" && e?.code !== "cancelled") flash($("#e-msg"),"No se pudo guardar el archivo",true); }
 });
 document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-ov]"); if(b && state.canEdit) setOverride(b.dataset.id, b.dataset.ov); });
@@ -1316,10 +1319,10 @@ $("#mark-no").addEventListener("click", () => { $("#confirmbox").hidden = true; 
 $("#mark-yes").addEventListener("click", async () => {
   $("#confirmbox").hidden = true;
   const s = selection(); if(!s.items.length) return;
-  const issue = state.editions.length + 1; const now = new Date().toISOString();
+  const issue = nextIssue(); const now = new Date().toISOString();
   try{
     await state.db.doc("editions/issue-"+String(issue).padStart(3,"0")).set({
-      issue, sentAt: now, newsIds: s.items.map(x => x.n.id),
+      issue, sentAt: now, forSend: state.cfg.nextSend || "", newsIds: s.items.map(x => x.n.id),
       items: s.items.map(x => ({id:x.n.id, title:x.n.title, source:x.n.source, origin:x.origin, net:x.net}))
     });
     const nd = addDays(state.cfg.nextSend || now.slice(0,10), +state.cfg.cadenceDays || 14);
@@ -1361,7 +1364,7 @@ function renderSources(){
 }
 function renderHistory(){
   const box = $("#history");
-  if(!state.editions.length){ box.innerHTML = `<div class="empty">Todavía no se ha enviado ninguna edición. Cuando marques una como enviada aparecerá aquí.</div>`; return; }
+  if(!state.editions.length){ box.innerHTML = `<div class="empty">Todavía no se ha enviado ninguna edición. Se registran solas al generar el borrador de Outlook.</div>`; return; }
   const eds = [...state.editions].sort((a,b) => (b.issue||0)-(a.issue||0));
   box.innerHTML = `<div class="tablebox"><table><thead><tr><th>Nº</th><th>Fecha</th><th>Noticias</th></tr></thead><tbody>${eds.map(e => `<tr><td class="mono">${String(e.issue).padStart(2,"0")}</td><td class="mono">${fmtDate(e.sentAt)}</td><td>${(e.items||[]).map(i => `${esc(i.title)}${i.origin==="votes" ? ` <span class="why-pill votes">votos</span>` : ""}`).join("<br>")}</td></tr>`).join("")}</tbody></table></div>`;
 }
