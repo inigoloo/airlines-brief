@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-03T13:23+00:00",
+ "generatedAt": "2026-12-03T14:12+00:00",
  "hours": 48,
- "count": 574,
+ "count": 556,
  "feedsOk": 39,
  "feedsTotal": 39,
  "feeds": [
@@ -9,7 +9,7 @@
    "name": "Aviacionline (vía Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Aaviacionline.com+when%3A2d&hl=es&gl=ES&ceid=ES:es",
    "ok": true,
-   "entries": 80,
+   "entries": 82,
    "kept": 25,
    "error": ""
   },
@@ -25,7 +25,7 @@
    "name": "Hosteltur (vía Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Ahosteltur.com+aerol%C3%ADnea+OR+aeropuerto+OR+vuelos+OR+turoperador+when%3A2d&hl=es&gl=ES&ceid=ES:es",
    "ok": true,
-   "entries": 94,
+   "entries": 92,
    "kept": 25,
    "error": ""
   },
@@ -41,15 +41,15 @@
    "name": "Tourinews (vía Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Atourinews.es+when%3A2d&hl=es&gl=ES&ceid=ES:es",
    "ok": true,
-   "entries": 13,
-   "kept": 12,
+   "entries": 17,
+   "kept": 15,
    "error": ""
   },
   {
    "name": "Airline92 (vía Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Aairline92.com+when%3A2d&hl=es&gl=ES&ceid=ES:es",
    "ok": true,
-   "entries": 10,
+   "entries": 11,
    "kept": 10,
    "error": ""
   },
@@ -57,15 +57,15 @@
    "name": "Aviación Digital (vía Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Aaviaciondigital.com+when%3A2d&hl=es&gl=ES&ceid=ES:es",
    "ok": true,
-   "entries": 14,
-   "kept": 11,
+   "entries": 15,
+   "kept": 12,
    "error": ""
   },
   {
    "name": "A21 (vía Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Aa21.com.mx+when%3A2d&hl=es-419&gl=MX&ceid=MX:es",
    "ok": true,
-   "entries": 38,
+   "entries": 34,
    "kept": 25,
    "error": ""
   },
@@ -122,7 +122,7 @@
    "url": "https://www.aerotime.aero/feed",
    "ok": true,
    "entries": 100,
-   "kept": 25,
+   "kept": 26,
    "error": ""
   },
   {
@@ -153,7 +153,7 @@
    "name": "View from the Wing (vía Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Aviewfromthewing.com+when%3A2d&hl=en&gl=US&ceid=US:en",
    "ok": true,
-   "entries": 29,
+   "entries": 28,
    "kept": 25,
    "error": ""
   },
@@ -177,15 +177,15 @@
    "name": "PhocusWire (vía Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Aphocuswire.com+airline+when%3A3d&hl=en&gl=US&ceid=US:en",
    "ok": true,
-   "entries": 14,
-   "kept": 9,
+   "entries": 15,
+   "kept": 10,
    "error": ""
   },
   {
    "name": "Airways Magazine (vía Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Aairwaysmag.com+when%3A2d&hl=en&gl=US&ceid=US:en",
    "ok": true,
-   "entries": 7,
+   "entries": 8,
    "kept": 5,
    "error": ""
   },
@@ -209,7 +209,7 @@
    "name": "Gulf News (vía Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Agulfnews.com+aviation+OR+airline+when%3A2d&hl=en&gl=AE&ceid=AE:en",
    "ok": true,
-   "entries": 100,
+   "entries": 49,
    "kept": 25,
    "error": ""
   },
@@ -241,7 +241,7 @@
    "name": "Aviation Week – Air Transport (vía Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Aaviationweek.com+airline+OR+airlines+when%3A2d&hl=en&gl=US&ceid=US:en",
    "ok": true,
-   "entries": 99,
+   "entries": 100,
    "kept": 25,
    "error": ""
   },
@@ -257,7 +257,7 @@
    "name": "International Airport Review (vía Google News)",
    "url": "https://news.google.com/rss/search?q=site%3Ainternationalairportreview.com+when%3A3d&hl=en&gl=GB&ceid=GB:en",
    "ok": true,
-   "entries": 15,
+   "entries": 14,
    "kept": 8,
    "error": ""
   },
@@ -273,7 +273,7 @@
    "name": "Google News – Air Europa",
    "url": "https://news.google.com/rss/search?q=%22Air+Europa%22+when:2d&hl=es&gl=ES&ceid=ES:es",
    "ok": true,
-   "entries": 30,
+   "entries": 31,
    "kept": 24,
    "error": ""
   },
@@ -281,44 +281,277 @@
    "name": "Google News – Iberia / Vueling / IAG",
    "url": "https://news.google.com/rss/search?q=Iberia+OR+Vueling+OR+%22IAG%22+aerol%C3%ADnea+when:2d&hl=es&gl=ES&ceid=ES:es",
    "ok": true,
-   "entries": 24,
-   "kept": 14,
+   "entries": 23,
+   "kept": 13,
    "error": ""
   },
   {
    "name": "Google News – British Airways / Aer Lingus / IAG",
    "url": "https://news.google.com/rss/search?q=%22British+Airways%22+OR+%22Aer+Lingus%22+OR+%22International+Airlines+Group%22+when:2d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "entries": 81,
-   "kept": 34,
+   "entries": 69,
+   "kept": 30,
    "error": ""
   },
   {
    "name": "Google News – Aena / aeropuertos España",
    "url": "https://news.google.com/rss/search?q=Aena+OR+Barajas+OR+%22El+Prat%22+aeropuerto+when:2d&hl=es&gl=ES&ceid=ES:es",
    "ok": true,
-   "entries": 31,
-   "kept": 23,
+   "entries": 33,
+   "kept": 24,
    "error": ""
   },
   {
    "name": "Google News – MRO / engines",
    "url": "https://news.google.com/rss/search?q=%28%22aircraft+maintenance%22+OR+%22engine+shop%22+OR+%22MRO%22+OR+%22Lufthansa+Technik%22+OR+%22Iberia+Maintenance%22+OR+%22AFI+KLM+E%26M%22%29+%28aviation+OR+airline+OR+aircraft%29+when%3A2d&hl=en&gl=US&ceid=US:en",
    "ok": true,
-   "entries": 56,
-   "kept": 38,
+   "entries": 28,
+   "kept": 18,
    "error": ""
   },
   {
    "name": "Google News – aerolíneas España",
    "url": "https://news.google.com/rss/search?q=aerol%C3%ADnea+OR+aerol%C3%ADneas+when:1d&hl=es&gl=ES&ceid=ES:es",
    "ok": true,
-   "entries": 99,
+   "entries": 93,
    "kept": 40,
    "error": ""
   }
  ],
  "items": [
+  {
+   "title": "Cataluña pierde turistas mientras se disparan en Madrid y Levante",
+   "source": "Preferente",
+   "url": "https://www.preferente.com/noticias-de-hoteles/cataluna-pierde-turistas-mientras-se-disparan-en-madrid-y-levante-353410.html",
+   "published": "2026-12-03T14:10+00:00",
+   "excerpt": "España está a las puertas de superar por primera vez los 100 millones de turistas internacionales en un año. Según datos del INE, recibió 89,97 millones de visitantes extranjeros entre enero y octubre, un 4,9% más que en el mismo periodo de 2025, por lo que solo necesitaría…",
+   "feed": "Preferente",
+   "lang": "ES",
+   "topic": "aerolineas",
+   "viaGoogle": false,
+   "image": "https://www.preferente.com/wp-content/uploads/2026/05/turistas-barcelona.png",
+   "id": "c001",
+   "prio": 3
+  },
+  {
+   "title": "Brasil prepara un crédito de USD 500 millones para ayudar a sus aerolíneas en 2027",
+   "source": "Aviacionline",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNLUowSHJNLThnejlKYW1pOWhIM3VURE9RM0EwUjJPUFVSUG1mUnExSDU2MTBtTjNJNTR2TF9YV0gtTHRfTFpVSndIV1ZWajZjYnh1Tlp5UjBHNWFuYUZ6QWM2M2NoQ09VYWVqcVpjTXZTckNvLVBkUGhjN2hhOUt3c1N0WXkzazhTQjZQOTV2N2o1SzF0eHRUMmlMVERJb1JOUXpsYm9vSEprSlpVSzZkNktWSzhlWG1kWVdOcjdDRHY0TXVDaXRIamcwQ3o1N0l0eTlOMWVnekkzcjQtMnNkZFBSMVZUdkN5dEVMdDZ1YU1tQVN4WmhqSVJfM2haRnFaOWt6dGFyWlFZR0g5RDJHbE93dGdZbEgzMEhfbEdXX1VLcDQ?oc=5",
+   "published": "2026-12-03T14:02+00:00",
+   "excerpt": "",
+   "feed": "Google News – aerolíneas España",
+   "lang": "ES",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c002",
+   "prio": 2
+  },
+  {
+   "title": "Boeing Admitted The Flight 1282 Jet Was 'Not Reasonably Safe In Construction' & Is Still Fighting Punitive Damages",
+   "source": "Simple Flying",
+   "url": "https://simpleflying.com/boeing-admit-flight-1282-jet-not-reasonably-safe-construction-still-fighting-punitive-damages/",
+   "published": "2026-12-03T14:01+00:00",
+   "excerpt": "Boeing is still dealing with the fallout from the AS1282 accident almost three years later.",
+   "feed": "Simple Flying",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": false,
+   "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795436465842.jpg",
+   "id": "c003",
+   "prio": 0
+  },
+  {
+   "title": "Volotea pierde a tres miembros de su consejo de administración en plena reestructuración financiera",
+   "source": "Aviación Digital",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSDg3V002LWY5U1RUVlNIUkVEdVhKQUhqVWFQRWZZd0FtWG9hS2ZWR0FfdlhTbWhpQzBhdEtUVTZuNURvQnZpQXNhSTh2djh0TVZYeHVfOFdMTEdWcmdLdWRDQzRZcHp6UjdweXNTcUJBRkpmU3phR2tyeUdQRU5tSXFmby1RMnYwOXp5bHo4MzB3dDg?oc=5",
+   "published": "2026-12-03T14:00+00:00",
+   "excerpt": "",
+   "feed": "Aviación Digital (vía Google News)",
+   "lang": "ES",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c004",
+   "prio": 10,
+   "urgent": "resultados"
+  },
+  {
+   "title": "Delta Adds New Route to Asia",
+   "source": "AirlineGeeks",
+   "url": "https://airlinegeeks.com/2026/12/03/delta-adds-new-route-to-asia-2/",
+   "published": "2026-12-03T13:55+00:00",
+   "excerpt": "Flights will start in Q4 2027.",
+   "feed": "AirlineGeeks",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": false,
+   "image": "",
+   "id": "c005",
+   "prio": 0
+  },
+  {
+   "title": "Trip.com Group keeps AI details light as revenue grows 5% in Q3",
+   "source": "PhocusWire",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0aVRmWkxSQWNxeThoYi1YNEJxMVgyaUpGTDBCWnJsdUJBVWNJaUh0SHRMRFdDLUczdDdjVVFhdXRzeDVCODFNUmdyc1JDS3prVHFuanljVlVGNktSLWJpeFpRZTluSVJxak83ZUgtc24?oc=5",
+   "published": "2026-12-03T13:55+00:00",
+   "excerpt": "",
+   "feed": "PhocusWire (vía Google News)",
+   "lang": "EN",
+   "topic": "turismo",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c006",
+   "prio": 2
+  },
+  {
+   "title": "Convocada una huelga en los controles de seguridad del aeropuerto de Barcelona - El Prat durante el puente de la Purísima y Navidad",
+   "source": "El Periódico",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORWt6aEFZbTNxazNzWlhLQ2dlU1hHVTh4Rl90Vl9CRklVMW1ZTzhDNVJlWU1HNjJnNFBpTXJnbEdCWDdGLWVzY0VEbXdJQWEtajN6dzVabjBRQUg4bGNuQS13anp5UWNIRlZ5U1pFRnllLWlBV0t1Y3VpbkNGNE01dUpiSmlldmFaT1hfSm0xbUdWNFY4eGFGTFdSTHhHOGxRb29tNjlpelA2ZzNfbGRJdEVIbG9CaG5HenNzVDZVYWlPcG14b0toaEM2OW52MkhYdzBBSjlB0gHWAUFVX3lxTE9femNTZW84UDh0ZGtmaWhDNkxNMF83M3BKLXlZRXVIUmJ4NG5ncmtCb2lldWdDM0ZURmtOZVJuTk11dTRvNndENW01OS14QW8tbFhmQjFyS0JFNlMtQkhOVWRYaW4wc0dLZkk4c0RYcjB5R192RG53VEZGdDJMVXJ3aGR5bGRwY3RVTmlTYkNsOHRiREIzUDk3dGpCQVdNU1NQMlAxdF9TbTBQZHR1WnMzRFctQkt1SnFRRWZxajZqdGlpV05NWkRwUXJ5VWxfbWhONzdId0E?oc=5",
+   "published": "2026-12-03T13:48+00:00",
+   "excerpt": "",
+   "feed": "Google News – Aena / aeropuertos España",
+   "lang": "ES",
+   "topic": "aeropuertos",
+   "viaGoogle": true,
+   "image": "",
+   "alsoIn": [
+    "La Ciutat",
+    "Crónica Global"
+   ],
+   "id": "c007",
+   "prio": 5
+  },
+  {
+   "title": "Pudo acabar en tragedia: un avión realiza un ‘tail strike’ durante un despegue en el Aeropuerto de Barajas...",
+   "source": "OkDiario",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeXoxUHZ2eDd6SGljOUtyeEtQczNrR3FRV2htREFyVjN0SkJVUGdPUmN4UU5jM05aeTl6Qm5aRnZEWGFSVHlxZ3c5bVgtUDh4azBVa3JZTkZ5bV9aeGlGYlZtWjJHSkRnbUJ0akNGMGtWaTRVbDdTMl9wTWU5TmpET3BEeU1rXzNUREtWOVlXMTF2ZUdOQnhiTWZURS1zaUFSZnRIWmoydF9nRmY2eUNKR1BDbldiZjNua1FMVNIBwgFBVV95cUxPY0t3Nnp1NGNPc2VuWHByWlpXMFZfc20yU2JzZDVEZDYzdmswU2x5NFd4SGd5dlNCajh0QmlQS3loSlItaWdXT2dDQmNaZXNZUmttZXJSY3NJTXdXdlA3SGJfX0tIZmFjZUVFMGZSQ2VEWnluQmpsQjc5TG9mOHpvVW9Jb25ZVGpYOXBybU9aMURjRHF2UHRkV0IxR3M1NDEzNlZKX0U0YnRjTnM0WGJnb0R2cjFIZDJrY0lUQk5NS0RIZw?oc=5",
+   "published": "2026-12-03T13:47+00:00",
+   "excerpt": "",
+   "feed": "Google News – Aena / aeropuertos España",
+   "lang": "ES",
+   "topic": "aeropuertos",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c008",
+   "prio": 3
+  },
+  {
+   "title": "5 Things Business Class Passengers Do Onboard That Economy Passengers Don't Even Know About",
+   "source": "Simple Flying",
+   "url": "https://simpleflying.com/5-things-business-class-passengers-do-onboard-economy-passengers-dont-even-know-about/",
+   "published": "2026-12-03T13:45+00:00",
+   "excerpt": "A closer look at the added features and the service that business class passengers can expect.",
+   "feed": "Simple Flying",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": false,
+   "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/economy-passengers.jpg",
+   "id": "c009",
+   "prio": 0
+  },
+  {
+   "title": "Las VTC tradicionales convocan cuatro días de protestas en Barcelona",
+   "source": "Hosteltur",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYVRESVFwSkhfTFJ3NkZ2eEN4dVdNc21TZWtIaTB3RFJfQUlzSVhpajd5aHRtd2JCMzFPaldIVXpzeV9ISDNoLU1fSGtqZGJKZlNoVlNucm5YTE9mNU02bDQzOXhTaWZMVnlxZ2o2YkV5dDlneWl4WTY1ZXBhMHRDRURnS3RMenJLTmxJMXVtWUZqT244ZWhWeEh0QjBIV0tHSmZKMGo4aWhCUQ?oc=5",
+   "published": "2026-12-03T13:44+00:00",
+   "excerpt": "",
+   "feed": "Hosteltur (vía Google News)",
+   "lang": "ES",
+   "topic": "turismo",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c010",
+   "prio": 3
+  },
+  {
+   "title": "US Air Force sends first B-52 to Boeing for long-awaited engine upgrade",
+   "source": "AeroTime",
+   "url": "https://www.aerotime.aero/articles/b-52-boeing-b-52j-engine-upgrade",
+   "published": "2026-12-03T13:41+00:00",
+   "excerpt": "The first of two US Air Force B-52H Stratofortress bombers earmarked for conversion into the B-52J configuration arrived… The post US Air Force sends first B-52 to Boeing for long-awaited engine upgrade appeared first on AeroTime .",
+   "feed": "AeroTime",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": false,
+   "image": "https://www.aerotime.aero/images/F130-engines-of-a-B-52-at-Rolls-Royce-outdoor-test-facility-e1677754105970-1024x684.jpg",
+   "id": "c011",
+   "prio": 2
+  },
+  {
+   "title": "Una bañera, una confusión telefónica y un voto de confianza: así se gestó el largo idilio de Buffett con Bank of America",
+   "source": "El Economista",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNM182LXZaM2kweFRnMVJwZWdUZEdPUm1QQk9BNGxHYTctejFpalktS3lRemtoVkZ4bklFb24wNnJvOUE4dHg3N2hHaWtRTTd3REpQdXZmQUhVRXJnc24xaFZ3WGcxc3NOTmNiUkdIT2d2d09yMnI5cGM2ZXFySEpuUnVzY1AwY2REc1c3MDFOSnBrTXNBY1Q2bGZXZktHd0U4RVl1UWdrUm5JNkUzcDNxTHdVd09rY1RCYmJ0WldmTk84QkFaNUZkcnZ6LTJLQWxYT2NfXzNWdU9WUFRHMFhUXzVXZzFrU2ZvSi1ObTVTRmRBMWhpTnFqSThmNXhJdEQ0aFg1VVZIeDRUc3pLTmR6VTlmUkQ3aGo3SklHb0IwdURvTGPSAY4CQVVfeXFMUHdJbDdjQTk2bVB5SzRmWDBZOGlUbmtudS1waUh6VmlGSHFMS0Y1MjAyTEtaSHc0M0N5aXFhWEdpbjhtZndwenJDUmdPQlFDUm1Wam1IcWZIMFp5dFpBMGhha3h1a0tKMnQ4SXdqbHE5WEk2eGNVdTRWOUdYZTU5SlZSWGJJbUxpb2hWTUJlLTk1UXpIWnVBNmNoLWp4Y1J4UkNneHlHRmpBWWVRRURLeDFfQUNZOUtFY2RlOGd4aV9HMDdkZkNKSjZtdmdmdG5nQm9uUkFEOU9VQ3Q2Uzc4Yi1pVno3bmsyLVlFQWxFanFPZzRRQmV0WWFfWHppWHFQTVRqa2hHLURIM1hfbW5n?oc=5",
+   "published": "2026-12-03T13:40+00:00",
+   "excerpt": "",
+   "feed": "elEconomista (vía Google News)",
+   "lang": "ES",
+   "topic": "general",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c012",
+   "prio": 3
+  },
+  {
+   "title": "Delta to Launch New Seattle-Singapore Flights in Q4 2027",
+   "source": "Aviation A2Z",
+   "url": "https://aviationa2z.com/index.php/2026/12/03/delta-to-launch-new-seattle-singapore-flights-in-q4-2027/",
+   "published": "2026-12-03T13:38+00:00",
+   "excerpt": "Delta will launch daily Seattle-Singapore flights in Q4 2027 on A350-900s, with four cabin options for global travelers. The post Delta to Launch New Seattle-Singapore Flights in Q4 2027 appeared first on Aviation A2Z .",
+   "feed": "Aviation A2Z",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": false,
+   "image": "https://aviationa2z.com/wp-content/uploads/2024/05/fze5h073-1024x576.png",
+   "alsoIn": [
+    "Airways Magazine",
+    "Aviation Week"
+   ],
+   "id": "c013",
+   "prio": 2
+  },
+  {
+   "title": "A United Airlines Return To Hub It 'De-Hubbed' Over A Decade Ago...",
+   "source": "Simple Flying",
+   "url": "https://simpleflying.com/video/a-united-airlines-return-to-hub-it-de-hubbed-over-a-decade-ago/",
+   "published": "2026-12-03T13:33+00:00",
+   "excerpt": "United Airlines has buoyed its presence at Cleveland Hopkins International Airport recently. Several route additions this year have helped expand the US-based legacy carrier’s footprint in Northern Ohio to its largest in over a decade. They have also left locals with ample…",
+   "feed": "Simple Flying",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": false,
+   "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/united-hub-cleveland.jpg",
+   "id": "c014",
+   "prio": 0
+  },
+  {
+   "title": "China takes a step towards its first commercial space station with dual spacecraft launch",
+   "source": "Aerospace Global News",
+   "url": "https://aerospaceglobalnews.com/news/china-azspace-commercial-space-station-prototype/",
+   "published": "2026-12-03T13:22+00:00",
+   "excerpt": "Unlike conventional space stations, AZSPACE’s orbital laboratory is designed to operate without astronauts, offering commercial customers access to microgravity research and the ability to recover experimental samples. The post China takes a step towards its first commercial…",
+   "feed": "Aerospace Global News",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": false,
+   "image": "https://aerospaceglobalnews.com/wp-content/uploads/2026/12/HTGVsYVaIAAkI3G-1024x585.jpg",
+   "id": "c015",
+   "prio": 0
+  },
+  {
+   "title": "Volaris inauguró vuelos desde Guatemala hacia Orlando y Guadalajara",
+   "source": "Aviacionline",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQelJrS0FYTExNV0o3T2dFOGFLTkltRFJEemNVVEZWdjNtVVpsaWV6R01iQkZ3ODY5MEZoNl96Z2dySnN6MC1sZWN0bkVHSlFVNGttTlBJQUVyVUFlSjdMYk4yaFp4WjNnaDNPRl9mcVVXSE1zWmhPX3B3VXlRR09Td3NxZm15elo2UTFwaUt0bmFhMVBMQndFSFpxYkJOV1BUS2NMLUxMMGVDcTA1Y3ptWUZnOU8yRzhzenRtUWZ5dDMwLWR4NzViM2VOUVJ3dTJUOGYwRHpWOUxZYmNIVkZ3bk5MNnJmSmxEbXRrNzRqVkRfNmt0OEN6Z3Nkb2VibWRVN29lYUEwWlgyUjU1S1EtM2VrTUxQMjZPclhVd3gyX0tXRjJfRmVZSldHMGxEQkVqT1BFX2p3?oc=5",
+   "published": "2026-12-03T13:19+00:00",
+   "excerpt": "",
+   "feed": "Aviacionline (vía Google News)",
+   "lang": "ES",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c016",
+   "prio": 0
+  },
   {
    "title": "Iberia, Vueling y Volotea, entre las 50 mejores aerolíneas del mundo, según el ranking anual de AirHelp",
    "source": "Diario Estrategia",
@@ -333,7 +566,7 @@
    "alsoIn": [
     "Demócrata"
    ],
-   "id": "c001",
+   "id": "c017",
    "prio": 10
   },
   {
@@ -347,7 +580,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c002",
+   "id": "c018",
    "prio": 0
   },
   {
@@ -361,8 +594,22 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c003",
+   "id": "c019",
    "prio": 10
+  },
+  {
+   "title": "Golpe a Ryanair: declaran ilegales seis cláusulas de su convenio",
+   "source": "Preferente",
+   "url": "https://www.preferente.com/noticias-de-transportes/noticias-de-aerolineas/golpe-a-ryanair-declaran-ilegales-seis-clausulas-de-su-convenio-353412.html",
+   "published": "2026-12-03T13:12+00:00",
+   "excerpt": "La Sala de lo Social de la Audiencia Nacional ha estimado parcialmente la demanda de impugnación presentada por USO, declarando ilegales seis cláusulas del convenio de tripulantes de cabina firmado con CCOO. En concreto, tumba puntos del texto que afectan a la programación del…",
+   "feed": "Preferente",
+   "lang": "ES",
+   "topic": "aerolineas",
+   "viaGoogle": false,
+   "image": "https://www.preferente.com/wp-content/uploads/2025/05/ryanair-5.jpg",
+   "id": "c020",
+   "prio": 4
   },
   {
    "title": "Los sueños rotos de MBS",
@@ -375,7 +622,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c004",
+   "id": "c021",
    "prio": 0
   },
   {
@@ -389,8 +636,22 @@
    "topic": "general",
    "viaGoogle": false,
    "image": "https://imagenes.elpais.com/resizer/v2/AQSHBV2PW5GCZEACMTRB2TW7AE.jpg?auth=29112d02c972191df0be1235c8fe716d9c820f18dd10dcbb7b57a5ae82491118",
-   "id": "c005",
+   "id": "c022",
    "prio": 8
+  },
+  {
+   "title": "Subprime lending Archives",
+   "source": "View from the Wing",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MZ1RfV0liR00xR1IyY3lKTzloVElBYUhSX21QVXhmTGVUeHIwNDl0QlRwNnpGYlU0NmRrS2lKVjRTMjFtS2g1MjlVU1dLZkM0ZjBTNHNEWXhzSk9uaWxfMQ?oc=5",
+   "published": "2026-12-03T13:04+00:00",
+   "excerpt": "",
+   "feed": "View from the Wing (vía Google News)",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c023",
+   "prio": 0
   },
   {
    "title": "Over A Million People A Year Get Turned Down For A Delta Amex — Now They're Planning A Card For Bad Credit",
@@ -403,7 +664,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c006",
+   "id": "c024",
    "prio": 0
   },
   {
@@ -417,7 +678,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c007",
+   "id": "c025",
    "prio": 0
   },
   {
@@ -431,7 +692,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c008",
+   "id": "c026",
    "prio": 2
   },
   {
@@ -445,7 +706,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c009",
+   "id": "c027",
    "prio": 0
   },
   {
@@ -459,8 +720,11 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.preferente.com/wp-content/uploads/2026/02/plus-ultra-e1771584971212.jpg",
-   "id": "c010",
-   "prio": 0
+   "alsoIn": [
+    "Airline92"
+   ],
+   "id": "c028",
+   "prio": 1
   },
   {
    "title": "New York JFK’s new Terminal 6 welcomes first passengers",
@@ -473,7 +737,21 @@
    "topic": "aeropuertos",
    "viaGoogle": false,
    "image": "https://airport-world.com/wp-content/uploads/2026/12/03-CandidaAlvarez-1095-scaled-1-1024x683.webp",
-   "id": "c011",
+   "id": "c029",
+   "prio": 0
+  },
+  {
+   "title": "Latest Business News in UAE & Globally",
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1sN3ZLaHdMWmRuZHo0YkQ0QzZYMlpRNEpTb3EySkFDbUd4RWZ4WFVpeU0yMHBpcVV2cG4tUlZGY1JmVnc?oc=5",
+   "published": "2026-12-03T12:45+00:00",
+   "excerpt": "",
+   "feed": "Gulf News (vía Google News)",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c030",
    "prio": 0
   },
   {
@@ -487,7 +765,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c012",
+   "id": "c031",
    "prio": 2
   },
   {
@@ -504,7 +782,7 @@
    "alsoIn": [
     "Milenio"
    ],
-   "id": "c013",
+   "id": "c032",
    "prio": 3
   },
   {
@@ -518,7 +796,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c014",
+   "id": "c033",
    "prio": 2
   },
   {
@@ -532,8 +810,25 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/british_airways-ba_cityflyer_embraer-ref69751-enhanced-1796298816301-golden_cropped.jpg",
-   "id": "c015",
-   "prio": 5
+   "alsoIn": [
+    "Air Data News"
+   ],
+   "id": "c034",
+   "prio": 6
+  },
+  {
+   "title": "Binance CEO apologises for $6.3 billion hack as emergency fund remains half full",
+   "source": "Gulf News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkxkdEhsamtTdHFHUlVUNDlWV3htNEE5cFBDdXhoNlFFdWlSVE5kQ2xWajdJUnlySHE2X25zblNiU0hpQWJQaVVoQjV1UERjQTZNZmh4Y25MdGZ4aGRId1piak02dGttYXEza2NtaDctYWg2VW80TE5nNmNqVkhQT1JwTGpGalNIS2IxVVhfWm02Yk9IVi1JS3ZpZm9qa1VPelhxam90LTY2dTlzU0hnX0w0bXl4c2NaUjZLMzRrUW9teFhiT0Vr0gHaAUFVX3lxTE1ucjR0V0hfVEpIY2EwN3ZzR2xIMmI2dXFmOVBhZXFrMjN3cy1ic1QwbnowOVVSMDEzR1FOZEFVWEZfME5DZXhheFgwOE5yendYaFR0aWVtWmRTMWxoSGFieGE5TTkzbzV4SnBHMFU3NVBuNzBUU1IxdkROY1ZFa3JMbjFhbzQzNGdaOU9MTklNX3ZwN09wWlFyWGxmS3VfenktT3RFb1ZUNm5xSlliQWIxNXd0dHFoaEt6NGlfRklQelpscEhlU241MVJDdlF2WkxWV0dEbVpCcXd3?oc=5",
+   "published": "2026-12-03T12:23+00:00",
+   "excerpt": "",
+   "feed": "Gulf News (vía Google News)",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c035",
+   "prio": 0
   },
   {
    "title": "Helsinki Airport invites arriving passengers to drop off their emotional baggage",
@@ -549,7 +844,7 @@
    "alsoIn": [
     "International Airport Review"
    ],
-   "id": "c016",
+   "id": "c036",
    "prio": 1
   },
   {
@@ -563,7 +858,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.preferente.com/wp-content/uploads/2026/06/imserso.jpg",
-   "id": "c017",
+   "id": "c037",
    "prio": 0
   },
   {
@@ -577,7 +872,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c018",
+   "id": "c038",
    "prio": 3
   },
   {
@@ -591,7 +886,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c019",
+   "id": "c039",
    "prio": 0
   },
   {
@@ -605,7 +900,7 @@
    "topic": "mro",
    "viaGoogle": false,
    "image": "",
-   "id": "c020",
+   "id": "c040",
    "prio": 0
   },
   {
@@ -619,7 +914,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795790738998.jpg",
-   "id": "c021",
+   "id": "c041",
    "prio": 0
   },
   {
@@ -633,7 +928,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/347-qatar-airways-airbus-a350-1000-austin-deppe-_-shutterstock.jpg",
-   "id": "c022",
+   "id": "c042",
    "prio": 0
   },
   {
@@ -647,7 +942,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/91_lh_single-maintenance-issue-bottleneck-alaska-airlines-5-jet-transatlantic-operation_h_site-copy.jpg",
-   "id": "c023",
+   "id": "c043",
    "prio": 2
   },
   {
@@ -667,7 +962,7 @@
     "Demócrata",
     "RC Noticias"
    ],
-   "id": "c024",
+   "id": "c044",
    "prio": 7
   },
   {
@@ -681,7 +976,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aviationa2z.com/wp-content/uploads/2025/08/Samos_Island_Greece.webp",
-   "id": "c025",
+   "id": "c045",
    "prio": 2
   },
   {
@@ -695,7 +990,7 @@
    "topic": "aeropuertos",
    "viaGoogle": false,
    "image": "https://airport-world.com/wp-content/uploads/2026/12/daa-International-is-using-AI-to-accelerate-complex-planning-for-major-airport-infrastructure-projects-around-the-world-1024x682.webp",
-   "id": "c026",
+   "id": "c046",
    "prio": 0
   },
   {
@@ -709,7 +1004,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c027",
+   "id": "c047",
    "prio": 0
   },
   {
@@ -723,22 +1018,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c028",
+   "id": "c048",
    "prio": 2
-  },
-  {
-   "title": "Two £36m donations to Reform UK came days before rules were tightened",
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWEhxQV9XelhoNkRuYnJZaXRtNGp0NE5LN3JSSzBiUjZ6QlhvS0x4cGhubTJNNWVkV01PNGQ5ZmNhUU85WEtjaDRtaHNkR3BRZjEyc3NSX0t4TkRuVmJPa3B3MlBQVVNobDE2VlZ3YlFYTmRLYjR6dXAwYkFYYTlEQXgyd05VZThiVEhRb3dKTmVjNlc4QTZMLVlKTkk3alFIM3Bfc1lxQQ?oc=5",
-   "published": "2026-12-03T11:40+00:00",
-   "excerpt": "",
-   "feed": "The Guardian (vía Google News)",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c029",
-   "prio": 0
   },
   {
    "title": "Data: Middle East Forecast To Represent Just 1% Of Bizav Engine MRO Market",
@@ -751,7 +1032,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c030",
+   "id": "c049",
    "prio": 2
   },
   {
@@ -765,7 +1046,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c031",
+   "id": "c050",
    "prio": 0
   },
   {
@@ -779,7 +1060,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c032",
+   "id": "c051",
    "prio": 0
   },
   {
@@ -793,7 +1074,7 @@
    "topic": "aeropuertos",
    "viaGoogle": false,
    "image": "https://airport-world.com/wp-content/uploads/2026/12/Vivan-HK-1024x683.webp",
-   "id": "c033",
+   "id": "c052",
    "prio": 0
   },
   {
@@ -807,7 +1088,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/09/248-southwest-airlines-boeing-737-800-john-gress-media-inc-robin-guess-_-shutterstock.jpg",
-   "id": "c034",
+   "id": "c053",
    "prio": 0
   },
   {
@@ -821,7 +1102,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aerospaceglobalnews.com/wp-content/uploads/2026/03/AdobeStock_296754879_Editorial_Use_Only-Large-1024x682.jpeg",
-   "id": "c035",
+   "id": "c054",
    "prio": 0
   },
   {
@@ -835,7 +1116,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "https://skift.com/wp-content/uploads/2026/01/IMG_1234.jpeg?w=1024",
-   "id": "c036",
+   "id": "c055",
    "prio": 0
   },
   {
@@ -849,7 +1130,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c037",
+   "id": "c056",
    "prio": 2
   },
   {
@@ -863,7 +1144,21 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c038",
+   "id": "c057",
+   "prio": 3
+  },
+  {
+   "title": "Ivar Yuste, primer español al frente de la International Society of Hospitality Consultants (ISHC)",
+   "source": "Tourinews",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORlRQUGZOWHZrOGkwVndYSWFwNkU4Y0hTTHFnODA2R1hRbVJFS196SmpPUEYySTJyMW54dzZwQll2cmg0R2FyWVh2MlJPTFlJaTJfUzlfVlBIY1g4WEJhMkU2bFdyRHdMZkJTdENHNS0xdTVJcU9VOHNhYk52Ri1Vd21ySkxOV0MtM2t3Uzd3R294NTQtZ0cwUm4yWUxCWnNfTUVET3dtblA4Y21qY0lCdnJXcC0tMjBUNFBKU1J6bmZoM01maHlUV0h4czZhY2t3X0Y0SE9EYVRyejNwaUNWSnN4NTEzOE1Gc2fSAe8BQVVfeXFMTk1UalRIQzY1bmp2aklzektWVmpmcnhXX1dXbkYzXzVIa19WeW44VF9VQVl3azAtM2VJRVY3ZTZBOVUtYWI2Y3BPcmwzbjJ3eFc4QU9Zb01JV2dCUnhSVHc3LWlJRWZna0UtRzFpakE0a195d05tQkJxY2ZRSzJLQmJoMlhZanRUNHlhRWhyYjAzaU51OHVTUjdpX3Z2OThvODR4ak8zOUhQTHdsVjdtd0hKaXIySy1jbzNtdTBSb1JpR0FaLTdyN0pGemZYOEYxcW5YV3k4d3d6MkpxWTZudFpheWdYZEdDVkJoeGYzdmc?oc=5",
+   "published": "2026-12-03T11:14+00:00",
+   "excerpt": "",
+   "feed": "Tourinews (vía Google News)",
+   "lang": "ES",
+   "topic": "turismo",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c058",
    "prio": 3
   },
   {
@@ -877,7 +1172,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c039",
+   "id": "c059",
    "prio": 2
   },
   {
@@ -891,7 +1186,21 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c040",
+   "id": "c060",
+   "prio": 0
+  },
+  {
+   "title": "Two £36m donations to Reform UK came days before rules were tightened",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWEhxQV9XelhoNkRuYnJZaXRtNGp0NE5LN3JSSzBiUjZ6QlhvS0x4cGhubTJNNWVkV01PNGQ5ZmNhUU85WEtjaDRtaHNkR3BRZjEyc3NSX0t4TkRuVmJPa3B3MlBQVVNobDE2VlZ3YlFYTmRLYjR6dXAwYkFYYTlEQXgyd05VZThiVEhRb3dKTmVjNlc4QTZMLVlKTkk3alFIM3Bfc1lxQQ?oc=5",
+   "published": "2026-12-03T11:06+00:00",
+   "excerpt": "",
+   "feed": "The Guardian (vía Google News)",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c061",
    "prio": 0
   },
   {
@@ -905,7 +1214,7 @@
    "topic": "mro",
    "viaGoogle": false,
    "image": "",
-   "id": "c041",
+   "id": "c062",
    "prio": 0
   },
   {
@@ -919,7 +1228,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.preferente.com/wp-content/uploads/2025/06/aeroitalia.jpg",
-   "id": "c042",
+   "id": "c063",
    "prio": 3
   },
   {
@@ -933,25 +1242,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c043",
+   "id": "c064",
    "prio": 0
-  },
-  {
-   "title": "Huelga en los controles de seguridad del aeropuerto de El Prat durante el puente de la Purísima y las fiestas de Navidad",
-   "source": "La Ciutat",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRTZlRGQ4WU9rc3Npa2NGM0F2MVVKclRJYkFNSUNsa1ZMT3c5WnFQajhrbGZJNjQzclFtb3lHS2lTc1haU2tXX1J4d1d5dm1zWE9FTnIxRk1DTHJVY1B1cUp3OTM0VkZvZkE2blVJOThPOF8tYXdlYXJSc1dtWHhTWjBHNEtMdmt0OEJlSWNWWWJfWlFHOVdlZVlhcmw0ZFU5QnBuaWpEdVRmR0hCelZ0aW5HUXhQMmNoX0JWZklGTjBCQndtTXc3SG9fTkcyS1NRYnhGUWxNVUhaWXVXQUHSAeMBQVVfeXFMUHNHelNOVW9ic3Y4ZTRYVWVGV0g1S1VaaHlwVzkzVlhuMmtvbGZzelVSVzFNOXRKV3VXY1VkR0dLWFN3MURXV0xUT2pRSXpveDA0Z0VxdmVwaUpuUmF0dWdRUDdzNmJEOXZna2pDeENqbmhRLVIteGxNdFVrU00zY3gtRy1EY3F1VGtNRDdNclRxb1U3MEpMSkN1NFNqUURXM0g1UnczUFF0LWxjZ3ZUWWdXVlVJQVB6QURnck9pNENhUmU3SXBFc01QV1pyc2M3Nk0xN1NrVGw4bG04UWZCNVY4NVk?oc=5",
-   "published": "2026-12-03T10:56+00:00",
-   "excerpt": "",
-   "feed": "Google News – Aena / aeropuertos España",
-   "lang": "ES",
-   "topic": "aeropuertos",
-   "viaGoogle": true,
-   "image": "",
-   "alsoIn": [
-    "Crónica Global"
-   ],
-   "id": "c044",
-   "prio": 4
   },
   {
    "title": "China Extends Visa-Free Entry to 2028 as Long-Haul Visitors Become the Prize",
@@ -964,7 +1256,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "https://skift.com/wp-content/uploads/2022/12/palace-travel-tower-plaza-landmark-tourism-756548-pxhere.com_-e1671131620325.jpg?w=1024",
-   "id": "c045",
+   "id": "c065",
    "prio": 0
   },
   {
@@ -978,7 +1270,7 @@
    "topic": "aeropuertos",
    "viaGoogle": false,
    "image": "",
-   "id": "c046",
+   "id": "c066",
    "prio": 0
   },
   {
@@ -992,7 +1284,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c047",
+   "id": "c067",
    "prio": 0
   },
   {
@@ -1010,16 +1302,14 @@
     "Flightradar24",
     "Flightradar24",
     "Flightradar24",
-    "Flightradar24",
     "Simple Flying",
-    "Flightradar24",
     "Flightradar24",
     "Demokratis.co.id",
     "The Aviation Hub",
     "The Aviation Hub",
     "SuaraGarut.ID"
    ],
-   "id": "c048",
+   "id": "c068",
    "prio": 10
   },
   {
@@ -1033,7 +1323,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aerospaceglobalnews.com/wp-content/uploads/2026/12/B-52H-departs-Edwards-Air-Force-Base-for-flight-test-1024x576.jpg",
-   "id": "c049",
+   "id": "c069",
    "prio": 0
   },
   {
@@ -1047,7 +1337,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c050",
+   "id": "c070",
    "prio": 0
   },
   {
@@ -1061,7 +1351,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c051",
+   "id": "c071",
    "prio": 0
   },
   {
@@ -1078,7 +1368,7 @@
    "alsoIn": [
     "Aviation Week"
    ],
-   "id": "c052",
+   "id": "c072",
    "prio": 1
   },
   {
@@ -1092,7 +1382,21 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2026/12/Delta-Pacific-routes-1200x800.jpg",
-   "id": "c053",
+   "id": "c073",
+   "prio": 0
+  },
+  {
+   "title": "Forget standard rugby tickets – How to do Twickenham in VIP style for 6 Nations",
+   "source": "talkSPORT",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTXlXN1hSbUhrVnVCNndMMHljWURkMFFpQUZCVGo5VmhDdmlfd3BlZzkxaWs4enB5RG82T2FieWQzNXgtdGx3MURoM2hKM3pwblFrNnFDdGg1M2FCV3FSemhDZGk0cWliM1Vndk9JaHF0dWhaajhQazMxSS1CTXlVVkZXOGFPQjln?oc=5",
+   "published": "2026-12-03T10:15+00:00",
+   "excerpt": "",
+   "feed": "Google News – British Airways / Aer Lingus / IAG",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c074",
    "prio": 0
   },
   {
@@ -1106,7 +1410,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c054",
+   "id": "c075",
    "prio": 3
   },
   {
@@ -1120,7 +1424,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c055",
+   "id": "c076",
    "prio": 0
   },
   {
@@ -1134,7 +1438,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c056",
+   "id": "c077",
    "prio": 2
   },
   {
@@ -1148,7 +1452,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c057",
+   "id": "c078",
    "prio": 0
   },
   {
@@ -1162,7 +1466,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aerospaceglobalnews.com/wp-content/uploads/2026/01/Winter-weather-operations-on-the-runway-AdobeStock-1024x461.jpg",
-   "id": "c058",
+   "id": "c079",
    "prio": 0
   },
   {
@@ -1176,22 +1480,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c059",
+   "id": "c080",
    "prio": 5
-  },
-  {
-   "title": "Rotortrade Tallard secures GACA maintenance approval for seven types",
-   "source": "RotorHub International",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVZNNjBBTHVXT05NU2xtSXBvVmNOZFhEcFJtREdCMHVjVU40WUx1SENidzlRcGRzSmllbWFuQV91emE3dmVZZUF4anhadEswcTRQOWtKMlNoeEVQclZxNjhsdWNfWHhBZ1RuTEhSNkw0RFZXUGJBSXk5a2RJdXI3WGROV3p6SzJLbEdncEFxXzNyUDlhcVk5bDl3?oc=5",
-   "published": "2026-12-03T09:54+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c060",
-   "prio": 2
   },
   {
    "title": "Podcast: Transporting Everything From Cherries To White Rhinos",
@@ -1204,7 +1494,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c061",
+   "id": "c081",
    "prio": 0
   },
   {
@@ -1218,7 +1508,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c062",
+   "id": "c082",
    "prio": 0
   },
   {
@@ -1232,7 +1522,7 @@
    "topic": "aeropuertos",
    "viaGoogle": false,
    "image": "",
-   "id": "c063",
+   "id": "c083",
    "prio": 0
   },
   {
@@ -1246,7 +1536,21 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c064",
+   "id": "c084",
+   "prio": 2
+  },
+  {
+   "title": "Uzbekistan's Qanot Sharq certified for in-house MRO",
+   "source": "ch-aviation",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWx1cXVpNkllQmVMRndTdFp1TzR3TlBPMFE5aldIOV9TLTRiUkduUk5IVVdvYWNWZ0R4TlZuMnFETlI2TVc1UlF0d0Vva2tRdmdYa2VuM3p0SVQ5bkdlQUliRE00WkRaMWZMYjNTMXNJSHhvMWNTdGg0NENvVTJPRVlPWmcyVU1OYmIwbTV5TTduaWEt?oc=5",
+   "published": "2026-12-03T09:39+00:00",
+   "excerpt": "",
+   "feed": "Google News – MRO / engines",
+   "lang": "EN",
+   "topic": "mro",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c085",
    "prio": 2
   },
   {
@@ -1260,22 +1564,8 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c065",
+   "id": "c086",
    "prio": 0
-  },
-  {
-   "title": "Uzbekistan's Qanot Sharq certified for in-house MRO",
-   "source": "ch-aviation",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWx1cXVpNkllQmVMRndTdFp1TzR3TlBPMFE5aldIOV9TLTRiUkduUk5IVVdvYWNWZ0R4TlZuMnFETlI2TVc1UlF0d0Vva2tRdmdYa2VuM3p0SVQ5bkdlQUliRE00WkRaMWZMYjNTMXNJSHhvMWNTdGg0NENvVTJPRVlPWmcyVU1OYmIwbTV5TTduaWEt?oc=5",
-   "published": "2026-12-03T09:36+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c066",
-   "prio": 2
   },
   {
    "title": "Vietravel Airlines aumenta su capital chárter a 4.250 millones de VND, consolidando un nuevo ciclo de crecimiento.",
@@ -1288,7 +1578,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c067",
+   "id": "c087",
    "prio": 0
   },
   {
@@ -1302,7 +1592,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c068",
+   "id": "c088",
    "prio": 0
   },
   {
@@ -1316,7 +1606,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c069",
+   "id": "c089",
    "prio": 0
   },
   {
@@ -1333,7 +1623,7 @@
    "alsoIn": [
     "The Defence Blog"
    ],
-   "id": "c070",
+   "id": "c090",
    "prio": 3
   },
   {
@@ -1347,35 +1637,21 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c071",
+   "id": "c091",
    "prio": 4
   },
   {
-   "title": "Laïla Nouasri joins IAG Engine Tech as strategy director",
-   "source": "AviTrader Aviation News",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmNhX3N3Ym1RXzFOaFFZamNOVkFOcmtQaDNWVG52LXgtLVhaaW45RS0zcjFwMzl0NUdhalNqRURZLWhIcnV2Vlo5U2hJSWx4MFpZVGp2MGc0T1dzYjZlVkhMN1FXUUlaVURVZzVvbThWQnJlMUUwX0Q0SEM3WnRHcUoyOWx1c0JlTmc4eVp3TERSMi03?oc=5",
+   "title": "Hosteltur MICE 2027 - El valor insustituible de las reuniones",
+   "source": "Hosteltur",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQlRUSHJ1cGE3T1hCaTQtb21UbzZTUFAtY3JiakVMQmZZekdlaUVGeHRsZG4wWjVOX3RFS1paN1VGLUJZdWo3TTVTanYyZDhGWVZwZ3hJbENCZGcyWlRMM040dEdMRWg3S2VheF9WdmlkT29LTU5GMzhOOWc1ZjRJQzB4WlFFU1VfQy1QU1VoMmJwNEMtZGcweWRfNTNhM0xDQUpLbA?oc=5",
    "published": "2026-12-03T09:27+00:00",
    "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
+   "feed": "Hosteltur (vía Google News)",
+   "lang": "ES",
+   "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c072",
-   "prio": 7
-  },
-  {
-   "title": "Bombardier opens its first European paint facility at London Biggin Hill",
-   "source": "Aviation Business News",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNmtoY3ZsUTFnclBtZm1mMnd2OTZxUWpHQVpYeWhranl4clFJSk1KOWFqY2haRGtfeFF5amlRVTRIeDIwM2ZCVVJpYVFhYVBJeTQ5MlBrN2lWMExkTlBST1J0eW9jV3pKRmFmMjl6MFFmak8wTFBQY21uX3pBaG5FQ3VqNDE0U3lnS0JyNnllQndkRk41TXh0dmhMcVB2aHBaR2g2MTV6NWplSzJhZTU4Y1IzcWlMNGVuLUVGRi04ZGVfUXdPWFU5LQ?oc=5",
-   "published": "2026-12-03T09:15+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c073",
+   "id": "c092",
    "prio": 0
   },
   {
@@ -1389,7 +1665,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aviationa2z.com/wp-content/uploads/2025/04/Lufthansa_Boeing_747-8_16091882168-1024x576.webp",
-   "id": "c074",
+   "id": "c093",
    "prio": 2
   },
   {
@@ -1403,7 +1679,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c075",
+   "id": "c094",
    "prio": 0
   },
   {
@@ -1417,7 +1693,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c076",
+   "id": "c095",
    "prio": 2
   },
   {
@@ -1431,7 +1707,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795377197209.png",
-   "id": "c077",
+   "id": "c096",
    "prio": 0
   },
   {
@@ -1445,7 +1721,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2024/12/First-Belgian-F-35-fighter-arrives-at-Luke-Air-Force-Base-1200x800.jpg",
-   "id": "c078",
+   "id": "c097",
    "prio": 0
   },
   {
@@ -1459,7 +1735,7 @@
    "topic": "mro",
    "viaGoogle": false,
    "image": "",
-   "id": "c079",
+   "id": "c098",
    "prio": 0
   },
   {
@@ -1473,7 +1749,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c080",
+   "id": "c099",
    "prio": 0
   },
   {
@@ -1487,7 +1763,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aerospaceglobalnews.com/wp-content/uploads/2026/03/Brightside-Social-Graphic-1600x900px-R1-v4.jpg",
-   "id": "c081",
+   "id": "c100",
    "prio": 0
   },
   {
@@ -1501,7 +1777,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c082",
+   "id": "c101",
    "prio": 0
   },
   {
@@ -1518,7 +1794,7 @@
    "alsoIn": [
     "AeroTime"
    ],
-   "id": "c083",
+   "id": "c102",
    "prio": 1
   },
   {
@@ -1532,7 +1808,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c084",
+   "id": "c103",
    "prio": 0
   },
   {
@@ -1546,27 +1822,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c085",
+   "id": "c104",
    "prio": 5
-  },
-  {
-   "title": "G-ZBKD - Boeing 787-9 Dreamliner - British Airways",
-   "source": "Flightradar24",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wbFV5dXhvb052X3R4WHA4MEdZSXNtRlR1cG9yYllaSVp2aDkzOGhRSWY5TDJjRDNYOUl6ZndENFlBUVFlaDU3QU80ZkRtd1FfMXBYVmRtUWFLQ0VGQS00?oc=5",
-   "published": "2026-12-03T08:17+00:00",
-   "excerpt": "",
-   "feed": "Google News – British Airways / Aer Lingus / IAG",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "alsoIn": [
-    "Flightradar24",
-    "Flightradar24",
-    "Flightradar24"
-   ],
-   "id": "c086",
-   "prio": 8
   },
   {
    "title": "Why payments are becoming a strategic lever in travel distribution",
@@ -1579,7 +1836,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c087",
+   "id": "c105",
    "prio": 0
   },
   {
@@ -1593,7 +1850,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c088",
+   "id": "c106",
    "prio": 0
   },
   {
@@ -1607,7 +1864,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c089",
+   "id": "c107",
    "prio": 5
   },
   {
@@ -1621,7 +1878,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c090",
+   "id": "c108",
    "prio": 0
   },
   {
@@ -1635,7 +1892,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c091",
+   "id": "c109",
    "prio": 5
   },
   {
@@ -1649,7 +1906,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c092",
+   "id": "c110",
    "prio": 2
   },
   {
@@ -1663,7 +1920,21 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c093",
+   "id": "c111",
+   "prio": 0
+  },
+  {
+   "title": "JFK Terminal 6 Opens: Airlines, Lounges and What Changes",
+   "source": "The Aviation Hub",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2FIb0VFek9iR1R0MW5xZVY4NTJTMWNUcm1rdXVjaFJGUnNueVhvcHBPdlZDeVk5V0dkTzVPR0I0c2Q3UWpkMWVZdnVHbHFsbGdvOFltRFJzSFRtN2FWdUxFSVRPQjhnZkM4ZVhLT19TaXRxODJ2QUFiVWpmcjhuRVNkSURTNW5fajFfSg?oc=5",
+   "published": "2026-12-03T08:00+00:00",
+   "excerpt": "",
+   "feed": "Google News – British Airways / Aer Lingus / IAG",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c112",
    "prio": 0
   },
   {
@@ -1680,7 +1951,7 @@
    "alsoIn": [
     "Flightradar24"
    ],
-   "id": "c094",
+   "id": "c113",
    "prio": 6
   },
   {
@@ -1698,7 +1969,7 @@
     "Aviation Week",
     "Aviation Week"
    ],
-   "id": "c095",
+   "id": "c114",
    "prio": 2
   },
   {
@@ -1712,7 +1983,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c096",
+   "id": "c115",
    "prio": 3
   },
   {
@@ -1726,7 +1997,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aviationa2z.com/wp-content/uploads/2024/10/345854966_724678402994637_2795315707410644129_n-1024x576.webp",
-   "id": "c097",
+   "id": "c116",
    "prio": 0
   },
   {
@@ -1740,7 +2011,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c098",
+   "id": "c117",
    "prio": 0
   },
   {
@@ -1754,7 +2025,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c099",
+   "id": "c118",
    "prio": 0
   },
   {
@@ -1768,7 +2039,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c100",
+   "id": "c119",
    "prio": 0
   },
   {
@@ -1782,7 +2053,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c101",
+   "id": "c120",
    "prio": 0
   },
   {
@@ -1796,7 +2067,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.preferente.com/wp-content/uploads/2025/01/avoris-2.jpg",
-   "id": "c102",
+   "id": "c121",
    "prio": 2
   },
   {
@@ -1813,7 +2084,7 @@
    "alsoIn": [
     "Vietnam.vn"
    ],
-   "id": "c103",
+   "id": "c122",
    "prio": 3
   },
   {
@@ -1827,7 +2098,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c104",
+   "id": "c123",
    "prio": 0
   },
   {
@@ -1841,7 +2112,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c105",
+   "id": "c124",
    "prio": 2
   },
   {
@@ -1861,7 +2132,7 @@
     "La FM",
     "Portafolio.co"
    ],
-   "id": "c106",
+   "id": "c125",
    "prio": 3
   },
   {
@@ -1875,7 +2146,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c107",
+   "id": "c126",
    "prio": 0
   },
   {
@@ -1889,7 +2160,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c108",
+   "id": "c127",
    "prio": 0
   },
   {
@@ -1903,7 +2174,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c109",
+   "id": "c128",
    "prio": 0
   },
   {
@@ -1917,7 +2188,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c110",
+   "id": "c129",
    "prio": 0
   },
   {
@@ -1931,7 +2202,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c111",
+   "id": "c130",
    "prio": 0
   },
   {
@@ -1945,7 +2216,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c112",
+   "id": "c131",
    "prio": 0
   },
   {
@@ -1959,7 +2230,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c113",
+   "id": "c132",
    "prio": 0
   },
   {
@@ -1973,7 +2244,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c114",
+   "id": "c133",
    "prio": 0
   },
   {
@@ -1987,7 +2258,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c115",
+   "id": "c134",
    "prio": 0
   },
   {
@@ -2001,7 +2272,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c116",
+   "id": "c135",
    "prio": 0
   },
   {
@@ -2015,8 +2286,39 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c117",
+   "id": "c136",
    "prio": 0
+  },
+  {
+   "title": "Se alían SkyDrive y Ryobi para impulsar la fabricación de aeronaves eVTOL",
+   "source": "a21.com.mx",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON1Z4S2RZS09Md2ZnOHQ2YzJrOWswUXM2UGp1OXRCNmtNMDVCdkRON2pUazVPVFB0aFc0LU9XMHlWU01mNi1JNUtwNERDTmxFak5sUC01RTY4ZFA5ckdpU1lnRG9BT3NYZmtiM0ZneExTMHpzYTNYNjg5b1RJci1pWmEweGozM3YzaTZlMms3UEpzU3V4aEdvYi1waXVLcDYxWl9JTUhaVVJXaWttTUc1Q05KOExZbTA?oc=5",
+   "published": "2026-12-03T07:00+00:00",
+   "excerpt": "",
+   "feed": "A21 (vía Google News)",
+   "lang": "ES",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c137",
+   "prio": 0
+  },
+  {
+   "title": "British Airways Cabin Crew Offered Voluntary Redundancy",
+   "source": "The Aviation Hub",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcmhxZ2lkdWZBN2ZNTnV2TW00V3BkbHZxZVpmZ3lqS2xiUUdma1Z6WlhueG42SDF6UnhVcVhHVGZnOFpqUUFoUzVsVVFUbExiamU1SVBQMVF4QlZyaHg5TUQ4b3V5Z0dkVVBtSmRwT2J2TkhOR2RPdnBnSnRiRl9UaHlHSU1YUXhtdUhpQkNFV0VaT0hyT2lz?oc=5",
+   "published": "2026-12-03T07:00+00:00",
+   "excerpt": "",
+   "feed": "Google News – British Airways / Aer Lingus / IAG",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "alsoIn": [
+    "Aviation A2Z"
+   ],
+   "id": "c138",
+   "prio": 6
   },
   {
    "title": "Vueling busca startups para desarrollar soluciones que mejoren la experiencia del pasajero y la eficiencia operativa",
@@ -2029,7 +2331,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c118",
+   "id": "c139",
    "prio": 5
   },
   {
@@ -2043,7 +2345,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c119",
+   "id": "c140",
    "prio": 4
   },
   {
@@ -2057,7 +2359,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.preferente.com/wp-content/uploads/2025/07/Foto_Plus_Ultra-e1751358769156.webp",
-   "id": "c120",
+   "id": "c141",
    "prio": 0
   },
   {
@@ -2074,7 +2376,7 @@
    "alsoIn": [
     "Forbes España"
    ],
-   "id": "c121",
+   "id": "c142",
    "prio": 1
   },
   {
@@ -2088,7 +2390,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c122",
+   "id": "c143",
    "prio": 4
   },
   {
@@ -2105,7 +2407,7 @@
    "alsoIn": [
     "El Digital Sur"
    ],
-   "id": "c123",
+   "id": "c144",
    "prio": 4
   },
   {
@@ -2120,13 +2422,14 @@
    "viaGoogle": true,
    "image": "",
    "alsoIn": [
+    "Tourinews",
     "Expansión – Transporte",
     "Cinco Días",
     "Infobae",
     "Agenttravel.es",
     "Expansión"
    ],
-   "id": "c124",
+   "id": "c145",
    "prio": 3
   },
   {
@@ -2140,7 +2443,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c125",
+   "id": "c146",
    "prio": 0
   },
   {
@@ -2154,7 +2457,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c126",
+   "id": "c147",
    "prio": 5
   },
   {
@@ -2168,21 +2471,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c127",
-   "prio": 0
-  },
-  {
-   "title": "How Many Crew Members Does It Take To Fly The Boeing 747-8?",
-   "source": "Simple Flying",
-   "url": "https://simpleflying.com/how-many-crew-members-take-fly-boeing-747-8/",
-   "published": "2026-12-03T06:00+00:00",
-   "excerpt": "A large aircraft like the Boeing 747 requires a large crew.",
-   "feed": "Simple Flying",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": false,
-   "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795374326994.png",
-   "id": "c128",
+   "id": "c148",
    "prio": 0
   },
   {
@@ -2196,7 +2485,35 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aviationa2z.com/wp-content/uploads/2026/08/20250407_Airbus_A330-343_of_VietJetAir_VN-A810_taking_off_from_SYD-1024x682.webp",
-   "id": "c129",
+   "id": "c149",
+   "prio": 0
+  },
+  {
+   "title": "El principal motor de la economía alemana sigue en caída libre: Ford anuncia el fin de la producción y 2.300 despidos",
+   "source": "Tourinews",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS2FHc0F5ZGJnVWppbXNoTUlmdEhWZnU4RlRHdnhwYmw2SGtJX1ZIa29zdFlweV91cWx5VkVaODhRMFpvNDhNeGhvVDhTbWUyYXo4bVJYWUhDTmh2cm1ab043Z2lvVkNETmkzVXlGeVRsRlpHbzVVVDFGTm16THk1LURaWG5JeVpXTTR3NUxYeUNjWUt1d1BvemNCdXc0M0pfVUhUVERBQjFXb2tPaXZjZFY1WWhfQ1RadVBYQkdnVzJQcE9KRzNUcElLS0xyTVBqWmU2N0xTXzU5dHFMRFRESzRoZXYyc1NKNmNyYjN1NDBWNHN3WTZnQVFmVERxNEx1RzdoSdIBigJBVV95cUxNWHZKRVdTOTlDNUk0Y0JHMmJnc0w4YUhzYXFEMG9oMEk0Y2tBb2JNQU9pb2hGQ2p4QVlQN08zZ181ZnBmWUdVMlQ3U0hHOEltMG5QY2sxS0dSRXgxV0FZTTlzOGhxZVZwNGhWREp5b09TU09XQk1uV1JINVJXcjZlZDZna3pZSWlCTklVZXdLYzl5S3BacXYzRVFBWW5aYjZJZnQzMkl0dXlTaDlMQjVuYldIVDlaS3hYZktCT21VcjZ6aG0zQVdQYWp0UWZXRTNjckF5bTRCRnlwMFNlOGZHQ2Y3U01BZERtQlpYN2tjd18xWnFwTnZ1UExiUkVuc0plVmdUdkE3eHhKUQ?oc=5",
+   "published": "2026-12-03T05:33+00:00",
+   "excerpt": "",
+   "feed": "Tourinews (vía Google News)",
+   "lang": "ES",
+   "topic": "turismo",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c150",
+   "prio": 2
+  },
+  {
+   "title": "Lo que cuesta de verdad una salida de tours (y casi nadie lo calcula)",
+   "source": "Tourinews",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUUlPUUZCV0NtZ2J3Y0JubXlkTUtkaDVPTjNvTEZNMzZiWk1XRldSRzQtaEZPdktEWWdmMGlXLWNPVGN6ZElVczE5a0h2VWF6WGtiTS1BcFZEb1laQVdqR0RHbEY3ZG9vNFR5R3haR1VPN3I3Sk9mcUphTzJTSnFCS2FHZmpjUG15QVZQdkhSWDF2RmZxeEx5TnZ5QmhmT1Jkcm5nTlUwYi1hcjk4Q1c2bDNHN2szQTZy0gG-AUFVX3lxTFBlRVdSUlp4ckVycGkzOXRTYVQ2QzNlekNwUmtONGJoajdoNjBWRjRGYS15N2VPSDBTUllka0ttWFJwNFUyZUZiX2hOdFF5V2VjNXlJVUFBakxfeHJ5MUpWWTVQOVhSckJXcnF3T2Y4c0taZHhGN2RvNnh0a1B2S2hBM24tYVUtQ3NJZzFqM1hPUlBzTFdMWjZSWU5YRjh2OFd5czNPWDQzOTRHU0N5VWdqQXBRTWVvM3RUN1VodUE?oc=5",
+   "published": "2026-12-03T05:33+00:00",
+   "excerpt": "",
+   "feed": "Tourinews (vía Google News)",
+   "lang": "ES",
+   "topic": "turismo",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c151",
    "prio": 0
   },
   {
@@ -2215,11 +2532,9 @@
     "Flightradar24",
     "Flightradar24",
     "Flightradar24",
-    "Flightradar24",
-    "Flightradar24",
     "Simple Flying"
    ],
-   "id": "c130",
+   "id": "c152",
    "prio": 8
   },
   {
@@ -2233,7 +2548,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c131",
+   "id": "c153",
    "prio": 0
   },
   {
@@ -2247,7 +2562,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c132",
+   "id": "c154",
    "prio": 3
   },
   {
@@ -2261,7 +2576,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.headforpoints.com/wp-content/uploads/2026/12/head-in-the-clouds-episode-2-v2.webp",
-   "id": "c133",
+   "id": "c155",
    "prio": 0
   },
   {
@@ -2275,21 +2590,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c134",
-   "prio": 0
-  },
-  {
-   "title": "Government flags five safety gaps amid rising helicopter crashes in Kenya",
-   "source": "The Eastleigh Voice",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcUttS3NIWmtTU0JHNElHVGtiRkxTYXBFMWFUdXVnT1BOakxnMmRUend1M2EzempJM3M0S29mV1ZGMllPb0RVQ1BUQlAxLVFYa0hsM3VTRGYzMlExZ0VzTVQyZnhpMEtXS21XaFNHbV8yY0lNZHdYa0hXaGZJQkswc2FiNWlwZy1oc0kwNk42NE85TUNfZkZBRlhKTlZidGxOZ0RpOThRQlRSS0VvVEU3NXRhdFFFRGZFdVBRSFR4U3RSQQ?oc=5",
-   "published": "2026-12-03T05:11+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c135",
+   "id": "c156",
    "prio": 0
   },
   {
@@ -2303,7 +2604,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c136",
+   "id": "c157",
    "prio": 3
   },
   {
@@ -2317,7 +2618,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c137",
+   "id": "c158",
    "prio": 4
   },
   {
@@ -2331,7 +2632,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c138",
+   "id": "c159",
    "prio": 3
   },
   {
@@ -2345,7 +2646,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c139",
+   "id": "c160",
    "prio": 3
   },
   {
@@ -2359,7 +2660,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c140",
+   "id": "c161",
    "prio": 5
   },
   {
@@ -2373,7 +2674,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c141",
+   "id": "c162",
    "prio": 3
   },
   {
@@ -2387,7 +2688,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c142",
+   "id": "c163",
    "prio": 3
   },
   {
@@ -2401,7 +2702,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "",
-   "id": "c143",
+   "id": "c164",
    "prio": 5
   },
   {
@@ -2420,7 +2721,7 @@
     "El Español",
     "Canariasdiario.com"
    ],
-   "id": "c144",
+   "id": "c165",
    "prio": 9
   },
   {
@@ -2434,7 +2735,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "",
-   "id": "c145",
+   "id": "c166",
    "prio": 2
   },
   {
@@ -2448,7 +2749,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "",
-   "id": "c146",
+   "id": "c167",
    "prio": 5
   },
   {
@@ -2462,7 +2763,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "",
-   "id": "c147",
+   "id": "c168",
    "prio": 5
   },
   {
@@ -2476,7 +2777,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "",
-   "id": "c148",
+   "id": "c169",
    "prio": 0
   },
   {
@@ -2490,7 +2791,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c149",
+   "id": "c170",
    "prio": 5
   },
   {
@@ -2504,7 +2805,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "",
-   "id": "c150",
+   "id": "c171",
    "prio": -3
   },
   {
@@ -2518,7 +2819,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "",
-   "id": "c151",
+   "id": "c172",
    "prio": 5
   },
   {
@@ -2532,7 +2833,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "",
-   "id": "c152",
+   "id": "c173",
    "prio": 0
   },
   {
@@ -2546,7 +2847,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "https://nexotur.com/wp-content/uploads/2026/12/bungalow-lodge-terraza-piscina-privada-entorno-natural.jpg",
-   "id": "c153",
+   "id": "c174",
    "prio": 0
   },
   {
@@ -2560,7 +2861,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "",
-   "id": "c154",
+   "id": "c175",
    "prio": 3
   },
   {
@@ -2574,7 +2875,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c155",
+   "id": "c176",
    "prio": 0
   },
   {
@@ -2588,7 +2889,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c156",
+   "id": "c177",
    "prio": 3
   },
   {
@@ -2602,7 +2903,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.headforpoints.com/wp-content/uploads/2014/04/InterContinental-LeGrand-Paris-3.jpg",
-   "id": "c157",
+   "id": "c178",
    "prio": 0
   },
   {
@@ -2616,7 +2917,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c158",
+   "id": "c179",
    "prio": 4
   },
   {
@@ -2630,7 +2931,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c159",
+   "id": "c180",
    "prio": 0
   },
   {
@@ -2644,7 +2945,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c160",
+   "id": "c181",
    "prio": 0
   },
   {
@@ -2658,7 +2959,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c161",
+   "id": "c182",
    "prio": 0
   },
   {
@@ -2672,7 +2973,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c162",
+   "id": "c183",
    "prio": 0
   },
   {
@@ -2686,7 +2987,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c163",
+   "id": "c184",
    "prio": 5
   },
   {
@@ -2700,7 +3001,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.headforpoints.com/wp-content/uploads/2026/07/Revolut-IHG-card-duo-1.webp",
-   "id": "c164",
+   "id": "c185",
    "prio": 0
   },
   {
@@ -2714,7 +3015,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c165",
+   "id": "c186",
    "prio": 0
   },
   {
@@ -2730,7 +3031,6 @@
    "image": "",
    "alsoIn": [
     "Travelling for Business",
-    "UK Aviation News",
     "Breaking Travel News",
     "Irish Independent",
     "Hospitality Ireland",
@@ -2743,7 +3043,7 @@
     "The Flight Club",
     "One Mile at a Time"
    ],
-   "id": "c166",
+   "id": "c187",
    "prio": 8
   },
   {
@@ -2757,7 +3057,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c167",
+   "id": "c188",
    "prio": 0
   },
   {
@@ -2771,7 +3071,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c168",
+   "id": "c189",
    "prio": 0
   },
   {
@@ -2785,7 +3085,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.headforpoints.com/wp-content/uploads/2026/06/HfP-IHG-Revolut-Elite-debit-card-1.webp",
-   "id": "c169",
+   "id": "c190",
    "prio": 0
   },
   {
@@ -2799,7 +3099,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c170",
+   "id": "c191",
    "prio": 0
   },
   {
@@ -2813,7 +3113,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c171",
+   "id": "c192",
    "prio": 2
   },
   {
@@ -2827,7 +3127,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c172",
+   "id": "c193",
    "prio": 2
   },
   {
@@ -2841,7 +3141,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c173",
+   "id": "c194",
    "prio": 2
   },
   {
@@ -2858,7 +3158,7 @@
    "alsoIn": [
     "www.insideflyer.com"
    ],
-   "id": "c174",
+   "id": "c195",
    "prio": 6
   },
   {
@@ -2872,7 +3172,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c175",
+   "id": "c196",
    "prio": 3
   },
   {
@@ -2886,7 +3186,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c176",
+   "id": "c197",
    "prio": 0
   },
   {
@@ -2900,7 +3200,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c177",
+   "id": "c198",
    "prio": 0
   },
   {
@@ -2914,7 +3214,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c178",
+   "id": "c199",
    "prio": 0
   },
   {
@@ -2928,7 +3228,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c179",
+   "id": "c200",
    "prio": 0
   },
   {
@@ -2945,7 +3245,7 @@
    "alsoIn": [
     "Travel Radar"
    ],
-   "id": "c180",
+   "id": "c201",
    "prio": 6
   },
   {
@@ -2959,21 +3259,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aviationa2z.com/wp-content/uploads/2025/06/pexels-saban-cifcibasi-123881420-15167278-1024x683.webp",
-   "id": "c181",
-   "prio": 0
-  },
-  {
-   "title": "Delta Air Lines To Expand Its Seattle Long-Haul Network Further With Flights To Singapore",
-   "source": "Simple Flying",
-   "url": "https://simpleflying.com/delta-air-lines-expand-seattle-long-haul-network-farther-flights-singapore/",
-   "published": "2026-12-03T01:36+00:00",
-   "excerpt": "The carrier’s operation will challenge Singapore Airlines’ longstanding domination of the route.",
-   "feed": "Simple Flying",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": false,
-   "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a350-900-msn115-delta-take-off-005.jpg",
-   "id": "c182",
+   "id": "c202",
    "prio": 0
   },
   {
@@ -2987,22 +3273,8 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c183",
+   "id": "c203",
    "prio": 0
-  },
-  {
-   "title": "Delta To Launch Seattle-Singapore Flights In 2027 Fourth Quarter",
-   "source": "Aviation Week",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0FWUVBhWEtOcXJTNmJ4WVctQ0lFQUdrazNsVE5TNHBPRzdLaGl3a1hMQXNsc0s2NTVxRmppS2szWF9WV09GSktwaDVYSHpzel94TkpQS05CQzlqcnUzOTBPSGU3c0doVHJjVmxIb1RTdW8yVS1FOEtDSDl1aTJGZlkwS3d5cjdQbHl6VmhsYTdYWGJRNXJPQmlzRm9uWnN3Q0o0TTlIc1U0YXBkT0FVQWhpaGl0QQ?oc=5",
-   "published": "2026-12-03T01:06+00:00",
-   "excerpt": "",
-   "feed": "Aviation Week – Air Transport (vía Google News)",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c184",
-   "prio": 2
   },
   {
    "title": "New Bakehouse outlet opens at Hong Kong International Airport",
@@ -3015,7 +3287,7 @@
    "topic": "aeropuertos",
    "viaGoogle": false,
    "image": "https://airport-world.com/wp-content/uploads/2026/12/LIU08357-1024x652.webp",
-   "id": "c185",
+   "id": "c204",
    "prio": 0
   },
   {
@@ -3029,7 +3301,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "https://skift.com/wp-content/uploads/2026/10/Delta-Air-Lines-Airbus-A350-1.jpg?w=1024",
-   "id": "c186",
+   "id": "c205",
    "prio": 2
   },
   {
@@ -3043,7 +3315,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c187",
+   "id": "c206",
    "prio": 0
   },
   {
@@ -3057,7 +3329,21 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c188",
+   "id": "c207",
+   "prio": 0
+  },
+  {
+   "title": "‘Real food on children’s plates’: RFK Jr proposes new standards for US school lunches",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSVlKYzNhWWRabHZKeXdnVzlDYWplS1VETkJjaVBZWklEMy1kOFJBRlVOTGIxc2tsVng0Yi1lTmtnb3lKSXY5VzRaUDlrOEI5V2NSR1dFZE0wSFBJWnFnc2c5MmxwR2xaMEtKN2ozZTZMT1dIQ0ZkYmtURDd5SlNZSGtyMGx5ZUFQQ0c4UA?oc=5",
+   "published": "2026-12-03T00:52+00:00",
+   "excerpt": "",
+   "feed": "The Guardian (vía Google News)",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c208",
    "prio": 0
   },
   {
@@ -3071,7 +3357,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c189",
+   "id": "c209",
    "prio": 0
   },
   {
@@ -3085,22 +3371,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c190",
+   "id": "c210",
    "prio": 0
-  },
-  {
-   "title": "How Tools like TE Connectivity’s Side Entry Cable Shield Repair Kit Simplify Complex Maintenance Tasks",
-   "source": "Aviation Pros",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOZHFYMVl3aHlRcENud2xnSnVfa2JsY0tZMnhST2JoQXRWUFZnMl9WcHhVNnM0bTFQbHRBSzE4ZW9Wdk9OckVBaGF3WXhfT1hPMFd2MEJaczhQdVJGY1h1UkpZZExEYlhJMWgtTlVxUjJyajBZU1FQQ0JUZkJITGhtYUZSMjFzdHdwd2ZBb2xyc0NQOHduYjIzNXNLc2FnUVZnclV0UERDeWlvQXE3ZzRoQ05vazlveDNpQ2JDTVBaNGhxaWszRFpRUFA1dFppR1JrMGc0cmQwTWhMeEg0R3g3YmV2M2tzZUJVRWNwV1B4TGthazJxTlhXMUIwTVlNc3hZbGtDcmhjMEN1XzZEbThtUUtaUU83WHFNMGJzZ0pMM2lNa00?oc=5",
-   "published": "2026-12-03T00:24+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c191",
-   "prio": 2
   },
   {
    "title": "Virgin Australia Cabin Crew Secure Up to 42% Pay Rise as Fresh Strike Threat Looms",
@@ -3113,7 +3385,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aviationa2z.com/wp-content/uploads/2026/06/Virgin-Australia-Boeing-737-10-aircraft-1024x452.webp",
-   "id": "c192",
+   "id": "c211",
    "prio": 0
   },
   {
@@ -3127,7 +3399,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c193",
+   "id": "c212",
    "prio": 0
   },
   {
@@ -3141,7 +3413,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c194",
+   "id": "c213",
    "prio": 3
   },
   {
@@ -3155,7 +3427,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c195",
+   "id": "c214",
    "prio": 0
   },
   {
@@ -3169,7 +3441,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c196",
+   "id": "c215",
    "prio": 0
   },
   {
@@ -3183,13 +3455,13 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c197",
+   "id": "c216",
    "prio": 0
   },
   {
    "title": "Aerolínea JetBlue celebra 20 años de operaciones en el Aeropuerto Internacional de Cancún",
    "source": "La Jornada Maya",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTTlTQXJCYjZFcnQ1bXR3cWhicG9MdEhjZXZJOFpsbVVSbHVic3lYbTdfNEFSRTdHWUU1Q0Vibno3S193cDVUQjVYWG8ybVJya0VxcDZWbV8yMXJ1TU50YkNWdFM5WEhQa0dVVzR4NEtoRWs4bDFXZGJRYXk0R0xwOEd3RmFCWGlOdmpVX1RTbmVtS0poa21yV0tESkNFb2twQTlSY0p5dDFta2pCSFdRMzJNWFU4U3ozTy1XN3k5Q0lZVjdmZHBkaml3R3ZQeG1XM2FF?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcVAyV3pTSVBETG5LLXBIMHpzMktDSHBQM3pnNGlmT09iRTBKNGh6OER4ak1lM3hKUHI2bVQ2VFZubzhfVWJmeXcxMmYwVWRqYVlDa2w0bTNSTVRVeTZhVUFQNHFSZklwMUZGYXNwR09mdXF2X1ZXRVF0TmVNWnVPZElESXRWOFByWkptQUJLTC1JbE5Mbi1tV1JvckFlMENMQVVwTnZ4d0V2N2NIU2hYUVFfQ3o0SUJQaUhSQ1lZUTBBc3VVTFhjMkptRmxUck5ocE9wVA?oc=5",
    "published": "2026-12-02T23:06+00:00",
    "excerpt": "",
    "feed": "Google News – aerolíneas España",
@@ -3197,7 +3469,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c198",
+   "id": "c217",
    "prio": 0
   },
   {
@@ -3211,7 +3483,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c199",
+   "id": "c218",
    "prio": 0
   },
   {
@@ -3225,7 +3497,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c200",
+   "id": "c219",
    "prio": 0
   },
   {
@@ -3239,7 +3511,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c201",
+   "id": "c220",
    "prio": 0
   },
   {
@@ -3253,7 +3525,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c202",
+   "id": "c221",
    "prio": 3
   },
   {
@@ -3267,7 +3539,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c203",
+   "id": "c222",
    "prio": 2
   },
   {
@@ -3281,7 +3553,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c204",
+   "id": "c223",
    "prio": 0
   },
   {
@@ -3295,7 +3567,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c205",
+   "id": "c224",
    "prio": -4
   },
   {
@@ -3309,22 +3581,8 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c206",
+   "id": "c225",
    "prio": 3
-  },
-  {
-   "title": "American Airlines Cut Physical Elite Tags In 2020 & Is Now Printing Members' Names On A Centennial One",
-   "source": "Simple Flying",
-   "url": "https://simpleflying.com/american-airlines-cut-physical-elite-tags-2020-now-printing-members-names-centennial-one/",
-   "published": "2026-12-02T23:00+00:00",
-   "excerpt": "The oneworld carrier is now offering a limited edition luggage tag.",
-   "feed": "Simple Flying",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": false,
-   "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-boeing-777.png",
-   "id": "c207",
-   "prio": 0
   },
   {
    "title": "JetBlue Expects IROPS Recovery Gains From Revamped Crew System",
@@ -3337,7 +3595,21 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c208",
+   "id": "c226",
+   "prio": 0
+  },
+  {
+   "title": "Daily Briefs",
+   "source": "Aviation Week",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85NEFOT0dxUHhwQ05qb0EwUklmX0tsZzBCYmo5OW9nb2xscEl2S0xsX003WUktZVAyWVFuM3haMzQ4aVJWUko4bF9WdzJ3bWdQTV81a3N3UDN0Ujh0VE5IX2FuaDZjbDhEUEpHQUJWSi1zUGhlZkE?oc=5",
+   "published": "2026-12-02T22:57+00:00",
+   "excerpt": "",
+   "feed": "Aviation Week – Air Transport (vía Google News)",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c227",
    "prio": 0
   },
   {
@@ -3351,7 +3623,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c209",
+   "id": "c228",
    "prio": 0
   },
   {
@@ -3365,7 +3637,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aviationa2z.com/wp-content/uploads/2026/12/John_Wayne_Airport_Terminal_by_Don_Ramey_Logan-1024x465.jpg",
-   "id": "c210",
+   "id": "c229",
    "prio": 0
   },
   {
@@ -3379,7 +3651,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c211",
+   "id": "c230",
    "prio": 0
   },
   {
@@ -3393,7 +3665,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c212",
+   "id": "c231",
    "prio": 0
   },
   {
@@ -3407,22 +3679,8 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c213",
+   "id": "c232",
    "prio": 2
-  },
-  {
-   "title": "Pentagon undersecretary escalates Ukraine spat with UK defense secretary",
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPclFQaEZnYlJxUWNQQzdqOVo1Z2V0SlNXdTJNbXBJemJQVVJfeWcyQ2haVElkRVFRa3MtdTJlSm1JWGpaZEQ1cS1VRy1vZHgtaWZWMUViWV96TkJlOE5qYjBFcTRaQU9SUW5FU09TYkdvTGJxZTlpSEQxWUhnM0l3Um0zZ2pzX0h6d3VV?oc=5",
-   "published": "2026-12-02T22:15+00:00",
-   "excerpt": "",
-   "feed": "The Guardian (vía Google News)",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c214",
-   "prio": 0
   },
   {
    "title": "Reagan National Airport's “Safety” Bill Would Cut Half Its Long-Distance Flights — And Protect United Airlines",
@@ -3435,7 +3693,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c215",
+   "id": "c233",
    "prio": 0
   },
   {
@@ -3449,7 +3707,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c216",
+   "id": "c234",
    "prio": 0
   },
   {
@@ -3463,7 +3721,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c217",
+   "id": "c235",
    "prio": 0
   },
   {
@@ -3477,7 +3735,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c218",
+   "id": "c236",
    "prio": 0
   },
   {
@@ -3491,7 +3749,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c219",
+   "id": "c237",
    "prio": 0
   },
   {
@@ -3505,7 +3763,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c220",
+   "id": "c238",
    "prio": 7
   },
   {
@@ -3519,7 +3777,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c221",
+   "id": "c239",
    "prio": 5
   },
   {
@@ -3533,22 +3791,25 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c222",
+   "id": "c240",
    "prio": 0
   },
   {
-   "title": "Eurowings Plane Returns to Dusseldorf After Bird Strike",
-   "source": "Aviation Pros",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY1QzRGhlYm1BcDBoWFI2WjZEX013NVdqNnRnRHQwRTFXNjZXaUV5cnBBLUxRMWZFNUhsWmtVMEl3d3NvX2V6NHJpQ05CemdidVBKVk5OQ3M5d25mTlc2LVZMUVlVc1FTVmRjS2tuaWR1QVdfdzRNc2J2MmUwb3hOZ0otZ1RpOW56VzFRcTVMdXpsa2ptY2JqaUMxY2ppeG96R1pqWEJ3b1BrdGVFNzV2SzlJTTY0SHhyeW45RlZ3cnd1Y3l6WVZNQ3pEVmFPSG5JcVNBMHFmbVlCYTlVelM0Q3B2VGw?oc=5",
-   "published": "2026-12-02T21:40+00:00",
+   "title": "G-ZBKO - Boeing 787-9 Dreamliner - British Airways",
+   "source": "Flightradar24",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fdkN2THBLaVh1LTVMOWhRVDhmd3pFT2d6RGhZb3hwaDFKclBqZEhrTkF0VnFBN1lZcDdiRDg5eGwyekVFenNXTkpibVl0cDliWFZMQ21wRFBUdE1HSkRj?oc=5",
+   "published": "2026-12-02T21:42+00:00",
    "excerpt": "",
-   "feed": "Google News – MRO / engines",
+   "feed": "Google News – British Airways / Aer Lingus / IAG",
    "lang": "EN",
-   "topic": "mro",
+   "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c223",
-   "prio": 0
+   "alsoIn": [
+    "Flightradar24"
+   ],
+   "id": "c241",
+   "prio": 6
   },
   {
    "title": "Duffy seeks investigation of L3Harris after nationwide FAA ground stop",
@@ -3561,7 +3822,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c224",
+   "id": "c242",
    "prio": 0
   },
   {
@@ -3575,7 +3836,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c225",
+   "id": "c243",
    "prio": 3
   },
   {
@@ -3589,7 +3850,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c226",
+   "id": "c244",
    "prio": 0
   },
   {
@@ -3603,35 +3864,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c227",
-   "prio": 0
-  },
-  {
-   "title": "'Better safer than sorry': Bernie Sanders declares AI a ‘national emergency’ – video",
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSXNQZVBjS2ZmM2FBNElnblRleHJIWnhhajRoZWQ2Rk5wNm9pSmItWkllYUpaYU1FSGFadnpVbFNOeFJLd04wakFSb1NGdV9QYVRsMllXb1N4Mmc4NHpCeVM2OFF3Z0gzV0ZJMDV2LVRXVWdSeGhSenMwTDQ4NTBLZnpPQXZib29meGE5aGRqT0ZwaXhsX2V6NXZOOEszTVVKMHg2ZnhXaUtydjFMMU1pYWhYWHhiWW9zLUtKcTlsWWtTTTNoeW5UQkRyNA?oc=5",
-   "published": "2026-12-02T21:12+00:00",
-   "excerpt": "",
-   "feed": "The Guardian (vía Google News)",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c228",
-   "prio": 0
-  },
-  {
-   "title": "Porter Plans 41 Destinations for Toronto Summer 2027",
-   "source": "Aviation A2Z",
-   "url": "https://aviationa2z.com/index.php/2026/12/03/porter-plans-41-destinations-for-toronto-summer-2027/",
-   "published": "2026-12-02T21:04+00:00",
-   "excerpt": "Porter Airlines has unveiled its 2027 Toronto summer schedule, featuring 41 destinations and more than 32,000 flights between May and October. Nine routes receive increased frequencies, four winter destinations extend into summer for the first time, and three services move from…",
-   "feed": "Aviation A2Z",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": false,
-   "image": "https://aviationa2z.com/wp-content/uploads/2023/07/Porter_Airlines_Porter_Airlines_reveals_first_Embraer_E195_E2_de-1024x683.jpg",
-   "id": "c229",
+   "id": "c245",
    "prio": 0
   },
   {
@@ -3645,7 +3878,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c230",
+   "id": "c246",
    "prio": 0
   },
   {
@@ -3659,7 +3892,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "https://skift.com/wp-content/uploads/2026/12/hornbuckle-freeman-trump.jpg?w=1024",
-   "id": "c231",
+   "id": "c247",
    "prio": 0
   },
   {
@@ -3673,7 +3906,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c232",
+   "id": "c248",
    "prio": 0
   },
   {
@@ -3687,7 +3920,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c233",
+   "id": "c249",
    "prio": 2
   },
   {
@@ -3701,7 +3934,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c234",
+   "id": "c250",
    "prio": 6
   },
   {
@@ -3715,7 +3948,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c235",
+   "id": "c251",
    "prio": 4
   },
   {
@@ -3729,7 +3962,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c236",
+   "id": "c252",
    "prio": 3
   },
   {
@@ -3743,7 +3976,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c237",
+   "id": "c253",
    "prio": 0
   },
   {
@@ -3757,7 +3990,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c238",
+   "id": "c254",
    "prio": 0
   },
   {
@@ -3771,7 +4004,21 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c239",
+   "id": "c255",
+   "prio": 0
+  },
+  {
+   "title": "Aviation Week's Space Tech Challenge Awards: Nominations Deadline Nears",
+   "source": "Aviation Week",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTUdhRG4zZEJSWGRkTWZSTVpRbXRFNzdpMkdEcHFtVlF2X1E2NDFXRXdDNGwybF9YYkl3WkYya2ROWWoxUVBhWnpIU1lIYzZ1WHlSV1Q1R3lWLTYzbmJKZ3VFWDVPMGxKRXFtU3ZoR0VBX3R5c3VpVHlvMFgzYjRzcjMyWUxNWEN5ZmtiTkh3NTNjQ2p3V2ZmcUZYZE1pLTVNQ1E?oc=5",
+   "published": "2026-12-02T20:35+00:00",
+   "excerpt": "",
+   "feed": "Aviation Week – Air Transport (vía Google News)",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c256",
    "prio": 0
   },
   {
@@ -3785,7 +4032,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c240",
+   "id": "c257",
    "prio": 0
   },
   {
@@ -3799,7 +4046,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c241",
+   "id": "c258",
    "prio": 0
   },
   {
@@ -3813,7 +4060,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c242",
+   "id": "c259",
    "prio": 0
   },
   {
@@ -3827,7 +4074,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c243",
+   "id": "c260",
    "prio": 0
   },
   {
@@ -3841,7 +4088,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c244",
+   "id": "c261",
    "prio": 4
   },
   {
@@ -3858,8 +4105,22 @@
    "alsoIn": [
     "Memo.com.ar"
    ],
-   "id": "c245",
+   "id": "c262",
    "prio": 3
+  },
+  {
+   "title": "Inside the new Aer Lingus lounge at JFK as Ireland's flagship airline moves to new home",
+   "source": "Irish Star",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zTzdQOFk0Q1BIV2dfeS1LUUtTRnBBRTg2RXdpSXBwR1JkSmxYZWFQY1hXZExBZ2E4Z0pOY19qWXdtQ0c0Y1VCQzI2ZGZKbnFUQktvRXIyd293c2V3bTBleVV2ZzBjWmZORzR1M1RMbmxMeVFvT3V4TW9R0gF_QVVfeXFMTUZqaXVJNWhwWFpVMWxnLXB6X2czZENsY1JQTzloTkFZOVpsaVVpS0NZWDJZS243bzdDRzRpNHRwdmVIUDdVaGRZbWg5RXMtTGJRellhTUlPNlUwNXFTeUxUdGtlbDN4M1dRM0FPRTY2eGpQV0I1YkEzQV80MVFaMA?oc=5",
+   "published": "2026-12-02T20:16+00:00",
+   "excerpt": "",
+   "feed": "Google News – British Airways / Aer Lingus / IAG",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c263",
+   "prio": 5
   },
   {
    "title": "Arrow 4",
@@ -3872,7 +4133,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c246",
+   "id": "c264",
    "prio": 0
   },
   {
@@ -3886,7 +4147,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c247",
+   "id": "c265",
    "prio": 0
   },
   {
@@ -3900,7 +4161,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c248",
+   "id": "c266",
    "prio": -1
   },
   {
@@ -3914,7 +4175,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c249",
+   "id": "c267",
    "prio": 0
   },
   {
@@ -3928,7 +4189,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c250",
+   "id": "c268",
    "prio": 2
   },
   {
@@ -3945,7 +4206,7 @@
    "alsoIn": [
     "Canarias en Pleno"
    ],
-   "id": "c251",
+   "id": "c269",
    "prio": 4
   },
   {
@@ -3959,25 +4220,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c252",
+   "id": "c270",
    "prio": 7
-  },
-  {
-   "title": "Inside the new Aer Lingus lounge at JFK as Ireland's flagship moves to new home",
-   "source": "Irish Star",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Gaml1STVocFhaVTFsZy1wel9nM2RDbGNSUE85aE5BWTlabGlVaUtDWVgyWUtuN283Q0c0aTR0cHZlSFA3VWhkWW1oOUVzLUxiUXpZYU1JTzZVMDVxU3lMVHRrZWwzeDNXUTNBT0U2NnhqUFdCNWJBM0FfNDFRWjDSAX9BVV95cUxNRmppdUk1aHBYWlUxbGctcHpfZzNkQ2xjUlBPOWhOQVk5WmxpVWlLQ1lYMllLbjdvN0NHNGk0dHB2ZUhQN1VoZFltaDlFcy1MYlF6WWFNSU82VTA1cVN5TFR0a2VsM3gzV1EzQU9FNjZ4alBXQjViQTNBXzQxUVow?oc=5",
-   "published": "2026-12-02T19:07+00:00",
-   "excerpt": "",
-   "feed": "Google News – British Airways / Aer Lingus / IAG",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "alsoIn": [
-    "Irish Star"
-   ],
-   "id": "c253",
-   "prio": 6
   },
   {
    "title": "Citi Strata Premier Review",
@@ -3990,36 +4234,22 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c254",
+   "id": "c271",
    "prio": 0
   },
   {
-   "title": "AAR Publishes 2026 Sustainability Report",
-   "source": "Aviation Pros",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMy1ZVTBZMThMM0xDVHNoU2s4bnYtUGpFYmUxRmN6amdYUVlqUmIyVFN0ZnRsZThRbXpKem9BSlpkMHBDUW94SWpTY0poeXlNbjg4TXBkb0JPTjFYTmJ5bWhGOGdybHA3azNYVEw4QkhseHFQbThUUTVPVUhtektpeEpKQTNkeS1pcGJLNEtrMko0WVQ3VVhLWnBiS1dxdDV3NGRCMWxDaGtuSTlnVHBVWW5qS2NLamY3YVJ2U3pKY0x1eVZvbzZSWGJYUnYxU3VTVU5NVWh0MWZqZw?oc=5",
-   "published": "2026-12-02T19:04+00:00",
+   "title": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmdUeDF1MDR1aU05VGNsQnJiOGJmRzVuNlF6LWs2LVpFZUJzX3pUNHd5dlVWNUZ2dWcyUEJCTXdyYUtVNmtVN21uSUZPYjFwLWE1YmdRYWtqMkNWWGpWR2lYazhWRjNna1BBQUVmcS1OekEzd3ZRWG80RF9EdnFPQkpUbFdYUWxDcXM2UjAyNGdrWk9MaVRad0dtWUN0bDg?oc=5",
+   "published": "2026-12-02T18:50+00:00",
    "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c255",
-   "prio": 0
-  },
-  {
-   "title": "British Airways Buy Avios With 30% Cyber Discount Through December 7, 2026",
-   "source": "LoyaltyLobby",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUW1Nd0lEZmpMMjJnV3pGcldza2ZEV1hLVDV6SnF1MFA2MnpTRmlxa3dwZnhfTGY5aXZWemNITjlZSVdvMUs1cmJRUzdMS1hzaUF5NmJDMGc1UVMtOEpvQkU4UVhwX1pkaVBBSDh1U21xNnJJZDlrenBEemhkcGJaRUV5aEhPV1E5M0U2cW5MbFNMSkZjeXRCTDVmY2tLWE1PdkFMS1JpRFRMcUJPcHc?oc=5",
-   "published": "2026-12-02T18:56+00:00",
-   "excerpt": "",
-   "feed": "Google News – British Airways / Aer Lingus / IAG",
+   "feed": "The Guardian (vía Google News)",
    "lang": "EN",
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c256",
-   "prio": 5
+   "id": "c272",
+   "prio": 0
   },
   {
    "title": "Lufthansa to Open ‘Flagship’ Lounge at JFK’s Terminal 6",
@@ -4035,7 +4265,7 @@
    "alsoIn": [
     "www.insideflyer.com"
    ],
-   "id": "c257",
+   "id": "c273",
    "prio": 5
   },
   {
@@ -4049,7 +4279,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c258",
+   "id": "c274",
    "prio": 0
   },
   {
@@ -4063,22 +4293,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c259",
+   "id": "c275",
    "prio": 0
-  },
-  {
-   "title": "Aerospace Insulation Market To 2035: Growth Driven by Aircraft Production and MRO Demand - News and Statistics",
-   "source": "IndexBox",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdHZ6QlJ2eFljd1A5TWFLVlRwZ2xNRV8tQS1YRDA2clpMSzVCNnUzWmtfZk96LWFMVlhvTkZBR0pFa25EajhIbkViTEVDNjJkZ3FUcHFjT242WUtLWlNzeDFQMk54cGVuYklhazZOT1UtZTE4SVR1UkN0emtMa2RNSDBkRHcyMWR0MURyMXRzMnZFbEh5d2I1Vml5cDUybGhmRFB1TWJzN2NSOTZGOWNpR3BZUV9nbUxoUFdsdm11NjdGWDdYOVhKczNkS2k1bnBOckhqSmlIZkhISEZR?oc=5",
-   "published": "2026-12-02T18:26+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c260",
-   "prio": 2
   },
   {
    "title": "La aerolínea Volotea también conectará Córdoba con Asturias por vía aérea",
@@ -4091,7 +4307,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c261",
+   "id": "c276",
    "prio": 2
   },
   {
@@ -4108,7 +4324,7 @@
    "alsoIn": [
     "El Español"
    ],
-   "id": "c262",
+   "id": "c277",
    "prio": 4
   },
   {
@@ -4122,7 +4338,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c263",
+   "id": "c278",
    "prio": 2
   },
   {
@@ -4140,7 +4356,21 @@
     "AeroTime",
     "Aerospace Global News"
    ],
-   "id": "c264",
+   "id": "c279",
+   "prio": 2
+  },
+  {
+   "title": "Longtime Rockettes director leaves amid furore over ‘edgy’ new tap routine",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNjNDc0xNQVU4R0cxVTVQZ253Nng4YWVqb0tlUEprN0tWWEVjdHB0cXBIMzVpYzNFbzJkUUc5Nl9ybWhMZFVUQW81eV9HeUFjMF9nWUJ3RFpvUTFHX3QwZUU2ZGFHWFFZcXVKQ29SOFZEQjEwZGhWbnZaNU9hYTF0UEdqN05LSFZZQkpMaEdnUTVZMXZlWWJrWVFGN29oeGxjNklheA?oc=5",
+   "published": "2026-12-02T17:57+00:00",
+   "excerpt": "",
+   "feed": "The Guardian (vía Google News)",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c280",
    "prio": 2
   },
   {
@@ -4154,7 +4384,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c265",
+   "id": "c281",
    "prio": 2
   },
   {
@@ -4168,7 +4398,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c266",
+   "id": "c282",
    "prio": 0
   },
   {
@@ -4182,7 +4412,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c267",
+   "id": "c283",
    "prio": 0
   },
   {
@@ -4196,7 +4426,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "https://skift.com/wp-content/uploads/2026/03/a-spa-at-LEFAY-RESORT-and-SPA-DOLOMITI.jpg?w=1024",
-   "id": "c268",
+   "id": "c284",
    "prio": 0
   },
   {
@@ -4210,7 +4440,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c269",
+   "id": "c285",
    "prio": 6
   },
   {
@@ -4224,22 +4454,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c270",
+   "id": "c286",
    "prio": 2
-  },
-  {
-   "title": "Passing the torch, AME competition preparation and mentorship",
-   "source": "Wings Magazine",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN0lSaTc3MUphQzh1d1BDUzV3QUJVNkZRMUNvNEZRRk0xOV9PUHpDMjRhdFlJTWR3cmNVdkFXWHhIRUs2V1A0V045NG4tSEN1My1QMmhDV2x5LW1CWmVYbmtGR1lXWVVLSFdsaDhSSXJubU5Vd21hWVZOdi1uOUo3aDhpejYyQVR3RmZzLXZsTlp1cTA2MEE?oc=5",
-   "published": "2026-12-02T17:40+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c271",
-   "prio": 0
   },
   {
    "title": "Reconocida aerolínea de bajo costo se declaró en quiebra y canceló todos sus vuelos: ¿qué pasará con los pasajeros?",
@@ -4252,22 +4468,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c272",
+   "id": "c287",
    "prio": 0
-  },
-  {
-   "title": "Madrid eclipsa a Londres y París en el puente de diciembre",
-   "source": "Preferente",
-   "url": "https://www.preferente.com/noticias-de-agencias-de-viajes/madrid-eclipsa-a-londres-y-paris-en-el-puente-de-diciembre-353385.html",
-   "published": "2026-12-02T17:18+00:00",
-   "excerpt": "Madrid es el destino más reservado para viajar el puente de diciembre, seguido de Londres, París, Barcelona y Roma. Según se desprende de un informe de Edreams, la capital es también el destino que más crece respecto a las mismas fechas del año anterior, con una tasa positiva…",
-   "feed": "Preferente",
-   "lang": "ES",
-   "topic": "aerolineas",
-   "viaGoogle": false,
-   "image": "https://www.preferente.com/wp-content/uploads/2025/12/Madrid-navidad-e1766906636118.jpg",
-   "id": "c273",
-   "prio": 3
   },
   {
    "title": "Demasiado poder en la misma silla",
@@ -4280,7 +4482,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c274",
+   "id": "c288",
    "prio": 3
   },
   {
@@ -4294,22 +4496,22 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c275",
+   "id": "c289",
    "prio": 0
   },
   {
    "title": "Quiebra Andorra Airlines",
-   "source": "Preferente",
-   "url": "https://www.preferente.com/noticias-de-transportes/noticias-de-aerolineas/quiebra-andorra-airlines-353376.html",
-   "published": "2026-12-02T16:58+00:00",
-   "excerpt": "El juzgado de lo Mercantil número 4 de Barcelona declaró ayer concurso necesario de Andorra Airlines Flights, la empresa que nació hace diez años y que quería instaurar conexiones aéreas entre Andorra y otras ciudades españolas y europeas, a partir del aeropuerto catalán de La…",
-   "feed": "Preferente",
+   "source": "Preferente.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHNxQjEwU0tVSExyelhVMXZMMmZSZ1lUc0prdlprdVRMV1kwVnBJNEJRSGUxSXJPeFNkUlFJM1EzTXZpZzhxa3ZnQVJyUVhXVmhTZTU3Mk81SVdqc29QNWtXV1daekdZU0xiSTlLY2RjUm9mbFNSLXZnUkxaV05aRVh3UmpXWUt0SHNvbldkQlM5anRjeVRRLWVFTkdCTkg2ZjhqUDhjYTB0ZGhjcG44?oc=5",
+   "published": "2026-12-02T17:00+00:00",
+   "excerpt": "",
+   "feed": "Google News – aerolíneas España",
    "lang": "ES",
    "topic": "aerolineas",
-   "viaGoogle": false,
-   "image": "https://www.preferente.com/wp-content/uploads/2026/12/andorra.jpg",
-   "id": "c276",
-   "prio": 3
+   "viaGoogle": true,
+   "image": "",
+   "id": "c290",
+   "prio": 0
   },
   {
    "title": "DFW Police Smelled Alcohol On Her Breath — She Said She Was An American Airlines Captain And Fit To Fly",
@@ -4322,7 +4524,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c277",
+   "id": "c291",
    "prio": 0
   },
   {
@@ -4336,7 +4538,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aerospaceglobalnews.com/wp-content/uploads/2026/12/AIR-CANADA-JETZ-800_z62-0472.jpg",
-   "id": "c278",
+   "id": "c292",
    "prio": 0
   },
   {
@@ -4350,7 +4552,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c279",
+   "id": "c293",
    "prio": 2
   },
   {
@@ -4364,7 +4566,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c280",
+   "id": "c294",
    "prio": 0
   },
   {
@@ -4379,11 +4581,10 @@
    "viaGoogle": true,
    "image": "",
    "alsoIn": [
-    "Avi-Go",
-    "Airline Routes & Ground Services"
+    "Avi-Go"
    ],
-   "id": "c281",
-   "prio": 4
+   "id": "c295",
+   "prio": 3
   },
   {
    "title": "Corsia Gets Boost As China Signals 2027-29 Participation",
@@ -4396,7 +4597,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c282",
+   "id": "c296",
    "prio": 0
   },
   {
@@ -4410,21 +4611,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c283",
-   "prio": 0
-  },
-  {
-   "title": "104th Fighter Wing Selects First Dedicated Crew Chief Team Assigned to Wing’s Flagship F-35A Lightning II",
-   "source": "DVIDS",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RcV9lYXJ6TklLZE1yY0Fja21XNkhzMm1rNTlfcGFIakUyZ0Y1ZjZHd3hkdHZ3QTVKU1R0UmtqTURtN2VndkhKRWltU3NxeTRabXVMZ0FhUFVqdw?oc=5",
-   "published": "2026-12-02T16:22+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c284",
+   "id": "c297",
    "prio": 0
   },
   {
@@ -4438,7 +4625,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c285",
+   "id": "c298",
    "prio": 6
   },
   {
@@ -4452,7 +4639,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c286",
+   "id": "c299",
    "prio": 0
   },
   {
@@ -4466,7 +4653,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2026/10/French-Navy-warships-docked-at-Toulon-naval-base-on-Frances-Mediterranean-coast-1200x800.jpg",
-   "id": "c287",
+   "id": "c300",
    "prio": 0
   },
   {
@@ -4480,7 +4667,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c288",
+   "id": "c301",
    "prio": 0
   },
   {
@@ -4494,7 +4681,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c289",
+   "id": "c302",
    "prio": 0
   },
   {
@@ -4508,7 +4695,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aerospaceglobalnews.com/wp-content/uploads/2026/11/20261125_Starmind_rendering.jpeg",
-   "id": "c290",
+   "id": "c303",
    "prio": 0
   },
   {
@@ -4522,7 +4709,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c291",
+   "id": "c304",
    "prio": 4
   },
   {
@@ -4536,7 +4723,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c292",
+   "id": "c305",
    "prio": 2
   },
   {
@@ -4550,7 +4737,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c293",
+   "id": "c306",
    "prio": 3
   },
   {
@@ -4564,7 +4751,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.businesstraveller.com/wp-content/uploads/2026/05/Delta-One-suite2-1024x682.jpg",
-   "id": "c294",
+   "id": "c307",
    "prio": 0
   },
   {
@@ -4578,7 +4765,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c295",
+   "id": "c308",
    "prio": 0
   },
   {
@@ -4592,7 +4779,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c296",
+   "id": "c309",
    "prio": 0
   },
   {
@@ -4606,7 +4793,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2026/12/Archer-x-Wisk-x-Insitu-x-Skygrid-1200x800.jpg",
-   "id": "c297",
+   "id": "c310",
    "prio": 0
   },
   {
@@ -4620,7 +4807,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c298",
+   "id": "c311",
    "prio": 0
   },
   {
@@ -4634,7 +4821,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c299",
+   "id": "c312",
    "prio": 3
   },
   {
@@ -4648,7 +4835,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c300",
+   "id": "c313",
    "prio": 0
   },
   {
@@ -4662,7 +4849,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "https://skift.com/wp-content/uploads/2026/12/image.jpeg?w=1024",
-   "id": "c301",
+   "id": "c314",
    "prio": 0
   },
   {
@@ -4676,7 +4863,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c302",
+   "id": "c315",
    "prio": 4
   },
   {
@@ -4690,7 +4877,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c303",
+   "id": "c316",
    "prio": 5
   },
   {
@@ -4704,7 +4891,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c304",
+   "id": "c317",
    "prio": 5
   },
   {
@@ -4718,7 +4905,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c305",
+   "id": "c318",
    "prio": 0
   },
   {
@@ -4732,7 +4919,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2026/11/MEA-first-A321xlr-80x80.jpg.webp",
-   "id": "c306",
+   "id": "c319",
    "prio": 0
   },
   {
@@ -4746,7 +4933,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c307",
+   "id": "c320",
    "prio": 9
   },
   {
@@ -4760,8 +4947,11 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c308",
-   "prio": 9
+   "alsoIn": [
+    "Uruguay Al Día"
+   ],
+   "id": "c321",
+   "prio": 10
   },
   {
    "title": "Britten-Norman vuelve a entrar en concurso de acreedores y deja en el aire el futuro del Islander",
@@ -4774,7 +4964,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c309",
+   "id": "c322",
    "prio": 0
   },
   {
@@ -4788,7 +4978,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c310",
+   "id": "c323",
    "prio": 3
   },
   {
@@ -4802,7 +4992,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c311",
+   "id": "c324",
    "prio": 0
   },
   {
@@ -4819,7 +5009,7 @@
    "alsoIn": [
     "IBERIA"
    ],
-   "id": "c312",
+   "id": "c325",
    "prio": 6
   },
   {
@@ -4833,7 +5023,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c313",
+   "id": "c326",
    "prio": 5
   },
   {
@@ -4847,7 +5037,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c314",
+   "id": "c327",
    "prio": 0
   },
   {
@@ -4861,7 +5051,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c315",
+   "id": "c328",
    "prio": 0
   },
   {
@@ -4875,7 +5065,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c316",
+   "id": "c329",
    "prio": 0
   },
   {
@@ -4889,7 +5079,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "https://skift.com/wp-content/uploads/2026/11/unnamed-55.jpg?w=1024",
-   "id": "c317",
+   "id": "c330",
    "prio": 0
   },
   {
@@ -4903,7 +5093,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c318",
+   "id": "c331",
    "prio": 0
   },
   {
@@ -4917,7 +5107,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c319",
+   "id": "c332",
    "prio": 4
   },
   {
@@ -4931,7 +5121,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aerospaceglobalnews.com/wp-content/uploads/2025/07/HawkeyeUK-2048px-Airbus_A350-1041_‘G-VJAM_Virgin_Atlantic.jpg",
-   "id": "c320",
+   "id": "c333",
    "prio": 0
   },
   {
@@ -4945,22 +5135,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c321",
+   "id": "c334",
    "prio": 2
-  },
-  {
-   "title": "Aviation Business News",
-   "source": "Aviation Business News",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcmtVT3ZZX3k3YVBKZGdfWjN4Y0FldW1ObV9MNWhTX0hDYS12bEN3Vnc5RlJHUk15SS03dlBGeEhfNXFGTWtOcU9DNVdua3JQdUxXSWppai1JQ2VPNDFFd2lYR1hLVUlmWUVlSFVfX096QmJ6SkJReC13dkhmVHh4dWg1eXhUakdwbUs2ZFdLLTNGT2xfQ25iMHhLY3Ewc1pILXhOT3A1UURacVpLOHVMTjRmSE81MlFHck9saGM4VnZCek14M3ZzUXZIU1RVazZIZ01hZUVNMmE?oc=5",
-   "published": "2026-12-02T14:18+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c322",
-   "prio": 0
   },
   {
    "title": "Dubai retains world's busiest international airport title in 2026 despite regional war",
@@ -4973,21 +5149,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c323",
-   "prio": 0
-  },
-  {
-   "title": "Allegiant Air elige Amazon Leo para ofrecer internet por primera vez en sus aviones y en los de Sun Country",
-   "source": "Aviacionline",
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQaTQtWmZwQ0s2TDlPLXRBc3lGMlJDeTJmZzFjaXlldWxYQTQ1UHRBamMwOVF3c25aYUk2T05wMS1hS1hXald1Q2RQel9BdEphR1ZIY2Z2VS1WTV9zT1hGaF9fQVk1amtKX1Zvall0am9hYkRLeDFlTkFmX0p6YmJ2VGstN2JxckVJYk11TFhzUGFuZXJxSVh6bXZFV3N4N1d0c3E2SjFVS2QwbUpKRGFwSktZdmJSdzZJdHFhcEZ1cE9ZLXB6S0g3TU5zY1VlMWdERWljeGwzUGZTcThqUC1qcklkWUxFa3dRQ0NoU1JnN1FYdjBnMkYxQm9LVFZaSE0zRXluMVp6Vmpwejk4Si0teHBfYk1CZDhZNGlpa0MyTWRSSjQwWXA1dFB5NWc?oc=5",
-   "published": "2026-12-02T14:10+00:00",
-   "excerpt": "",
-   "feed": "Google News – aerolíneas España",
-   "lang": "ES",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c324",
+   "id": "c335",
    "prio": 0
   },
   {
@@ -5001,7 +5163,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c325",
+   "id": "c336",
    "prio": 2
   },
   {
@@ -5015,7 +5177,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c326",
+   "id": "c337",
    "prio": 7
   },
   {
@@ -5029,7 +5191,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "https://skift.com/wp-content/uploads/2026/12/Airbnb-ResortPass.jpeg?w=1024",
-   "id": "c327",
+   "id": "c338",
    "prio": 0
   },
   {
@@ -5043,7 +5205,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c328",
+   "id": "c339",
    "prio": 0
   },
   {
@@ -5057,7 +5219,21 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c329",
+   "id": "c340",
+   "prio": 0
+  },
+  {
+   "title": "Scenic California coastal road to be pushed inland before it’s swallowed by rising Pacific",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNblB3VS1pUlpJSTNqbEtzUHRrUXZUVkVGZ0RLVWFSV2Q3OEg3dlBueXo2QnhzRlhfVzJwbTlOUk9Dcy1vZ0V1cXZNVGt1SUtfMU1YRGtjSDYyNVdsY2JPWDJsaVhTNHBVOXBMYmdrdkJEMXl6M0VyNW42a29xa09YLW1NelNQVkRLbXlrREFGV0xjUV8z?oc=5",
+   "published": "2026-12-02T13:57+00:00",
+   "excerpt": "",
+   "feed": "The Guardian (vía Google News)",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c341",
    "prio": 0
   },
   {
@@ -5071,7 +5247,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://aerospaceglobalnews.com/wp-content/uploads/2026/01/AdobeStock_322353237-1024x682.jpeg",
-   "id": "c330",
+   "id": "c342",
    "prio": 0
   },
   {
@@ -5085,7 +5261,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2026/12/JFK-Terminal-6-event-1200x800.jpg",
-   "id": "c331",
+   "id": "c343",
    "prio": 0
   },
   {
@@ -5099,7 +5275,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c332",
+   "id": "c344",
    "prio": 0
   },
   {
@@ -5113,22 +5289,8 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c333",
+   "id": "c345",
    "prio": 0
-  },
-  {
-   "title": "Aerolíneas en Chile modificaron tamaño: Cuáles son las nuevas medidas permitidas para equipaje en cabina",
-   "source": "Teletrece",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYVF0SVVTbmx5UktFUUZJLVN6aWN6QzRacXBOLTRiRm01Y25DZEplQVFucy01YzFtZ2c3NngxaUJXN3pBUHF5bnVSMWdzVnlOOUExQnEyNUhVTjRZQkJ1bzlzbDFydWtJTGFiR2w2eHBmZ1lDcFloaWhabjhSdGlsZ0E2TUYwdXl2bC1mUE0zc09uOS1WLTc1cnIyVVQ0djVPdFZLNzJ5czJNaVdBM2FFNWtEdjlaS3c0MFVrQjZYT0UyOGpq?oc=5",
-   "published": "2026-12-02T13:30+00:00",
-   "excerpt": "",
-   "feed": "Google News – aerolíneas España",
-   "lang": "ES",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c334",
-   "prio": 2
   },
   {
    "title": "Niebla en Madrid-Barajas hoy, 2 de diciembre: dos vuelos desviados a Valencia y aviso de posibles incidencias",
@@ -5141,7 +5303,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c335",
+   "id": "c346",
    "prio": 3
   },
   {
@@ -5155,7 +5317,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c336",
+   "id": "c347",
    "prio": 3
   },
   {
@@ -5169,7 +5331,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c337",
+   "id": "c348",
    "prio": 0
   },
   {
@@ -5183,7 +5345,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c338",
+   "id": "c349",
    "prio": 3
   },
   {
@@ -5197,7 +5359,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c339",
+   "id": "c350",
    "prio": 0
   },
   {
@@ -5211,7 +5373,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c340",
+   "id": "c351",
    "prio": 0
   },
   {
@@ -5225,7 +5387,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "https://skift.com/wp-content/uploads/2026/12/Mindtrip-BookAnything-Large.jpeg?w=1024",
-   "id": "c341",
+   "id": "c352",
    "prio": 0
   },
   {
@@ -5239,22 +5401,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c342",
+   "id": "c353",
    "prio": 5
-  },
-  {
-   "title": "China’s MA700 turboprop heads to airshow with indigenous engines",
-   "source": "Aerospace Global News",
-   "url": "https://aerospaceglobalnews.com/news/chinas-ma700-turboprop-airshow/",
-   "published": "2026-12-02T12:59+00:00",
-   "excerpt": "The MA700 has arrived in Zhuhai ahead of Airshow China 2026, offering the clearest indication yet that the troubled programme may finally be moving forward. The post China’s MA700 turboprop heads to airshow with indigenous engines appeared first on AGN .",
-   "feed": "Aerospace Global News",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": false,
-   "image": "https://aerospaceglobalnews.com/wp-content/uploads/2026/12/222222-1024x683.jpg",
-   "id": "c343",
-   "prio": 2
   },
   {
    "title": "Ben Davies to lead Aeronautics Systems sector, Northrop Grumman",
@@ -5267,7 +5415,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c344",
+   "id": "c354",
    "prio": 2
   },
   {
@@ -5281,13 +5429,13 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c345",
+   "id": "c355",
    "prio": 0
   },
   {
    "title": "Espacio Iberia volverá a abrir sus puertas en Bogotá para celebrar su Centenario",
    "source": "LaRepublica.co",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN0hfbk91dThTUUNyWlN4cHp3cUR3bl8zTXNQdnhiYXM5OFpUb1o4ZUg1LWFtSUtUNVliSE9sNnRRQ1hwR3lveElySjFMeGhIRTJHZjRaOTBpb1k4LUhNS0pfNzFqaGlYdjJ3RHpkeTlfbmxGTkhVeUZNR1Jibm5idk1wcjVDTXJocjYwNDJxanJnd3pMWGlaR2Z6Rm5SM3psZ2dmTTh2b2xkSzlhaE1LRHlzYUhaY3h2cTVIXzY0d0hfd9IBwgFBVV95cUxNN0hfbk91dThTUUNyWlN4cHp3cUR3bl8zTXNQdnhiYXM5OFpUb1o4ZUg1LWFtSUtUNVliSE9sNnRRQ1hwR3lveElySjFMeGhIRTJHZjRaOTBpb1k4LUhNS0pfNzFqaGlYdjJ3RHpkeTlfbmxGTkhVeUZNR1Jibm5idk1wcjVDTXJocjYwNDJxanJnd3pMWGlaR2Z6Rm5SM3psZ2dmTTh2b2xkSzlhaE1LRHlzYUhaY3h2cTVIXzY0d0hfdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZk96eC1wclZOZTdGejI4NDRTZU53ektRdkdJYS1EMXJ0NHNXX2h1ZnZGZTB3MXdYanQ2SmdYVDdrRVpvcmRnUjhzd1Z4ZmQ1b0tzMlRhTnBZSHliSHVCWVB2UnQxWFAwWDM2VDk0c2xmb1d6SlU5WkFQUUg1allhVERwcFl0akVHeFpGM2s5ZEg4TEtyb19INVN2SVVERWlGTEJVb2loYno0Y2tjRmNTN08tZ29tTTYtbVFBWFd5VmpOQdIBwgFBVV95cUxNN0hfbk91dThTUUNyWlN4cHp3cUR3bl8zTXNQdnhiYXM5OFpUb1o4ZUg1LWFtSUtUNVliSE9sNnRRQ1hwR3lveElySjFMeGhIRTJHZjRaOTBpb1k4LUhNS0pfNzFqaGlYdjJ3RHpkeTlfbmxGTkhVeUZNR1Jibm5idk1wcjVDTXJocjYwNDJxanJnd3pMWGlaR2Z6Rm5SM3psZ2dmTTh2b2xkSzlhaE1LRHlzYUhaY3h2cTVIXzY0d0hfdw?oc=5",
    "published": "2026-12-02T12:53+00:00",
    "excerpt": "",
    "feed": "Google News – Iberia / Vueling / IAG",
@@ -5295,7 +5443,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c346",
+   "id": "c356",
    "prio": 5
   },
   {
@@ -5312,7 +5460,7 @@
    "alsoIn": [
     "AviTrader"
    ],
-   "id": "c347",
+   "id": "c357",
    "prio": 1
   },
   {
@@ -5326,7 +5474,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c348",
+   "id": "c358",
    "prio": 7
   },
   {
@@ -5340,7 +5488,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c349",
+   "id": "c359",
    "prio": 5
   },
   {
@@ -5358,22 +5506,8 @@
     "Aviacionline",
     "Qué.es"
    ],
-   "id": "c350",
+   "id": "c360",
    "prio": 10
-  },
-  {
-   "title": "BlueFive Leasing, EgyptAir M&E Sign MoU to Explore Long-Term Maintenance Tie-Up - News and Statistics",
-   "source": "IndexBox",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ296dE12TmdZYVJyN2ZEd1JtSjVKdzl6RnJJQ1ZXLXlBRGFNZlhHbEZaSnRqSXBmdzBFR0tnWWZrM2taSWtUeExQWVVucTNFZzVTV0I0V1JmbGY5a0MxcmJsYXZXY0J5WXJLUHFZVG16X09VZGNYa0EyNVpjdmVFMzBRNUFqTWo4MUF6STRaanA3aF9uQkRWcXhkMVZxdm1GcTktVnRrRXo5Zk1MVm1xWG01X0lod29kX2ZmczdHM2dtdm0xMFpXSGx0LWw?oc=5",
-   "published": "2026-12-02T12:42+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c351",
-   "prio": 2
   },
   {
    "title": "Fallece Warren Buffett, el oráculo de la Bolsa que invirtió más de 10.000 millones de dólares en aviación",
@@ -5386,7 +5520,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c352",
+   "id": "c361",
    "prio": 2
   },
   {
@@ -5400,7 +5534,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c353",
+   "id": "c362",
    "prio": 0
   },
   {
@@ -5414,7 +5548,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c354",
+   "id": "c363",
    "prio": 4
   },
   {
@@ -5428,7 +5562,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c355",
+   "id": "c364",
    "prio": 3
   },
   {
@@ -5442,7 +5576,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2026/11/A-Russian-Kh-101-cruise-missile-shot-down-by-Ukrainian-air-defenses-over-Vinnytsia-Oblast-on-January-26-2023.jpg",
-   "id": "c356",
+   "id": "c365",
    "prio": 0
   },
   {
@@ -5456,7 +5590,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c357",
+   "id": "c366",
    "prio": 3
   },
   {
@@ -5470,21 +5604,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c358",
-   "prio": 0
-  },
-  {
-   "title": "News",
-   "source": "Ryanair corporate",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZmdjN0wwdjQ3MS13NkhNRzgyZkFlcFVsTElteGRWbGR3XzM0LUM2TkZuLV9YeHJvaXhpZFFvVE1JS0g5ejZzcXFLWGZJRVQ2THpxa2dZNENBckp4LVh6TGZKUEFrd016a09iLXJtck1lU1kxSXNPUWs1OThoWV84Nm5n?oc=5",
-   "published": "2026-12-02T12:23+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c359",
+   "id": "c367",
    "prio": 0
   },
   {
@@ -5498,7 +5618,7 @@
    "topic": "turismo",
    "viaGoogle": false,
    "image": "https://skift.com/wp-content/uploads/2026/12/Warren-Buffett-and-Barack-Obama.jpg?w=1024",
-   "id": "c360",
+   "id": "c368",
    "prio": 0
   },
   {
@@ -5516,7 +5636,7 @@
     "Actualidad Valencia",
     "Información"
    ],
-   "id": "c361",
+   "id": "c369",
    "prio": 5
   },
   {
@@ -5530,7 +5650,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c362",
+   "id": "c370",
    "prio": 2
   },
   {
@@ -5544,7 +5664,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c363",
+   "id": "c371",
    "prio": 0
   },
   {
@@ -5558,7 +5678,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c364",
+   "id": "c372",
    "prio": 7
   },
   {
@@ -5572,7 +5692,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2026/12/Bell-Textron-1200x800.jpg",
-   "id": "c365",
+   "id": "c373",
    "prio": 0
   },
   {
@@ -5586,7 +5706,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c366",
+   "id": "c374",
    "prio": 2
   },
   {
@@ -5600,7 +5720,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c367",
+   "id": "c375",
    "prio": 5
   },
   {
@@ -5614,7 +5734,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c368",
+   "id": "c376",
    "prio": 3
   },
   {
@@ -5628,7 +5748,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c369",
+   "id": "c377",
    "prio": 3
   },
   {
@@ -5642,7 +5762,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.businesstraveller.com/wp-content/uploads/2026/09/CrewSep2026_10889548409675916189.jpg-1024x683.jpeg",
-   "id": "c370",
+   "id": "c378",
    "prio": 0
   },
   {
@@ -5656,7 +5776,7 @@
    "topic": "mro",
    "viaGoogle": false,
    "image": "",
-   "id": "c371",
+   "id": "c379",
    "prio": 0
   },
   {
@@ -5670,7 +5790,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c372",
+   "id": "c380",
    "prio": 2
   },
   {
@@ -5685,10 +5805,10 @@
    "viaGoogle": true,
    "image": "",
    "alsoIn": [
-    "citybiz",
-    "Avi-Go"
+    "Avi-Go",
+    "citybiz"
    ],
-   "id": "c373",
+   "id": "c381",
    "prio": 4
   },
   {
@@ -5702,7 +5822,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c374",
+   "id": "c382",
    "prio": 0
   },
   {
@@ -5716,7 +5836,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c375",
+   "id": "c383",
    "prio": 2
   },
   {
@@ -5730,7 +5850,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c376",
+   "id": "c384",
    "prio": 0
   },
   {
@@ -5744,7 +5864,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2025/09/Russian-IL-20M-reconnaissance-aircraft-1200x800.jpg",
-   "id": "c377",
+   "id": "c385",
    "prio": 0
   },
   {
@@ -5758,7 +5878,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2026/09/Untitled-design-66-80x80.jpg.webp",
-   "id": "c378",
+   "id": "c386",
    "prio": 0
   },
   {
@@ -5775,7 +5895,7 @@
    "alsoIn": [
     "Philenews"
    ],
-   "id": "c379",
+   "id": "c387",
    "prio": 3
   },
   {
@@ -5789,22 +5909,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c380",
+   "id": "c388",
    "prio": 0
-  },
-  {
-   "title": "British Airways Launches First Starlink Wi-Fi Flight in the UK",
-   "source": "https://safariindia.com/",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJcWc3S3ZRMUhLYmVwWWxTTDRINUkxbFluQlJUY3dkT2lRV1VWTldQMWZYYmNkVnMzYnQ2UVI4NDdZQlNTSEE1LUtUOG5xWUJCN05zYmE3RkZJX0NUS20tNmpnaW9yNE5LX0RCR2lOenNiNzJfdnJnSEhhSQ?oc=5",
-   "published": "2026-12-02T10:43+00:00",
-   "excerpt": "",
-   "feed": "Google News – British Airways / Aer Lingus / IAG",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c381",
-   "prio": 5
   },
   {
    "title": "UEC introduces electrochemical machining technology for PD",
@@ -5817,7 +5923,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c382",
+   "id": "c389",
    "prio": 0
   },
   {
@@ -5831,7 +5937,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/a_rocket_blasting_through_the_clouds-80x80.jpg",
-   "id": "c383",
+   "id": "c390",
    "prio": 0
   },
   {
@@ -5845,7 +5951,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c384",
+   "id": "c391",
    "prio": 0
   },
   {
@@ -5859,7 +5965,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c385",
+   "id": "c392",
    "prio": 0
   },
   {
@@ -5873,7 +5979,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c386",
+   "id": "c393",
    "prio": 0
   },
   {
@@ -5887,7 +5993,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c387",
+   "id": "c394",
    "prio": 2
   },
   {
@@ -5901,7 +6007,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c388",
+   "id": "c395",
    "prio": 0
   },
   {
@@ -5915,7 +6021,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2026/05/Sun-County-Airlines-Boeing-737-8BK-1200x800.jpg",
-   "id": "c389",
+   "id": "c396",
    "prio": 0
   },
   {
@@ -5929,7 +6035,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c390",
+   "id": "c397",
    "prio": 0
   },
   {
@@ -5943,7 +6049,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c391",
+   "id": "c398",
    "prio": 5
   },
   {
@@ -5957,7 +6063,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c392",
+   "id": "c399",
    "prio": 0
   },
   {
@@ -5971,7 +6077,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c393",
+   "id": "c400",
    "prio": 0
   },
   {
@@ -5985,7 +6091,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c394",
+   "id": "c401",
    "prio": 0
   },
   {
@@ -5999,7 +6105,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c395",
+   "id": "c402",
    "prio": 7
   },
   {
@@ -6013,7 +6119,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c396",
+   "id": "c403",
    "prio": 0
   },
   {
@@ -6027,7 +6133,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c397",
+   "id": "c404",
    "prio": 0
   },
   {
@@ -6041,7 +6147,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c398",
+   "id": "c405",
    "prio": 3
   },
   {
@@ -6055,7 +6161,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c399",
+   "id": "c406",
    "prio": 0
   },
   {
@@ -6069,7 +6175,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c400",
+   "id": "c407",
    "prio": 0
   },
   {
@@ -6083,7 +6189,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c401",
+   "id": "c408",
    "prio": 0
   },
   {
@@ -6097,7 +6203,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c402",
+   "id": "c409",
    "prio": 0
   },
   {
@@ -6111,7 +6217,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c403",
+   "id": "c410",
    "prio": 0
   },
   {
@@ -6125,7 +6231,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c404",
+   "id": "c411",
    "prio": 0
   },
   {
@@ -6139,7 +6245,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c405",
+   "id": "c412",
    "prio": 0
   },
   {
@@ -6153,7 +6259,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c406",
+   "id": "c413",
    "prio": 0
   },
   {
@@ -6167,22 +6273,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c407",
+   "id": "c414",
    "prio": 0
-  },
-  {
-   "title": "EI-DAA - Airbus A330-202 - Aer Lingus",
-   "source": "Flightradar24",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fLVY3MHNrdnJlZGNJSUp2NUo0d1F0SVRsa3BlQkxvcHoyZkZGWThzSjBFQzdwbHhFbnlySjJzMlJPbUpmRXNLenZydnNDUnhBV1A0OHNXVG51RXV4b2lj?oc=5",
-   "published": "2026-12-02T07:31+00:00",
-   "excerpt": "",
-   "feed": "Google News – British Airways / Aer Lingus / IAG",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c408",
-   "prio": 5
   },
   {
    "title": "Embraer hace historia con la certificación del primer sistema de despegue automático de la aviación comercial",
@@ -6198,7 +6290,7 @@
    "alsoIn": [
     "a21.com.mx"
    ],
-   "id": "c409",
+   "id": "c415",
    "prio": 1
   },
   {
@@ -6212,7 +6304,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c410",
+   "id": "c416",
    "prio": 0
   },
   {
@@ -6226,7 +6318,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c411",
+   "id": "c417",
    "prio": 0
   },
   {
@@ -6240,7 +6332,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c412",
+   "id": "c418",
    "prio": 0
   },
   {
@@ -6254,7 +6346,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c413",
+   "id": "c419",
    "prio": 3
   },
   {
@@ -6268,7 +6360,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c414",
+   "id": "c420",
    "prio": 0
   },
   {
@@ -6282,7 +6374,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c415",
+   "id": "c421",
    "prio": 0
   },
   {
@@ -6296,7 +6388,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c416",
+   "id": "c422",
    "prio": 0
   },
   {
@@ -6310,7 +6402,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c417",
+   "id": "c423",
    "prio": 2
   },
   {
@@ -6324,7 +6416,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c418",
+   "id": "c424",
    "prio": 0
   },
   {
@@ -6338,23 +6430,9 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c419",
+   "id": "c425",
    "prio": 6,
    "urgent": "operacion"
-  },
-  {
-   "title": "Combatirá el Super Puma incendios forestales en Chile con operaciones nocturnas",
-   "source": "a21.com.mx",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV1BUUWZ4SVFDMERoVGdLYlZlX01zWU4wcFlVdzFsYUMtckZQMlRTd19uWGJxdi1BNERBY2pTbUw0NW50cHlKVF9Hem1BeE8yS2hOMGE5dGlWU2FkRWU1bDFBS29lRzJoT3RTTm1hQWc5bmJFdjdjcnVwWmZDeW5aLTdwRG5tN3J6cXZITTVJT1IwUUZFYWJqZDNMbVZ0RUg0VHU4bWtGMU5hc0twanhieG9uYzJJMkhndVN0WFljZw?oc=5",
-   "published": "2026-12-02T07:00+00:00",
-   "excerpt": "",
-   "feed": "A21 (vía Google News)",
-   "lang": "ES",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c420",
-   "prio": 0
   },
   {
    "title": "Presenta Garmin nuevo sistema de medición para aeronaves de aviación general",
@@ -6367,7 +6445,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c421",
+   "id": "c426",
    "prio": 0
   },
   {
@@ -6381,21 +6459,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c422",
-   "prio": 0
-  },
-  {
-   "title": "Destaca Marina avances en las remodelaciones del AICM",
-   "source": "a21.com.mx",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWQ2ZHlEQzFJN1Q0RWU3eHdhLWg4RnAzbHhNRHJ1YzNNTkRHZ2REVzdJSERkYzNpV2tnQjhzYlljdEotVVZlNHdoSTJDeVZpemFyenBTbjQ0NVdZY2RkTE1iRUI0dGZmLUdNRC1ta1B2dGxRdTZzUUlIeklOdG1MUkZFZGRJMlZVbUVOdXJWbnVWRjdZbEQydFJrZw?oc=5",
-   "published": "2026-12-02T07:00+00:00",
-   "excerpt": "",
-   "feed": "A21 (vía Google News)",
-   "lang": "ES",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c423",
+   "id": "c427",
    "prio": 0
   },
   {
@@ -6409,8 +6473,39 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c424",
+   "id": "c428",
    "prio": 0
+  },
+  {
+   "title": "Incorpora Midwest ATC modelo de IA para apoyar operaciones de control aéreo",
+   "source": "a21.com.mx",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdVJVWGFpZ2h4c0x6cGwzbFh4NVFLNG9yakVRcVN0cGNFVFhLMS1adzZRVEFYNHlVcVQ0aF9kbWNmb19jbF9CSWFlQ2N2dktHeUUwM0I4RDdxT3pORWNUbmJHYTBkcUFFNFVGdUVwWUJtLWI4b1ppZF9tU0tZSGdsd2tTeHVmeEVUSHgtTWFYNmI1d3ZLWWJ4SjZCYTFGQ1FPTmZobmhYUFdyMTk4OEg4N2lHak4wUlBNdGc?oc=5",
+   "published": "2026-12-02T07:00+00:00",
+   "excerpt": "",
+   "feed": "A21 (vía Google News)",
+   "lang": "ES",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c429",
+   "prio": 0
+  },
+  {
+   "title": "British Airways offering 30% off Avios purchases",
+   "source": "Mainly Miles",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkxqLWpVRXlXNzJFSTk4UGhYSlFfakFGcGNnYmJVWWZrY3RmcE93U1BXUGxZa2laUDd5aUNnM0ljRnVESjFMRlFraVhDNkNTOW5HRnhnbUprVV94dVRta0gtRG5oNDlIcjVINTFkWTlMVEJveDMyN2lRcWxhbWJPRWY5UFRiOVd6ZThV?oc=5",
+   "published": "2026-12-02T07:00+00:00",
+   "excerpt": "",
+   "feed": "Google News – British Airways / Aer Lingus / IAG",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "alsoIn": [
+    "LoyaltyLobby"
+   ],
+   "id": "c430",
+   "prio": 6
   },
   {
    "title": "India Weighs Easing Airport Access For Aircraft Repair Firms",
@@ -6423,7 +6518,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c425",
+   "id": "c431",
    "prio": 0
   },
   {
@@ -6437,7 +6532,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c426",
+   "id": "c432",
    "prio": 0
   },
   {
@@ -6451,7 +6546,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c427",
+   "id": "c433",
    "prio": 3
   },
   {
@@ -6465,7 +6560,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c428",
+   "id": "c434",
    "prio": 0
   },
   {
@@ -6479,7 +6574,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c429",
+   "id": "c435",
    "prio": 0
   },
   {
@@ -6493,7 +6588,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c430",
+   "id": "c436",
    "prio": 0
   },
   {
@@ -6512,7 +6607,7 @@
     "Microsiervos",
     "NeoTeo"
    ],
-   "id": "c431",
+   "id": "c437",
    "prio": 8
   },
   {
@@ -6526,8 +6621,22 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c432",
+   "id": "c438",
    "prio": 0
+  },
+  {
+   "title": "British Airways Glasgow Airport base celebrates 60 years of engineering",
+   "source": "Glasgow Times",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnlLXzZzWXAtU3V0N2J4bHlxbVB4d3NtR21kc293X1BYd3o3amZWMERJNlQ4dS1LQUdRRmFVdDFqb080aXgzYzVtQ09QcU1hWjdpZHo0b1lTUmtSeU5qaGhNaVR3UFlhLWZJeWZRY2VRaTlqTnpXa2habmlSTUtHSzdVWUpYQkJhazZOcHlTYlJ1X3VHdG0zVmRlTzJ0TnBiUkowT3RSak4?oc=5",
+   "published": "2026-12-02T06:00+00:00",
+   "excerpt": "",
+   "feed": "Google News – British Airways / Aer Lingus / IAG",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "viaGoogle": true,
+   "image": "",
+   "id": "c439",
+   "prio": 5
   },
   {
    "title": "Up to 100% waiver on business licence fines: Umm Al Quwain announces Eid Al Etihad initiative",
@@ -6540,7 +6649,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c433",
+   "id": "c440",
    "prio": 0
   },
   {
@@ -6554,7 +6663,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c434",
+   "id": "c441",
    "prio": 2
   },
   {
@@ -6571,7 +6680,7 @@
    "alsoIn": [
     "areacucuta.com"
    ],
-   "id": "c435",
+   "id": "c442",
    "prio": 6
   },
   {
@@ -6585,7 +6694,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c436",
+   "id": "c443",
    "prio": 0
   },
   {
@@ -6599,7 +6708,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.headforpoints.com/wp-content/uploads/2026/06/HfP-IHG-Revolut-Elite-debit-card-1.webp",
-   "id": "c437",
+   "id": "c444",
    "prio": 0
   },
   {
@@ -6613,7 +6722,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c438",
+   "id": "c445",
    "prio": 5
   },
   {
@@ -6627,7 +6736,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c439",
+   "id": "c446",
    "prio": 5
   },
   {
@@ -6641,7 +6750,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c440",
+   "id": "c447",
    "prio": 3
   },
   {
@@ -6655,7 +6764,7 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c441",
+   "id": "c448",
    "prio": 3
   },
   {
@@ -6669,22 +6778,8 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c442",
+   "id": "c449",
    "prio": 3
-  },
-  {
-   "title": "UK residents can earn 250 Avios through Marriott signup",
-   "source": "www.insideflyer.com",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc00xcGNTQzBWV1lzX25sRVBZSDhzdlVYQVIyOUxTUUFHc2ZGQkRvYW0wYVhEbWNkYWw4S1RaUG9RM3ROZ2tzV244eVdzUnFZU2t5bHc3U0xFV3ZXUm9QQnV1YjFMemx1QXQxREFEVHBGZzRZTGY5RGtaeGk4eDlIazhMSFNTY3dBUG5panUxVElQc2pU?oc=5",
-   "published": "2026-12-02T04:58+00:00",
-   "excerpt": "",
-   "feed": "Google News – British Airways / Aer Lingus / IAG",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c443",
-   "prio": 5
   },
   {
    "title": "Subscribe to RSS - MRO for MRO events sites in AEM",
@@ -6697,7 +6792,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c444",
+   "id": "c450",
    "prio": 2
   },
   {
@@ -6711,21 +6806,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.headforpoints.com/wp-content/uploads/2026/12/Sixt-Amex.webp",
-   "id": "c445",
-   "prio": 0
-  },
-  {
-   "title": "U.S. Aircraft Health Monitoring System Market: Predictive",
-   "source": "openPR.com",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTndhYkVZbWpfdFpiOGVxZ1pXQm5PZDVocWpSRldoYjBmbHFUM096RHN6bVhlSmhFd1VubXNmbUVpeVNqUEZrYlVoVDRaWDV2MTJvdnZva1VoeHJKNWF2V0xVdGc1aDBPM1hmUUtDSVVldFNDOXp0dGJkdkx3WkRKQkhFRERDREdfa1pyYmxBeEoycVNscVE?oc=5",
-   "published": "2026-12-02T04:12+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c446",
+   "id": "c451",
    "prio": 0
   },
   {
@@ -6739,7 +6820,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c447",
+   "id": "c452",
    "prio": 0
   },
   {
@@ -6753,7 +6834,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c448",
+   "id": "c453",
    "prio": 0
   },
   {
@@ -6767,7 +6848,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.headforpoints.com/wp-content/uploads/2024/05/Virgin-Voyages-webp.webp",
-   "id": "c449",
+   "id": "c454",
    "prio": 0
   },
   {
@@ -6781,7 +6862,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c450",
+   "id": "c455",
    "prio": 0
   },
   {
@@ -6795,7 +6876,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.headforpoints.com/wp-content/uploads/2025/12/British-Airways-Club-Gold-Silver-Bronze-card.webp",
-   "id": "c451",
+   "id": "c456",
    "prio": 5
   },
   {
@@ -6809,7 +6890,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c452",
+   "id": "c457",
    "prio": 2
   },
   {
@@ -6823,7 +6904,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c453",
+   "id": "c458",
    "prio": 5
   },
   {
@@ -6837,7 +6918,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c454",
+   "id": "c459",
    "prio": 0
   },
   {
@@ -6851,22 +6932,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c455",
+   "id": "c460",
    "prio": 2
-  },
-  {
-   "title": "Overhead Bins: British Airways to Fit Bigger Lockers on 22 Jets",
-   "source": "The Aviation Hub",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUDF2aV9xaWZlRDU4cGNKbk11RzNzcjlXT0R5N1liUk90SjV4YV9IRjNWby0zRGR4QmhERk9WbzV4bkVNRlI1RjZ2MHM0V3AtR2pTOW1EUjktdEhWVzFfanhWQ0tsMU9DN1VCT3EyV0s5WE11dkFUalB4eFpTZTZ5NE9NNWYxVlQ3T1ZVSkFDUV9KYUdMcGJF?oc=5",
-   "published": "2026-12-02T01:00+00:00",
-   "excerpt": "",
-   "feed": "Google News – British Airways / Aer Lingus / IAG",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c456",
-   "prio": 5
   },
   {
    "title": "Inside the TWA Hotel: The Jet Age Still Feels Like the Future",
@@ -6879,7 +6946,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c457",
+   "id": "c461",
    "prio": 0
   },
   {
@@ -6893,21 +6960,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c458",
-   "prio": 0
-  },
-  {
-   "title": "IAQG",
-   "source": "Aviacionline",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CNzNQdWJaS1dxbmZDd2xNVC1oTURNVWJiQXJHcS13N0ZrLUlESHlPajQyT3VKLUduQmVWendTaGx4RUdibGU2dmw1XzRWVXpwTm9EWnFJc1RBQ1E1TWM1N1I5SThiZFJQenI4?oc=5",
-   "published": "2026-12-02T00:11+00:00",
-   "excerpt": "",
-   "feed": "Aviacionline (vía Google News)",
-   "lang": "ES",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c459",
+   "id": "c462",
    "prio": 0
   },
   {
@@ -6921,7 +6974,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c460",
+   "id": "c463",
    "prio": 0
   },
   {
@@ -6935,7 +6988,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c461",
+   "id": "c464",
    "prio": 5
   },
   {
@@ -6949,7 +7002,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c462",
+   "id": "c465",
    "prio": 7
   },
   {
@@ -6963,7 +7016,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c463",
+   "id": "c466",
    "prio": 0
   },
   {
@@ -6977,7 +7030,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c464",
+   "id": "c467",
    "prio": 0
   },
   {
@@ -6991,7 +7044,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c465",
+   "id": "c468",
    "prio": 0
   },
   {
@@ -7005,7 +7058,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c466",
+   "id": "c469",
    "prio": 0
   },
   {
@@ -7019,7 +7072,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c467",
+   "id": "c470",
    "prio": 0
   },
   {
@@ -7033,7 +7086,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c468",
+   "id": "c471",
    "prio": 0
   },
   {
@@ -7047,22 +7100,8 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c469",
+   "id": "c472",
    "prio": 2
-  },
-  {
-   "title": "Daniel Hoffmann, Etihad Engineering",
-   "source": "Investment Reports",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWcVBabFp4RXhkVUZIVUFIRjJBemVBMzBJWUxKZHhOMnI3TWJRcndJUkpUYjhmQXlhSmhwWVd0RlVKaWhfYVVVNUNrUzU4RGNPOHlqWFZQbDNyUlpfVHB1cFpYR3loZzF5U285NTlqR1o?oc=5",
-   "published": "2026-12-01T22:14+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c470",
-   "prio": 0
   },
   {
    "title": "Voter rage left Victorian Labor in ruins – it’s a warning Jess Wilson cannot afford to ignore | Virginia Trioli",
@@ -7075,7 +7114,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c471",
+   "id": "c473",
    "prio": 0
   },
   {
@@ -7089,7 +7128,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c472",
+   "id": "c474",
    "prio": 0
   },
   {
@@ -7103,7 +7142,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c473",
+   "id": "c475",
    "prio": 2
   },
   {
@@ -7117,7 +7156,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c474",
+   "id": "c476",
    "prio": 0
   },
   {
@@ -7131,7 +7170,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c475",
+   "id": "c477",
    "prio": 0
   },
   {
@@ -7145,7 +7184,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c476",
+   "id": "c478",
    "prio": 0
   },
   {
@@ -7159,7 +7198,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c477",
+   "id": "c479",
    "prio": 0
   },
   {
@@ -7173,7 +7212,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c478",
+   "id": "c480",
    "prio": 0
   },
   {
@@ -7187,7 +7226,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c479",
+   "id": "c481",
    "prio": 0
   },
   {
@@ -7201,7 +7240,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c480",
+   "id": "c482",
    "prio": 0
   },
   {
@@ -7215,7 +7254,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c481",
+   "id": "c483",
    "prio": 0
   },
   {
@@ -7229,7 +7268,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c482",
+   "id": "c484",
    "prio": 2
   },
   {
@@ -7243,7 +7282,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c483",
+   "id": "c485",
    "prio": 2
   },
   {
@@ -7257,7 +7296,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c484",
+   "id": "c486",
    "prio": 5
   },
   {
@@ -7271,7 +7310,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c485",
+   "id": "c487",
    "prio": 0
   },
   {
@@ -7285,11 +7324,8 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "alsoIn": [
-    "Asian Aviation"
-   ],
-   "id": "c486",
-   "prio": 1
+   "id": "c488",
+   "prio": 0
   },
   {
    "title": "Flight booking startup Away AI raises $1.1M",
@@ -7302,7 +7338,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c487",
+   "id": "c489",
    "prio": 0
   },
   {
@@ -7316,7 +7352,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c488",
+   "id": "c490",
    "prio": 2
   },
   {
@@ -7330,7 +7366,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c489",
+   "id": "c491",
    "prio": 3
   },
   {
@@ -7344,7 +7380,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c490",
+   "id": "c492",
    "prio": -6
   },
   {
@@ -7358,7 +7394,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c491",
+   "id": "c493",
    "prio": 5
   },
   {
@@ -7372,7 +7408,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c492",
+   "id": "c494",
    "prio": 0
   },
   {
@@ -7386,7 +7422,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c493",
+   "id": "c495",
    "prio": 0
   },
   {
@@ -7400,7 +7436,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c494",
+   "id": "c496",
    "prio": 0
   },
   {
@@ -7414,7 +7450,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c495",
+   "id": "c497",
    "prio": 0
   },
   {
@@ -7428,7 +7464,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c496",
+   "id": "c498",
    "prio": 0
   },
   {
@@ -7442,7 +7478,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c497",
+   "id": "c499",
    "prio": 0
   },
   {
@@ -7456,7 +7492,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c498",
+   "id": "c500",
    "prio": 0
   },
   {
@@ -7470,7 +7506,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c499",
+   "id": "c501",
    "prio": 0
   },
   {
@@ -7484,7 +7520,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c500",
+   "id": "c502",
    "prio": 0
   },
   {
@@ -7498,7 +7534,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c501",
+   "id": "c503",
    "prio": 3
   },
   {
@@ -7512,7 +7548,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c502",
+   "id": "c504",
    "prio": 0
   },
   {
@@ -7526,7 +7562,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c503",
+   "id": "c505",
    "prio": 5
   },
   {
@@ -7540,7 +7576,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c504",
+   "id": "c506",
    "prio": 0
   },
   {
@@ -7554,7 +7590,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c505",
+   "id": "c507",
    "prio": 5
   },
   {
@@ -7568,7 +7604,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c506",
+   "id": "c508",
    "prio": 0
   },
   {
@@ -7582,21 +7618,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c507",
-   "prio": 0
-  },
-  {
-   "title": "AVTECH Business Update",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkVaN01hOTRQQW0wR3dqU2tXUVRIWlo2UnlfZXdrTmg1WXJSalMyQnRreWFyRERhM1I2c3Z5WkE5ZlVlTE9XaE12SzFTc1hmamhEZUhTeTRTYXJPcHdNSkxIdHdHTXZXU19yNnpYbnIyNG1PblV0cVVwdmdzd3Mwa3dTTGpwS2lWU1lZdGlRRXJhdw?oc=5",
-   "published": "2026-12-01T18:45+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c508",
+   "id": "c509",
    "prio": 0
   },
   {
@@ -7610,7 +7632,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c509",
+   "id": "c510",
    "prio": 0
   },
   {
@@ -7624,7 +7646,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c510",
+   "id": "c511",
    "prio": 0
   },
   {
@@ -7638,7 +7660,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c511",
+   "id": "c512",
    "prio": 0
   },
   {
@@ -7652,7 +7674,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c512",
+   "id": "c513",
    "prio": 0
   },
   {
@@ -7666,7 +7688,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c513",
+   "id": "c514",
    "prio": 0
   },
   {
@@ -7683,7 +7705,7 @@
    "alsoIn": [
     "Avi-Go"
    ],
-   "id": "c514",
+   "id": "c515",
    "prio": 1
   },
   {
@@ -7697,7 +7719,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c515",
+   "id": "c516",
    "prio": 0
   },
   {
@@ -7711,7 +7733,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c516",
+   "id": "c517",
    "prio": 0
   },
   {
@@ -7725,7 +7747,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c517",
+   "id": "c518",
    "prio": 0
   },
   {
@@ -7739,7 +7761,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c518",
+   "id": "c519",
    "prio": 3
   },
   {
@@ -7753,7 +7775,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c519",
+   "id": "c520",
    "prio": 3
   },
   {
@@ -7767,7 +7789,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c520",
+   "id": "c521",
    "prio": 5
   },
   {
@@ -7781,7 +7803,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c521",
+   "id": "c522",
    "prio": 0
   },
   {
@@ -7795,7 +7817,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c522",
+   "id": "c523",
    "prio": 5
   },
   {
@@ -7809,7 +7831,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c523",
+   "id": "c524",
    "prio": 3
   },
   {
@@ -7823,7 +7845,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c524",
+   "id": "c525",
    "prio": 0
   },
   {
@@ -7837,7 +7859,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c525",
+   "id": "c526",
    "prio": 5
   },
   {
@@ -7851,22 +7873,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c526",
-   "prio": 0
-  },
-  {
-   "title": "News - Edwards celebrates third quarter standouts",
-   "source": "DVIDS",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSzJhMHItckNOQnJKRWQxbkFOQ0NrMFdhUldRQ1BoaTVrZmJmdWR3OFJGMnZHV3lrMDRBU04tSVI3d2xudEhjZlNZLXVOdnV6OGVzdktfd3VQazJPc2lYNThpSEZiQ1VpOXhaOHdSdkxhN1R6SnNHZlJIeEZDNjdsUEN1QTJ2UQ?oc=5",
-   "published": "2026-12-01T17:21+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
    "id": "c527",
-   "prio": 2
+   "prio": 0
   },
   {
    "title": "Ohio teen hailed for saving life of man pinned underneath SUV",
@@ -7939,20 +7947,6 @@
    "prio": 0
   },
   {
-   "title": "Chapman Freeborn and EngineStands.com ship CFM56-3C engine from Lithuania to South Africa",
-   "source": "Aviation Business News",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdG1HaHFfNnZmTnJlT011Y2w4dzFINDgtRFJ1VnpwLWU3akhWQ2ZrekkwN1NpR05qZWx5TXA3UDlKMlU4NENuY1oxX3BleHpvcElKSnNaYkE3WndfRXhsbkw4Z1c2Y3JLdkd0VXdpUVhoTGtQclFjdXN3OS0wSEpoUVhTZVZOeVBuMXVLYVFvNFpuWWVfVmVSMEZ0YmY1NjF5QWtRWkVzOFdaU0dTUXRpeUhvMllVd2lRZTI2c1ktZlZBemV1LTdEODNnQnh3anFhR1RWeVMzS1oybVJiY0R3?oc=5",
-   "published": "2026-12-01T16:57+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c533",
-   "prio": 2
-  },
-  {
    "title": "Malaysia Airlines Orders Its First 787s",
    "source": "AirlineGeeks",
    "url": "https://airlinegeeks.com/2026/12/01/malaysia-airlines-orders-its-first-787s/",
@@ -7963,22 +7957,8 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c534",
+   "id": "c533",
    "prio": 0
-  },
-  {
-   "title": "Aer Lingus to Move JFK Operations to Terminal 6",
-   "source": "Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRnN6aDk0aWlpazlYRGdlQXNXdzExR3dpcE1Zc2NRVEsyWDlNc2FnZElGdnpYYVVIdFkxWG5CaWxNeEZfQjRpX0JaT0xpU0JmcDh1QndtdG1RcC1Wamw2dnFrT0FHQUJLNTNWS0tWdjNkYjRFT3k2Z0ZfTC1kVjJ1bUZqRkFXLTJGQ0xlN2xYbVNGZDA?oc=5",
-   "published": "2026-12-01T16:52+00:00",
-   "excerpt": "",
-   "feed": "Google News – British Airways / Aer Lingus / IAG",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c535",
-   "prio": 5
   },
   {
    "title": "Veolia se alía con Schneider Electric para refrigerar el 'boom' de los centros de datos de la IA",
@@ -7991,36 +7971,8 @@
    "topic": "general",
    "viaGoogle": true,
    "image": "",
-   "id": "c536",
+   "id": "c534",
    "prio": 3
-  },
-  {
-   "title": "White House hologram Christmas tree experiences technical difficulties – video",
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdk4wdV9vVGJITkxldGRsNngyaU9aRkZBX0xyZ0hPSnQ1dFI4T2Fsd3NVT1NOYUVEYVFpRkxzQnBXdjA5NkstaWlzZDdINko2ZUFwanBjUko1RTVsQzBYMGJwTUJHd2Y4REtLNjZpWEF6b0JITWxOM1o1djhid05iVDE2ZlJTRE9nRUpDMHA0RFJiVjEzLVNEb1pISzZlbUdSRXZCMHJYT1l0cFY3bjNlaWpMR1JjRlRTQ3ZHUW5MTnVseDdkN0tGcXZR?oc=5",
-   "published": "2026-12-01T16:44+00:00",
-   "excerpt": "",
-   "feed": "The Guardian (vía Google News)",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c537",
-   "prio": 0
-  },
-  {
-   "title": "British Airways Prepares New Cabin Crew Redundancy Offer",
-   "source": "Aviation A2Z",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWhEay1oRTlRT3JyeUlkZWhKaDlFOExiWkoxaW9TbEFpYmpPXy05a3lET0czeDZvVXByek1Kc0piTFJ6ZWlwT2lueXNRVGlpZXRlUmZMZWdpU2VRTFBiWDhINTdhMUNJLVBiOHhnOUVXc1BhV2lzaDZuekQzZkpMRUwyOGZrT1c1ck9RVHgzdkhnSmZpaHdMOE1rRmhtWlBjaVE1cg?oc=5",
-   "published": "2026-12-01T16:44+00:00",
-   "excerpt": "",
-   "feed": "Google News – British Airways / Aer Lingus / IAG",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c538",
-   "prio": 5
   },
   {
    "title": "Waypoint: Buying Private Aviation Aircraft In Q4 Off The Market",
@@ -8033,7 +7985,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c539",
+   "id": "c535",
    "prio": 0
   },
   {
@@ -8047,7 +7999,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c540",
+   "id": "c536",
    "prio": 0
   },
   {
@@ -8061,7 +8013,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c541",
+   "id": "c537",
    "prio": 0
   },
   {
@@ -8075,7 +8027,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c542",
+   "id": "c538",
    "prio": 0
   },
   {
@@ -8089,7 +8041,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c543",
+   "id": "c539",
    "prio": 0
   },
   {
@@ -8103,7 +8055,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c544",
+   "id": "c540",
    "prio": 7
   },
   {
@@ -8117,7 +8069,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c545",
+   "id": "c541",
    "prio": 5
   },
   {
@@ -8131,7 +8083,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2026/12/An-F-35A-Lightning-II-center-fuselage-section-at-Rheinmetalls-manufacturing-facility-in-Weeze-Germany.jpg",
-   "id": "c546",
+   "id": "c542",
    "prio": 0
   },
   {
@@ -8145,7 +8097,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c547",
+   "id": "c543",
    "prio": 0
   },
   {
@@ -8159,7 +8111,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2026/11/Qantas-Airbus-A380-Bluey-themed-80x80.jpg",
-   "id": "c548",
+   "id": "c544",
    "prio": 0
   },
   {
@@ -8173,7 +8125,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "",
-   "id": "c549",
+   "id": "c545",
    "prio": 0
   },
   {
@@ -8187,7 +8139,7 @@
    "topic": "mro",
    "viaGoogle": true,
    "image": "",
-   "id": "c550",
+   "id": "c546",
    "prio": 0
   },
   {
@@ -8201,7 +8153,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c551",
+   "id": "c547",
    "prio": 2
   },
   {
@@ -8215,7 +8167,7 @@
    "topic": "turismo",
    "viaGoogle": true,
    "image": "",
-   "id": "c552",
+   "id": "c548",
    "prio": 0
   },
   {
@@ -8229,7 +8181,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c553",
+   "id": "c549",
    "prio": 2
   },
   {
@@ -8243,7 +8195,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c554",
+   "id": "c550",
    "prio": 0
   },
   {
@@ -8257,7 +8209,7 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c555",
+   "id": "c551",
    "prio": 0
   },
   {
@@ -8271,25 +8223,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c556",
+   "id": "c552",
    "prio": 5
-  },
-  {
-   "title": "British Airways’ Glasgow Maintenance Base Celebrates 60 Year Anniversary",
-   "source": "Airport Industry-News",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2hhbXV3WG5JMEpzWVlOeEpJNzdHdHNadDFQWmRRSEI1NVQwc1NzUW5GTlN2NTlJNTU5WUEwcnFmSHpFZEhRdEpPcXpSX3FwME1DQXJYUmZidHRlMF90aF9sWWthZkNxSl8yLUxPcFpPMDU3SG03MkpjaVUwNGtmZ0luSWJpNzlnT2hKUWEzWjFRdFdRM3g0X1d2TFI0Q1JaVlhXM0l0ZVk1UQ?oc=5",
-   "published": "2026-12-01T14:38+00:00",
-   "excerpt": "",
-   "feed": "Google News – British Airways / Aer Lingus / IAG",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "alsoIn": [
-    "Glasgow Times"
-   ],
-   "id": "c557",
-   "prio": 8
   },
   {
    "title": "Barcelona negocia su quinta ruta directa a China para competir con Barajas",
@@ -8302,7 +8237,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c558",
+   "id": "c553",
    "prio": 5
   },
   {
@@ -8316,7 +8251,7 @@
    "topic": "aeropuertos",
    "viaGoogle": true,
    "image": "",
-   "id": "c559",
+   "id": "c554",
    "prio": 3
   },
   {
@@ -8330,7 +8265,7 @@
    "topic": "aerolineas",
    "viaGoogle": false,
    "image": "https://www.aerotime.aero/images/2026/12/image-1200x800.jpeg",
-   "id": "c560",
+   "id": "c555",
    "prio": 0
   },
   {
@@ -8344,194 +8279,8 @@
    "topic": "aerolineas",
    "viaGoogle": true,
    "image": "",
-   "id": "c561",
+   "id": "c556",
    "prio": 4
-  },
-  {
-   "title": "Emirates opens new retail store in Amman, expanding its presence in Jordan",
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXFGYjU3Mmpxc3ozNUhZaGxXbEJXNkd3OGREYTloR19qTlpxdXBPMFlybHhnNXpZQ0ZORkRQa3NYOUIxeWRmZEdxQnVKZjA3b2NzeXFWcVk4akV0UUVleUVEOWdzRE1MZXZCWGFCTHdpdjhJck5yc29uUXM4RDFUWVl3TE1JR1BkRkFZcXlXc2dRQTFMM3FqMUVPZmlnbnM3TkFxZERXeWh6YktXdk5sRUVNak1RYkRnTmVncVcxQjZ0QdIB1AFBVV95cUxPMHhWdTd5cTFkcEJKRVNBM2hZTl9FQXJRXzBNWE5FbjNNR2JlSUZJeXlpMzc2d2N6di1IYzNaMDgyXzZXNncwcXZiQk1OYjlMNlM2NFNvNllfLVVDS3I3TmpfQWhYNVVFSXZyRlNZYmhYalRFNWZ5dHhfUF9mLTFHcFJYWWxzTHgzdWJjU0VPN1FKeE10clFaMDhKdWRtTHRpcExycVRzc2FudU5FN1E5al80ZW85MzhRWEZMSlhEUGF4elpNWjQwdnllRzZOdmVfUjhiNA?oc=5",
-   "published": "2026-12-01T14:03+00:00",
-   "excerpt": "",
-   "feed": "Gulf News (vía Google News)",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c562",
-   "prio": 0
-  },
-  {
-   "title": "Alaska Airlines Adds PayRewards Transfers—Earn Points On Business Bills, Plus Up To A 100,000-Point Bonus",
-   "source": "View from the Wing",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSGxLYmJSaVhPQ0dRSTZObGgzbWNvb3c0VFAwSG9ocC1aSlpWY2Q0Z2F1d05mY3dFVnYyR0dqb2lmOUlqY0ZkX0o0eDlaQzc4blAtLUtXbFpSUzZ0WVp1OWFnNld4NnN5S2VEVnNfbFJ3dUlBeC1VcHZlUlNNYlZtLS1lZ1lmejNSMFBuVjdOX1RSY0JPN092NEZKbFdWVXFnamVGcGZDOHVQUERrZWNYUjJZbXBqT1FHSUpCVFdMcTFra0w1T0F5dmp1elA?oc=5",
-   "published": "2026-12-01T14:00+00:00",
-   "excerpt": "",
-   "feed": "View from the Wing (vía Google News)",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c563",
-   "prio": 0
-  },
-  {
-   "title": "Painless immigration but no easy way out: landing at Western Sydney International after a long-haul flight",
-   "source": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc2QyMmNHX25VREJJZHIxNl81bkgtOUh6VjB4Q2RVQVVfbjlOLUl6ZzlyRmNYLXRPUTA5QlQtY200c2dYeGJWUHNidV9LN3pPNHNRUmRtTjQ1MkQtN3JMN0QyUjNETzQyQlFNbE5YWmdKTnBCUVRPNTlmYWJiZkpBcEhJaDlTczQwWVozRzFVLXcyQzFFWUhqRHdISFVGVHdST0tKRXdoZHpBbndzcmJPMS1INDF2bVg4RHd5bUljMExIeTBoZ1czOA?oc=5",
-   "published": "2026-12-01T14:00+00:00",
-   "excerpt": "",
-   "feed": "The Guardian (vía Google News)",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c564",
-   "prio": 0
-  },
-  {
-   "title": "Salus Aviation to build new H145 main transmission overhaul facility",
-   "source": "Vertical Mag",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeVhzbmJJSGtlSTNFYUNEN3lKdm5MZjMxSk1UcjVRb194MTJoc0Z1aU9QTi14MTE3TV92d3N2WmVYeUN0aFBWc0hIdVJVNHZNUXNPbjR0Y3FNcWVsdi1NdnZvNVdrWFRpb3RmTlZ4T0pxVkR2Rkk0LXJCUktQeTBOY2lta1ZRY2NhYjdMek1hanh2VmJuOGQ1WVFwb2hDaXBkTGtra0xobG5JcXVKc042bHp3?oc=5",
-   "published": "2026-12-01T13:59+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c565",
-   "prio": 0
-  },
-  {
-   "title": "La belga Ascencio se refuerza en España con la compra del parque comercial Entre Nasas de Sevilla por 41,3 millones",
-   "source": "El Economista",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNdjgyWHdYazZYWHNyWXQ0ekNkS2dXazkzRC1qMFFmaDdobUE5QXE5YTlRQUJ4RkNrZ2VqLXl0Yi1fQ25SaTJJbGhjN3QzRnZILU5SV3hUd2pEMXhqbEZLQndrRGlmeFFIQW5VazZ2VGJ1clJ3T0pqY3ZybnVqU1FzNElzbUo1ZE1YeGJVVTNDYmxFSmRpUUNXOFg0dzh1Vl9sWFJRaUxudWtqdE1jMHZib2R4WjJmcVFJckMwZ2phWThwZUlIUHdNLWZVWFEyZ1ZsUzU3eDdLcGFWVm5MeVBSLVlFdENuNHI0RXJYNG9tWmQxNWZZTVU1QV9Bd1hpZVhaa3dueUh5c2tvUTI0em1RX1RiOHFLUVF1MXVENVRR0gGIAkFVX3lxTFBIWXVPck5wZFNmQ3pIaEZndGdNTXdGeXJGSGlNdUdYaXBFRXVjYk9uSmF2QmFnR0k1UVRqMEhJclV2cGlVVHBzWllxNVBNNXVrbEFneTYzZGw3UkdQcmhhQjBMcVpSRjJiMlVSMU5IY0wyT1ByY3pvVHdwaWFMVmlXS2lSc2xaQUZNbjBET01DTGRRYS1iV0VhbU5tZlJlRWJHdGczeFpWdm9DWU1HSHVWQ3p3WWdyaEVldllCc2Z0bzFvNWdJU1hrQ3lqU2hUN2NWTTg5QkQ3X25RV2VGVE50SnotZUlwY1RRaDBSbzVzb0xPV082OERpZzZ1SFlvQmdKMHplckROcg?oc=5",
-   "published": "2026-12-01T13:58+00:00",
-   "excerpt": "",
-   "feed": "elEconomista (vía Google News)",
-   "lang": "ES",
-   "topic": "general",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c566",
-   "prio": 6
-  },
-  {
-   "title": "British Airways is Offering Veteran Crew Members Voluntary Redundancy: Are They Too Expensive For the Airline?",
-   "source": "PYOK",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVWxHeHk3aWpSdzZ2Q0VxcnNRMHNmYzZRV1JxdWFfWjBDcTN6dnpBa3l1cG1RdFl6X2dILWFvOG1QVUhDX0UtTDRfMTc2NXFsdE4wU2pLRkMxNnFFZFc4N2ZzTWE1Y0lQNlhoSTR0dW5LUnhlR2pBTE9Ia3Z4WEtxMENzUVZ1dmJUblR4cmE4cDJ3amc4SU85RlNRYU9pSmpUbEJDc1Q0Mm1STFJtRDZPSmZsd0pmb1FtbUVhbFcwRGZ5QmZlUUFQZ2RMY3VnaDBKUnM4UEszMlAwVV9xNnBNaWIzdktuU2FNYUlV?oc=5",
-   "published": "2026-12-01T13:56+00:00",
-   "excerpt": "",
-   "feed": "Google News – British Airways / Aer Lingus / IAG",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "alsoIn": [
-    "Mainly Miles",
-    "The Aviation Hub"
-   ],
-   "id": "c567",
-   "prio": 7
-  },
-  {
-   "title": "Alaska Drops Two West Coast Routes",
-   "source": "AirlineGeeks",
-   "url": "https://airlinegeeks.com/2026/12/01/alaska-drops-two-west-coast-routes/",
-   "published": "2026-12-01T13:55+00:00",
-   "excerpt": "The carrier said it is aligning its network with customer demand.",
-   "feed": "AirlineGeeks",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": false,
-   "image": "",
-   "id": "c568",
-   "prio": 0
-  },
-  {
-   "title": "Cómo el factor precio está condicionando las reservas del puente y la Navidad",
-   "source": "Hosteltur",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS3RkRVB4RWFjMkVtazlyZ3RDTThoMlpmLTRXSVZpVjlwcHplQjdZVDQzM1ZYd016bFhDTlZzOE9WaWFIR0pLQTNIZHBzbFIwQ0JHSm9YZmtJS3JFM0NZSXl3bTgyWWlmaGdjTjB6clZyN0xCV1h1UktsbFoydmwyRDdlZ3NIbmdXRkJmejRFMGJmUWYwMnBBOXFSbmM2eXh6UERTd1BvOGFZeXhfcThrcnFudXcwdw?oc=5",
-   "published": "2026-12-01T13:40+00:00",
-   "excerpt": "",
-   "feed": "Hosteltur (vía Google News)",
-   "lang": "ES",
-   "topic": "turismo",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c569",
-   "prio": 2
-  },
-  {
-   "title": "AI in aviation maintenance: A powerful tool, but no substitute for human judgment",
-   "source": "Vertical Mag",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1VIRFR6aFNoclJKZENfSlRNSGoxbXZ1NlNCZzIxb1YwZkk2TmxnZGdCS0N4MkJUQnpfZFdCN2NFQ2FLZ1lEV2c2bFJ2eVJ2Uk41cnpZSDJlcFRvc05mRGptOTE2c3BJVDNvS3RCTDNVMkE5NUhUWmdkWkUtenN1WFh2UF82NF9YT0gtNmtsbmRZZjdNOUo4N1pPelpJT05FMWRaRGVxMUM2Z0w1Znc?oc=5",
-   "published": "2026-12-01T13:36+00:00",
-   "excerpt": "",
-   "feed": "Google News – MRO / engines",
-   "lang": "EN",
-   "topic": "mro",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c570",
-   "prio": 2
-  },
-  {
-   "title": "Bahía Príncipe acelera la transformación de su cartera en su nueva etapa con Hyatt",
-   "source": "Hosteltur",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFVsemNUV19YUV9qVk1aRzY5cFFFMzZCRHNMWHV4ckJ6MTl0SHNXalEyMGhQVzFURjQ5eGJwWWExTHN0RmlhYzl1QkphbndILXYta3FZcnZYR09QMGxMNXU3ck9NWUJoZUQzOHZ2Yl94NkZnSmlmNEFvRlZ6V1VNemZKc1VBUXZta0RnSlhaY2txTjVsV0JrNnpXU0FsU3NVNDBoQ2NOc1A5bFVNVXFFd1N3TmxLQ1A1Y3ZWNA?oc=5",
-   "published": "2026-12-01T13:34+00:00",
-   "excerpt": "",
-   "feed": "Hosteltur (vía Google News)",
-   "lang": "ES",
-   "topic": "turismo",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c571",
-   "prio": 0
-  },
-  {
-   "title": "OGold launches Layla, an AI-powered assistant transforming how customers invest in gold and silver",
-   "source": "Gulf News",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQm96TjR5ZV9za3d4TGhZcnhZMEswX3V5MHlSOV9acHJsaDAtLXFyS2FoUkc2X0dad2pxVm9ERXZwb3pYamNwNlpHa0V4MW95akR1S1RQNVhiYV9xTkROM3VJLUo2c01DRTdqLWtwSkJMVDFJc1M4S0J1QzhQUzVGRGNEd3JFRWFGNEZaSjRSUjVDMXBZdHRJSUR0djJQWFI2bTB5V3U5Q1ZVTTFvYTlmVGpDdlVEQ3RxWF84MEhjOER6dnBFM3R2OGZhYkJhaF9LcmhheXFCaHRUT3hyZVlXUXd3ZU1zY2VfbHfSAfwBQVVfeXFMTU1GWFVESFhQZWN6ZE9ESzVWeEZmWnltMEV4bzkyaHh2YjlzSmwyV21YZTJLMF9qVGdZVjN6X0lBQnZJMHhUYUhPYnVDdUJSdGFHNzZSM21ZUG1wQTQ3VFNaQ3h0ZUZmME9YcnJYaTUxR19aTEswd291X1JSLXFuZVRwTFZvNlFPLXB6UEo3TzdOb2ExTjNzRHpLR3VPY1NpQnh2LWxIbXhRSWg4UVQzdklialB4aXhONGZxUnloV28yencya282YkJsX1JscGhGNDA3SVY4NnBRSXJ3ZWdnT0I0OWxsckhaMFluTnFnS1VOeWpRazNMQ1pOcTZ3?oc=5",
-   "published": "2026-12-01T13:33+00:00",
-   "excerpt": "",
-   "feed": "Gulf News (vía Google News)",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c572",
-   "prio": 0
-  },
-  {
-   "title": "Lufthansa, Cabin Crew Union Reach Long-Term Deal",
-   "source": "Aviation Week",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMk8tM1B2eEVBLUtEaVpzWVctcVFHb2hRLWRJQ3ZFNVN3YXpzNWwtczJnaGRYcnRNRjhKVDZiS2VTNHE5b3BVOExBcGZQeGdFQjFKbXBFSW1FV1RzMFp2TGpjQ3NPOXctRkN6T3ljcDBDTnZNNExRMU5LS01xTHFmai04d0Z2UnZ6YkdDWmJGX0pFRG5qRnNlTFI4MWtQR2ZQOTZUYmlR?oc=5",
-   "published": "2026-12-01T13:27+00:00",
-   "excerpt": "",
-   "feed": "Aviation Week – Air Transport (vía Google News)",
-   "lang": "EN",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c573",
-   "prio": 2
-  },
-  {
-   "title": "Iberia extiende el internet gratuito a sus aviones de corto radio",
-   "source": "Preferente.com",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQazZXZUIyUmdJdkhkcWR6eXBranZkOHc0X2E4aEJaemJUS25PVlUtMWFJNGtmMjd4elhSMjdqVXZHM3VYTndqYlhBdU1aUWJpN0VjaU1ldjM4WWVVRk5BRmNCanozWWRQT0huc3VnYmpqQkgxaUhlLTkxMHNqUktzcDRqSVVKdTB4aTN1SDItcC1ZNU8xblB3UXQtSVZYYjBDelVCb0hjQmxnWTh3OTVPVEhHbE9LeUpNM0NSZ29ncGhIdjJxNERfVDZhQlpXaEhPalZCbVU5ZHNlaUpFcVJqVGRpdlpDQQ?oc=5",
-   "published": "2026-12-01T13:26+00:00",
-   "excerpt": "",
-   "feed": "Google News – Iberia / Vueling / IAG",
-   "lang": "ES",
-   "topic": "aerolineas",
-   "viaGoogle": true,
-   "image": "",
-   "id": "c574",
-   "prio": 5
   }
  ]
 }
