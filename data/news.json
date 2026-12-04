@@ -19805,24 +19805,82 @@
  },
  {
   "id": "b-aena-prohibe-air-europa-787-canarias",
-  "kind": "brief",
-  "title": "Aena veta a Air Europa operar con Boeing 787 en un aeropuerto de Canarias, según la aerolínea",
-  "summary": "Nuevo choque entre Air Europa y Aena, a la que la aerolínea acusa de trato discriminatorio en Barajas: ahora le impediría volar con 787 en Canarias.",
-  "en": {
-   "title": "Aena reportedly bars Air Europa from flying Boeing 787s at a Canary Islands airport",
-   "summary": "The latest clash between Air Europa and Aena, which the airline accuses of discriminatory treatment at Barajas: the operator would now stop it flying 787s in the Canaries."
-  },
-  "source": "Preferente",
-  "url": "https://www.preferente.com/noticias-de-transportes/noticias-de-aerolineas/canarias-aena-prohibe-a-air-europa-volar-con-boeing-787-353237.html",
-  "thumb": "https://www.preferente.com/wp-content/uploads/2025/03/Air-Europa-B787-Take-off.jpg",
-  "publishedAt": "2026-12-02",
-  "category": "REG",
-  "aiScore": 70,
+  "title": "Aena impide a Air Europa usar sus Boeing 787 en Madrid-Gran Canaria en el verano de 2027",
+  "category": "APT",
+  "publishedAt": "2026-12-03",
+  "source": "PYOK",
+  "url": "https://www.paddleyourownkanoo.com/2026/12/03/spanish-airport-operator-bans-air-europa-from-flying-boeing-787-dreamliners-to-gran-canaria/",
+  "summary": "Aena ha vetado que Air Europa opere con Boeing 787 la ruta Madrid-Gran Canaria en plena temporada de verano de 2027, cuando quería ganar capacidad. Es un nuevo choque en su disputa por Barajas, que la aerolínea ha llevado al Tribunal Supremo.",
+  "body": [
+   {
+    "t": "Aena ha prohibido a Air Europa operar con aviones Boeing 787 Dreamliner la ruta entre Madrid-Barajas y Gran Canaria en lo más alto de la temporada de verano de 2027, según publicó el 3 de diciembre el medio especializado PaddleYourOwnKanoo, que cita como primera fuente a Preferente. La aerolínea quería usar ese avión de fuselaje ancho para atender una demanda creciente.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Ninguna de las dos fuentes recoge el motivo que da Aena para esta restricción ni una reacción directa de Air Europa. InsideFlyer resume que el veto llega pese a los planes de la compañía de añadir capacidad en esa ruta en el periodo de más demanda.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El veto se suma a una disputa cada vez más tensa. Air Europa sostiene que Aena favorece a Iberia y ha recurrido ante el Tribunal Supremo el plan de inversiones del gestor para Barajas, que a su juicio se centra en la Terminal 4, base de Iberia, y relega las terminales 1 y 2, desde las que opera Air Europa.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Según las fuentes, Aena ha reservado 1.200 millones de euros para la T4 y 261 millones para las terminales 1, 2 y 3 hasta 2034, y justifica el reparto por las distintas necesidades de demanda de cada terminal. Air Europa prepara además la llegada de sus Airbus A350 y espera la entrada de Turkish Airlines, que invertirá 300 millones de euros por el 26,5% de su capital, operación que debería cerrarse a principios de 2027.",
+    "s": [
+     1,
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "PaddleYourOwnKanoo",
+    "url": "https://www.paddleyourownkanoo.com/2026/12/03/spanish-airport-operator-bans-air-europa-from-flying-boeing-787-dreamliners-to-gran-canaria/",
+    "date": "2026-12-03"
+   },
+   {
+    "name": "InsideFlyer",
+    "url": "https://www.insideflyer.com/posts/air-europas-summer-2027-dreamliner-plan-faces-an-airport-ban/",
+    "date": "2026-12-03"
+   }
+  ],
+  "why": "Limita el crecimiento de Air Europa en una ruta doméstica en la que compite con Iberia y alimenta su pleito con Aena por Barajas, cuyo desenlace marcará cuánto puede crecer el principal rival de Iberia en su hub.",
   "iagImpact": "indirecto",
   "europe": true,
-  "paywall": true,
-  "addedAt": "2026-12-02T11:09:23Z",
-  "addedBy": "claude"
+  "aiScore": 68,
+  "photoSource": "PaddleYourOwnKanoo",
+  "art": {
+   "kind": "route",
+   "title": "Ruta afectada por el veto al Boeing 787",
+   "badge": "Verano 2027",
+   "points": [
+    {
+     "code": "MAD",
+     "city": "Madrid",
+     "lat": 40.47,
+     "lon": -3.56
+    },
+    {
+     "code": "LPA",
+     "city": "Gran Canaria",
+     "lat": 27.93,
+     "lon": -15.39
+    }
+   ]
+  },
+  "imageId": "b-aena-prohibe-air-europa-787-canarias",
+  "addedAt": "2026-12-04T08:55:00Z",
+  "addedBy": "claude",
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/8ac30423-35f9-499b-9c93-76fd93f16332.jpeg"
  },
  {
   "id": "b-turoperadores-recortar-comisiones-agencias",
@@ -22528,5 +22586,282 @@
     }
    ]
   }
+ },
+ {
+  "id": "wizz-air-noviembre-2026-5-77-millones",
+  "title": "Wizz Air transporta 5,77 millones de pasajeros en noviembre, un 10% más, y su ocupación cae",
+  "category": "NET",
+  "publishedAt": "2026-12-02",
+  "source": "Travel Gossip",
+  "url": "https://travelgossip.co.uk/latestnews/wizz-air-passengers-up-10-in-november/",
+  "summary": "Wizz Air transportó 5,77 millones de pasajeros en noviembre, un 10% más que un año antes, pero su capacidad creció un 18,7%, hasta 6,88 millones de asientos, y la ocupación bajó 6,7 puntos, al 84%. En doce meses suma 81,1 millones de pasajeros, un 19,6% más.",
+  "body": [
+   {
+    "t": "Wizz Air transportó 5,77 millones de pasajeros en noviembre de 2026, un 10% más que en el mismo mes del año anterior, según los datos de tráfico publicados el 2 de diciembre y recogidos por Travel Gossip.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "La capacidad creció bastante más rápido: un 18,7%, hasta 6,88 millones de asientos. Como resultado, el factor de ocupación se situó en el 84%, 6,7 puntos menos que un año antes. NonRev Travel News lo cifra en el 83,9%, frente al 90,7% de noviembre de 2025.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "En los últimos doce meses, la aerolínea húngara suma 81,1 millones de pasajeros, un 19,6% más que en el periodo anterior, con una capacidad de 89,8 millones de asientos (un 20,7% más) y una ocupación del 90,3%, 0,8 puntos menos.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Según Travel Gossip, Wizz Air afirmó que se centra en maximizar los ingresos y limitar los vuelos no rentables en el actual entorno de precios altos del combustible. El mismo día, Ryanair comunicó 13,8 millones de pasajeros en noviembre, sin cambios, con una ocupación del 92%, recuerda NonRev Travel News.",
+    "s": [
+     1,
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Travel Gossip",
+    "url": "https://travelgossip.co.uk/latestnews/wizz-air-passengers-up-10-in-november/",
+    "date": "2026-12-02"
+   },
+   {
+    "name": "NonRev Travel News",
+    "url": "https://nonrevtravelnews.com/2026/12/02/wizz-airs-november-load-factor-drops-to-83-9-as-capacity-outruns-passengers/",
+    "date": "2026-12-02"
+   }
+  ],
+  "why": "Wizz Air sigue metiendo capacidad mucho más rápido que la demanda; la caída de ocupación anticipa presión en tarifas de corto radio europeo, incluidas rutas con España donde compite con Vueling e Iberia Express.",
+  "iagImpact": "indirecto",
+  "europe": true,
+  "aiScore": 62,
+  "photoSource": "NonRev Travel News",
+  "art": {
+   "kind": "bars",
+   "title": "Ocupación de Wizz Air en noviembre (%)",
+   "bars": [
+    {
+     "l": "2025",
+     "v": 90.7,
+     "t": "90,7%"
+    },
+    {
+     "l": "2026",
+     "v": 83.9,
+     "t": "83,9%"
+    }
+   ]
+  },
+  "imageId": "wizz-air-noviembre-2026-5-77-millones",
+  "addedAt": "2026-12-04T08:55:00Z",
+  "addedBy": "claude",
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/2b13a5f9-be52-4124-b2a6-51a017bc1747.jpeg"
+ },
+ {
+  "id": "aena-puente-diciembre-2026-27365-operaciones",
+  "title": "Aena programa 27.365 vuelos en el puente de diciembre y Vueling suma 2.800 en su red",
+  "category": "APT",
+  "publishedAt": "2026-12-04",
+  "source": "Nexotur",
+  "url": "https://nexotur.com/aena-programa-27-365-operaciones-durante-el-puente-de-diciembre/",
+  "summary": "La red de Aena programa 27.365 operaciones entre el 4 y el 8 de diciembre, un 22,7% más que en el puente de 2025, que tuvo un día menos. Madrid-Barajas suma 6.281 vuelos (un 34,8% más) y El Prat, 4.454; Vueling opera unos 2.800 vuelos en toda su red.",
+  "body": [
+   {
+    "t": "Los aeropuertos de la red de Aena tienen programadas 27.365 operaciones durante el puente de la Constitución y la Inmaculada, entre el viernes 4 y el martes 8 de diciembre de 2026, según publicó Nexotur. La cifra supone un 22,7% más que las 22.307 del periodo equivalente de 2025, aunque este año el puente dura cinco días frente a cuatro.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "En media diaria, las operaciones bajan un 1,9%: unas 5.473 al día frente a 5.577 en 2025. El día de más tráfico es el viernes 4, con 6.010 vuelos, seguido del domingo 6, con 5.609.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Madrid-Barajas concentra 6.281 operaciones, un 34,8% más que las 4.660 de 2025, con 1.365 el viernes. Le siguen Barcelona-El Prat, con 4.454 (un 20,5% más); Gran Canaria, con 2.046 (un 18,3% más); Málaga-Costa del Sol, con 2.002 (un 22,4% más), y Palma de Mallorca, con 1.395 (un 11,9% más).",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Entre las aerolíneas, Vueling, del grupo IAG, prevé operar unos 2.800 vuelos y más de 500.000 plazas en toda su red en esas fechas, según un comunicado de la compañía recogido por Forbes. Solo con Bilbao programa más de 300 vuelos y más de 57.000 plazas.",
+    "s": [
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Nexotur",
+    "url": "https://nexotur.com/aena-programa-27-365-operaciones-durante-el-puente-de-diciembre/",
+    "date": "2026-12-04"
+   },
+   {
+    "name": "Forbes España",
+    "url": "https://forbes.es/ultima-hora/1081181/vueling-operara-mas-de-300-vuelos-con-el-aeropuerto-de-bilbao-en-el-puente-de-la-constitucion/",
+    "date": "2026-12-03"
+   }
+  ],
+  "why": "El puente mide la demanda doméstica de diciembre en los hubs de IAG: Barajas es el aeropuerto que más crece, El Prat sube un 20,5% y Vueling mueve más de medio millón de plazas, aunque la media diaria de Aena baja.",
+  "iagImpact": "directo",
+  "europe": true,
+  "aiScore": 50,
+  "photoSource": "Forbes España",
+  "art": {
+   "kind": "bars",
+   "title": "Operaciones en el puente de diciembre (red de Aena)",
+   "bars": [
+    {
+     "l": "2025 (4 días)",
+     "v": 22307,
+     "t": "22.307"
+    },
+    {
+     "l": "2026 (5 días)",
+     "v": 27365,
+     "t": "27.365"
+    }
+   ]
+  },
+  "imageId": "aena-puente-diciembre-2026-27365-operaciones",
+  "addedAt": "2026-12-04T08:55:00Z",
+  "addedBy": "claude",
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/aabf6c5c-a2f2-4559-be8a-b21fcc8e2872.jpeg"
+ },
+ {
+  "id": "binter-sevilla-san-sebastian-coruna-508000-plazas",
+  "title": "Binter suma casi 508.000 plazas en sus rutas de Canarias con Sevilla, San Sebastián y A Coruña",
+  "category": "NET",
+  "publishedAt": "2026-12-04",
+  "source": "Airline92",
+  "url": "https://www.airline92.com/noticias/companias-aereas/noticias-espana/binter-cumple-ano-sevilla-cinco-san-sebastian-coruna-casi-508/",
+  "summary": "Binter ha ofertado casi 508.000 plazas desde que abrió sus rutas de Canarias con Sevilla, hace un año, y con San Sebastián y A Coruña, hace cinco. En Sevilla suma 138.072 plazas en 1.046 vuelos, con diez frecuencias semanales con Gran Canaria y Tenerife.",
+  "body": [
+   {
+    "t": "Binter ha ofertado casi 508.000 plazas en sus rutas entre Canarias y Sevilla, San Sebastián y A Coruña desde que las puso en marcha, según datos de la aerolínea recogidos por Airline92 y elDiario.es. La ruta con Sevilla cumple un año y las de San Sebastián y A Coruña, cinco.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "En su primer año, la conexión con Sevilla, que empezó el 1 de diciembre de 2025, ha sumado 138.072 plazas en 1.046 vuelos. La aerolínea opera diez vuelos directos semanales, cinco desde Tenerife Norte y cinco desde Gran Canaria, y asegura que se están cumpliendo los objetivos iniciales.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Las rutas con San Sebastián y A Coruña, abiertas en diciembre de 2021 desde Gran Canaria con dos frecuencias semanales, acumulan más de 183.400 plazas en 1.390 vuelos y más de 186.200 plazas en 1.411 vuelos, respectivamente.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Las tres rutas se operan con Embraer E195-E2. Según Airline92, Binter cerró en octubre la financiación de nueve aviones más de este modelo, con entregas desde 2027, con lo que su flota de E195-E2 llegará a 25 unidades.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Airline92",
+    "url": "https://www.airline92.com/noticias/companias-aereas/noticias-espana/binter-cumple-ano-sevilla-cinco-san-sebastian-coruna-casi-508/",
+    "date": "2026-12-04"
+   },
+   {
+    "name": "elDiario.es",
+    "url": "https://www.eldiario.es/canariasahora/lapalmaahora/economia/binter-cumple-ano-vuelos-sevilla-cinco-san-sebastian-coruna_1_13712345.html",
+    "date": "2026-12-02"
+   }
+  ],
+  "why": "Binter consolida rutas directas entre Canarias y aeropuertos regionales peninsulares, un mercado en el que compite con Vueling, Iberia y Air Europa, y crece con nuevos E195-E2 desde 2027.",
+  "europe": true,
+  "aiScore": 45,
+  "photoSource": "elDiario.es",
+  "art": {
+   "kind": "big",
+   "value": "508.000",
+   "label": "plazas ofertadas en las rutas con Sevilla, San Sebastián y A Coruña",
+   "sub": "Desde su apertura"
+  },
+  "imageId": "binter-sevilla-san-sebastian-coruna-508000-plazas",
+  "addedAt": "2026-12-04T08:55:00Z",
+  "addedBy": "claude",
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/157fcd27-b299-49f6-920a-dcdba9a833eb.jpeg"
+ },
+ {
+  "id": "sepi-plus-ultra-volotea-250-millones-rescate",
+  "title": "Plus Ultra y Volotea deben más de 250 millones del rescate público al llegar el nuevo Gobierno",
+  "category": "REG",
+  "publishedAt": "2026-12-04",
+  "source": "El Nacional",
+  "url": "https://www.elnacional.cat/oneconomia/es/empresas/nuevo-gobierno-hereda-dos-aerolineas-quiebra-250-millones-devolver_1735614_102.html",
+  "summary": "Plus Ultra y Volotea, en crisis, no han devuelto los más de 250 millones que recibieron de la SEPI en la pandemia. Volotea logró 200 millones y aplazó a julio de 2028 los 14,6 millones de intereses de 2026; Plus Ultra, 53 millones sin amortizar.",
+  "body": [
+   {
+    "t": "El nuevo Gobierno hereda dos aerolíneas en crisis, Plus Ultra y Volotea, que recibieron más de 250 millones de euros en ayudas públicas durante la pandemia y no han devuelto el rescate, según publicó el 4 de diciembre El Nacional. El diario atribuye la caída de las compañías más débiles a la crisis del combustible en el sector aéreo.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Volotea recibió 200 millones de euros y solo ha pagado los intereses del préstamo de la SEPI. Según el diario, está en preconcurso de acreedores y estudia opciones como su venta; acordó aplazar hasta julio de 2028 los 14,6 millones de euros de intereses que vencían en 2026 y renegocia también sus préstamos con aval del ICO, de hasta 150 millones.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Plus Ultra recibió 53 millones de euros en marzo de 2021, no ha devuelto nada del principal y ha pagado unos 12 millones en intereses. Ha dejado de volar y de vender billetes y negocia un ERE para toda la plantilla; según fuentes sindicales citadas por el diario, reconoció esta semana que no tiene liquidez para pagar las nóminas pendientes ni las indemnizaciones.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El fondo de la SEPI para empresas estratégicas concedió 2.681 millones de euros, de los que el Estado ha recuperado 1.737 millones, el 65%. Según El Nacional, 17 empresas aún le deben dinero y 11 de los 28 beneficiarios devolvieron la ayuda de forma anticipada.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "El Nacional",
+    "url": "https://www.elnacional.cat/oneconomia/es/empresas/nuevo-gobierno-hereda-dos-aerolineas-quiebra-250-millones-devolver_1735614_102.html",
+    "date": "2026-12-04"
+   }
+  ],
+  "why": "La suerte de Plus Ultra y Volotea depende ahora del nuevo Gobierno; su salida o venta liberaría capacidad y slots en Madrid y en aeropuertos regionales donde compiten con Iberia, Vueling y Air Europa.",
+  "europe": true,
+  "aiScore": 60,
+  "photoSource": "El Nacional",
+  "art": {
+   "kind": "bars",
+   "title": "Rescate de la SEPI (millones de euros)",
+   "bars": [
+    {
+     "l": "Volotea",
+     "v": 200,
+     "t": "200"
+    },
+    {
+     "l": "Plus Ultra",
+     "v": 53,
+     "t": "53"
+    }
+   ]
+  },
+  "imageId": "sepi-plus-ultra-volotea-250-millones-rescate",
+  "addedAt": "2026-12-04T08:55:00Z",
+  "addedBy": "claude",
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/feb967aa-ce3b-42ab-988b-d06995398b3a.jpeg"
  }
 ]
