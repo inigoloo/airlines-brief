@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-04T09:22+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-04T10:23+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -39,11 +39,12 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 1 ♥ · 2026-12-02 · STR · Destacada · aiScore 62 · The Irish Times · Aer Lingus negocia con los sindicatos 500 salidas voluntarias antes del 12 de diciembre
 - 1 ♥ · 2026-12-03 · MRO · Destacada · aiScore 40 · AviTrader · IAG Engine Tech ficha a Laïla Nouasri, de Air Canada, para dirigir su estrategia de proveedores
 - 1 ♥ · 2026-12-03 · FLT · Destacada · aiScore 64 · El Español · Air Europa tendrá en propiedad parte de sus A350 y recibe ocho Boeing 737 MAX en 2026
+- 1 ♥ · 2026-12-03 · STR · Destacada · aiScore 66 · Aerospace Global News · Air France-KLM pasa a llamarse Aravel Group antes de integrar SAS y renueva a Smith hasta 2030
 
 ## Likes por sección (noticias · likes)
 
 - FIN: 53 noticias · 19 likes
-- STR: 45 noticias · 16 likes
+- STR: 45 noticias · 17 likes
 - NET: 83 noticias · 7 likes
 - FLT: 39 noticias · 4 likes
 - CUS: 24 noticias · 1 likes
@@ -54,7 +55,7 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 212 · 50
+- Destacada: 212 · 51
 - Breve: 160 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
