@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-03T18:23+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-04T08:23+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -42,10 +42,10 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Likes por sección (noticias · likes)
 
-- FIN: 54 noticias · 19 likes
+- FIN: 53 noticias · 19 likes
 - STR: 44 noticias · 16 likes
 - NET: 81 noticias · 7 likes
-- FLT: 40 noticias · 4 likes
+- FLT: 39 noticias · 4 likes
 - CUS: 24 noticias · 1 likes
 - MRO: 51 noticias · 1 likes
 - REG: 27 noticias · 1 likes
@@ -54,13 +54,12 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 209 · 50
+- Destacada: 207 · 50
 - Breve: 160 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
 
 - 2026-10-22 · FIN · aiScore 80 · American logra ingresos récord en el 3T, pero el combustible la lleva a prever pérdidas en 2026
-- 2026-10-19 · FLT · aiScore 87 · Iberia apunta a 150 aviones, con unos 70 de largo radio
 - 2026-10-21 · FIN · aiScore 90 · United: ingresos récord en el 3T, pero el combustible recorta el beneficio y la guía del 4T
 - 2026-10-27 · FLT · aiScore 82 · Boeing reduce su pérdida a 116 M$ en el 3T y eleva su cartera a un récord de 745.000 M$
 - 2026-10-28 · FIN · aiScore 72 · Aena gana 1.774,7 millones hasta septiembre (+12,4%) con 257,2 millones de pasajeros en España
@@ -84,3 +83,4 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 2026-11-24 · REG · aiScore 74 · Los Comunes preparan un informe muy crítico con la tercera pista de Heathrow, según el FT
 - 2026-11-25 · APT · aiScore 70 · El Supremo admite el recurso de El Prat contra el DORA III y las obras previas a la ampliación
 - 2026-11-26 · FIN · aiScore 72 · El queroseno caro recorta los márgenes de IAG, Ryanair y easyJet y complica los planes de 2027
+- 2026-11-26 · APT · aiScore 76 · Los Comunes piden aparcar la tercera pista de Heathrow: el Gobierno no ha justificado el plan
