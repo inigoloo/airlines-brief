@@ -564,43 +564,53 @@
   },
   {
    "fecha": "2026-12-07",
-   "hora": "2026-12-07T08:25:00Z",
+   "hora": "2026-12-07T11:25:00Z",
    "id": "b-vueling-primer-737-max",
    "titulo": "Vueling primer 737 MAX 8-200",
-   "accion": "conversion-lanzada"
+   "accion": "reintento-lanzado"
   },
   {
    "fecha": "2026-12-07",
-   "hora": "2026-12-07T08:25:00Z",
+   "hora": "2026-12-07T11:25:00Z",
    "id": "b-aer-lingus-salon-jfk-t6",
    "titulo": "Aer Lingus salón JFK T6",
-   "accion": "conversion-lanzada"
+   "accion": "reintento-lanzado"
   },
   {
    "fecha": "2026-12-07",
-   "hora": "2026-12-07T08:25:00Z",
+   "hora": "2026-12-07T11:25:00Z",
    "id": "b-iberia-canarias-agencias",
    "titulo": "Iberia campaña agencias Canarias",
-   "accion": "conversion-lanzada"
+   "accion": "reintento-lanzado"
   },
   {
    "fecha": "2026-12-07",
-   "hora": "2026-12-07T10:24:00Z",
+   "hora": "2026-12-07T11:25:00Z",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwU0hEMkV1TEc1dHVoTDc4OWJkdjJEMjVMN1dtOUtZR25haFUtNlluSDFUcFVxbEFCMjhoelI5TnRsa0JXYzFRNEgyU2JTWGtObzBqVnRuWC1FdWdaT05vTVFULTlLRkFMMkNjMFp3TEIyVmM?oc=5",
-   "titulo": "Lufthansa Technik nueve meses (c111): reenviada a la pasada de Destacadas de las 11:40 por no aparecer en news.json",
-   "accion": "para-la-pasada"
+   "titulo": "Lufthansa Technik nueve meses (c111): lanzada en la pasada horaria de las 12:22 (reintento de la lista para la pasada)",
+   "accion": "lanzada"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "2026-12-07T11:25:00Z",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWTh0RkJUMjdsMU43NHpmZHRjWE50VGt4ZnZKUzJDUC0xU0VTZFdOVC1zdy1TV3BsVjdpX3kzek4yaURrbEdLUGJHTlhVOW1CSDN4YWJESzlkRmRQMllrbWpfRjh6bm4wZUR5Ykh6OTdLYVBsUW1SQktDLXJ6clhXYmlONDBmTmVmMzlsakFzT3pDeVdDTWV1dXk1b2lUUkxnR1lXS25tRGRUYUhRcUZnMmNtZ3NZS2ZQYmljd1lHYUI1ZnlhZlRJUjBiSzY2RlNXNE9UUW1B?oc=5",
+   "titulo": "Wizz Air semestre (Kalkine): resultados publicados el 12-nov; artículo tardío",
+   "accion": "no-urgente"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "2026-12-07T11:25:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMktKYmFJY2l4VjIyQU16SE9XYW14cUhOdWtab2pyWENOYUhwMHNIUEdQLXNBQnk2eUFiX01TbV9NNDNHM2d3c3pkUDhweWVDYmNiV3ZaTnl2cjF3WmVZRjdZeGY5R0hJUGRfU0dnNTB4a2hkOTlXM0VZX2t2dW9PQ0tKaURhcmcyVUxLc1FJdkkxbkRMTFdCaDNhZDZrMUpqME9xYXpUejNIcFhESkJSRVBXUXNPbXlGUHRqX3FyMElndnM?oc=5",
+   "titulo": "Gobierno portugués defiende privatizar TAP (Mundo UR): cubierto por la Destacada de TAP de 06-dic",
+   "accion": "ya-publicada"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "2026-12-07T11:25:00Z",
+   "id": "b-iberia-zagreb-recorte-2027",
+   "titulo": "Iberia recorta vuelos Madrid-Zagreb verano 2027",
+   "accion": "conversion-lanzada"
   }
  ],
- "paraLaPasada": [
-  {
-   "hora": "2026-12-07T10:40:00Z",
-   "tipo": "nueva",
-   "empresa": "Lufthansa Technik",
-   "hecho": "Resultados de nueve meses 2026: ingresos +14% hasta 6.800 M€, EBIT ajustado +17%. Lanzada a las 08:25 UTC y no aparece en news.json; reintentar.",
-   "titular": "Lufthansa Technik Nine-Month Revenue Up 14% to 6.8 Billion Euros, Adjusted EBIT Rises 17%",
-   "medio": "Avi-Go (buscar el mismo hecho con WebSearch; el enlace de Google News no se abre)",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwU0hEMkV1TEc1dHVoTDc4OWJkdjJEMjVMN1dtOUtZR25haFUtNlluSDFUcFVxbEFCMjhoelI5TnRsa0JXYzFRNEgyU2JTWGtObzBqVnRuWC1FdWdaT05vTVFULTlLRkFMMkNjMFp3TEIyVmM?oc=5",
-   "id": "c111"
-  }
- ]
+ "paraLaPasada": []
 }
