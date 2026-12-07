@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-04T18:23+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-07T08:07+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -18,7 +18,6 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 2 ♥ · 2026-11-24 · NET · Destacada · aiScore 55 · Nexotur · Iberia y Air Europa descartan recortar plazas en verano pese a la subida del queroseno
 - 2 ♥ · 2026-11-25 · FIN · Destacada · aiScore 80 · Reuters · easyJet hunde un 89% su beneficio anual por el combustible y no da previsiones por Apollo
 - 2 ♥ · 2026-12-01 · FIN · Destacada · aiScore 70 · Cinco Días · Scope ve a IAG, Lufthansa y AF-KLM más resistentes que las low cost a la crisis del combustible
-- 1 ♥ · 2026-10-20 · STR · Destacada · aiScore 92 · The National (Bloomberg) · Ryanair anticipa la mayor subida de tarifas de la historia en Europa: hasta un 20% en 2027
 - 1 ♥ · 2026-10-28 · NET · Destacada · aiScore 45 · Iberia · Iberia amplía un 20% sus plazas a Andalucía y topa tarifas a 99 euros tras el accidente de Urda
 - 1 ♥ · 2026-11-09 · FLT · Destacada · aiScore 72 · AeroTime · Boeing recortará un 5% de la plantilla de aviones comerciales por el retraso en su producción
 - 1 ♥ · 2026-11-12 · NET · Destacada · aiScore 60 · Hosteltur · La red española de Aena crece un 3,5% en octubre: Barajas sube un 6,4% y El Prat, un 0,3%
@@ -43,11 +42,11 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Likes por sección (noticias · likes)
 
-- FIN: 53 noticias · 19 likes
-- STR: 50 noticias · 17 likes
-- NET: 87 noticias · 7 likes
+- FIN: 50 noticias · 19 likes
+- STR: 49 noticias · 16 likes
+- NET: 85 noticias · 7 likes
 - FLT: 39 noticias · 4 likes
-- CUS: 26 noticias · 1 likes
+- CUS: 24 noticias · 1 likes
 - MRO: 55 noticias · 1 likes
 - REG: 31 noticias · 1 likes
 - TUR: 14 noticias · 1 likes
@@ -55,13 +54,11 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 222 · 51
+- Destacada: 214 · 50
 - Breve: 173 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
 
-- 2026-10-22 · FIN · aiScore 80 · American logra ingresos récord en el 3T, pero el combustible la lleva a prever pérdidas en 2026
-- 2026-10-21 · FIN · aiScore 90 · United: ingresos récord en el 3T, pero el combustible recorta el beneficio y la guía del 4T
 - 2026-10-27 · FLT · aiScore 82 · Boeing reduce su pérdida a 116 M$ en el 3T y eleva su cartera a un récord de 745.000 M$
 - 2026-10-28 · FIN · aiScore 72 · Aena gana 1.774,7 millones hasta septiembre (+12,4%) con 257,2 millones de pasajeros en España
 - 2026-10-28 · FLT · aiScore 78 · Airbus eleva un 7% sus ingresos hasta septiembre y mantiene el objetivo de 870 entregas en 2026
@@ -85,3 +82,5 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 2026-11-25 · APT · aiScore 70 · El Supremo admite el recurso de El Prat contra el DORA III y las obras previas a la ampliación
 - 2026-11-26 · FIN · aiScore 72 · El queroseno caro recorta los márgenes de IAG, Ryanair y easyJet y complica los planes de 2027
 - 2026-11-26 · APT · aiScore 76 · Los Comunes piden aparcar la tercera pista de Heathrow: el Gobierno no ha justificado el plan
+- 2026-11-26 · APT · aiScore 72 · Heathrow pide recuperar vía tasas otros 304 millones de libras para preparar la tercera pista
+- 2026-11-27 · FIN · aiScore 76 · TAP vuelve a pérdidas hasta septiembre, 37,9 millones, por una factura de combustible al alza
