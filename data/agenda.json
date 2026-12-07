@@ -389,7 +389,7 @@
    "palabras": "easyJet.*Apollo|Apollo.*easyJet",
    "pendiente": "autorización de la Comisión Europea y cierre de la compra",
    "desde": "2026-11-11",
-   "rumores": 0,
+   "rumores": 3,
    "ultimaBusqueda": "2026-12-04 18:24"
   },
   {
@@ -398,7 +398,7 @@
    "palabras": "TAP.*Lufthansa|Lufthansa.*TAP",
    "pendiente": "autorizaciones y cierre de la compra del 49,9%",
    "desde": "2026-11-02",
-   "rumores": 0,
+   "rumores": 7,
    "ultimaBusqueda": "2026-12-04 18:24"
   },
   {
@@ -407,8 +407,8 @@
    "palabras": "Plus Ultra",
    "pendiente": "decisión de la SEPI, posible venta a Iberojet o concurso",
    "desde": "2026-11-23",
-   "rumores": 9,
-   "ultimaBusqueda": "2026-12-04 18:24"
+   "rumores": 16,
+   "ultimaBusqueda": "2026-12-07 13:30"
   },
   {
    "tema": "Air Europa: rescate, Turkish Airlines y procesos judiciales",
@@ -425,8 +425,8 @@
    "palabras": "Volotea.*(compr|venta|oferta|acreedor|Lexaudit)",
    "pendiente": "ofertas de compradores, negociación con acreedores y SEPI",
    "desde": "2026-12-03",
-   "rumores": 3,
-   "ultimaBusqueda": "2026-12-04 12:25"
+   "rumores": 2,
+   "ultimaBusqueda": "2026-12-07 13:30"
   }
  ],
  "urgentesVistos": [
@@ -610,6 +610,20 @@
    "id": "b-iberia-zagreb-recorte-2027",
    "titulo": "Iberia recorta vuelos Madrid-Zagreb verano 2027",
    "accion": "conversion-lanzada"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "2026-12-07T12:30:00Z",
+   "url": "https://www.infobae.com/america/agencias/2026/12/06/gobierno-de-portugal-dice-que-la-privatizacion-total-de-tap-debe-seguir-adelante-ahora/",
+   "titulo": "Lufthansa quiere el 100% de TAP tras ganar el 44,9% (c034): mismo hecho que la Destacada de TAP de 06-dic",
+   "accion": "ya-publicada"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "2026-12-07T12:30:00Z",
+   "id": "b-iberia-canarias-agencias",
+   "titulo": "Iberia campaña agencias Canarias",
+   "accion": "reintento-lanzado"
   }
  ],
  "paraLaPasada": []
