@@ -25739,22 +25739,82 @@
  },
  {
   "id": "b-lufthansa-tap-sin-oferta-vinculante",
-  "kind": "brief",
-  "title": "Lufthansa precisa que aún no ha presentado una oferta vinculante por el resto de TAP",
-  "summary": "El grupo alemán aclara que la propuesta por toda la aerolínea de la que se ha informado se refiere a la oferta no vinculante anunciada en octubre.",
-  "en": {
-   "title": "Lufthansa says it has not yet made a binding offer for the rest of TAP",
-   "summary": "The German group says reports of a bid for the whole airline refer to the non-binding full-takeover offer announced in October."
-  },
+  "title": "Lufthansa niega haber hecho una oferta vinculante por el 100% de TAP y celebra la venta total",
+  "category": "STR",
+  "publishedAt": "2026-12-07",
   "source": "Reuters (MarketScreener)",
   "url": "https://www.marketscreener.com/news/lufthansa-says-no-binding-bid-yet-for-complete-tap-takeover-ce7851d3da81ff25",
-  "publishedAt": "2026-12-07",
-  "category": "STR",
-  "aiScore": 68,
+  "summary": "Lufthansa aclaró el 7 de diciembre que no ha presentado una oferta vinculante por el resto de TAP: la propuesta por el 100% es la no vinculante de octubre. Aun así, «saluda expresamente» una privatización total, mientras el Gobierno luso niega acelerar plazos.",
+  "body": [
+   {
+    "t": "Lufthansa aseguró el lunes 7 de diciembre que todavía no ha presentado una oferta vinculante por el resto del capital de TAP Air Portugal, según Reuters. La aclaración llegó después de que Manager Magazin publicara, citando a un portavoz de la compañía, que el grupo alemán había pujado por toda la aerolínea.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Según Lufthansa, esa información se refería a la oferta no vinculante por la totalidad de TAP que se conoció en octubre, cuando Portugal la eligió para comprar hasta el 49,9% de la aerolínea por 1.200 millones de euros, frente a Air France-KLM. El resto del capital pertenece al Estado portugués y a los empleados de TAP, recuerda AirlineGeeks, que añade que las informaciones del domingo y el lunes hablaban de 2.550 millones de euros por el 100%.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "En respuesta a preguntas del diario portugués ECO, una fuente oficial de Lufthansa afirmó que el grupo «saluda expresamente la perspectiva de una privatización integral de TAP Air Portugal» y que mantiene contacto con los principales partidos portugueses desde que empezó el proceso. Su propuesta incluye 1.201 millones por el 49,9% y otros 1.351 millones por el 50,1% restante, de ellos 863 millones en efectivo y 488 millones en acciones. Según Lufthansa, una participación minoritaria ya permite unas sinergias de unos 450 millones de euros.",
+    "s": [
+     3
+    ]
+   },
+   {
+    "t": "El debate lo reabrió el secretario de Estado de Infraestructuras, Hugo Espírito Santo, en el congreso de la asociación de agencias APAVT: «Ahora sabemos que son 2.552 millones de euros que están disponibles para poner ahora». El ministro de Infraestructuras y Vivienda, Miguel Pinto Luz, replicó que «no hay aceleración absolutamente ninguna de los calendarios» y que la decisión debe tomarse en unos dos años, mientras el ministro de Economía, Manuel Castro Almeida, habló de «una óptima oportunidad que no debe desaprovecharse», según ECO.",
+    "s": [
+     3
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Reuters (MarketScreener)",
+    "url": "https://www.marketscreener.com/news/lufthansa-says-no-binding-bid-yet-for-complete-tap-takeover-ce7851d3da81ff25",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "AirlineGeeks",
+    "url": "https://airlinegeeks.com/2026/12/07/lufthansa-denies-new-binding-bid-to-acquire-100-of-tap-air-portugal/",
+    "date": "2026-12-07"
+   },
+   {
+    "name": "ECO",
+    "url": "https://eco.sapo.pt/2026/12/07/lufthansa-sauda-expressamente-privatizacao-integral-da-tap",
+    "date": "2026-12-07"
+   }
+  ],
+  "why": "Lufthansa se acerca al control total de TAP, rival de Iberia en Latinoamérica; un TAP integrado en Lufthansa reforzaría a su competidor en Lisboa frente al hub de IAG en Madrid.",
   "iagImpact": "indirecto",
   "europe": true,
-  "addedAt": "2026-12-08T11:09:22Z",
-  "addedBy": "claude"
+  "aiScore": 72,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/432732af-7650-43e3-b645-871a943d07ef.jpeg",
+  "imageId": "b-lufthansa-tap-sin-oferta-vinculante",
+  "photoSource": "AirlineGeeks",
+  "addedAt": "2026-12-08T12:29:46Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "bars",
+   "title": "Oferta de Lufthansa por TAP (millones de euros)",
+   "bars": [
+    {
+     "l": "49,9%",
+     "v": 1201,
+     "t": "1.201"
+    },
+    {
+     "l": "50,1% restante",
+     "v": 1351,
+     "t": "1.351"
+    }
+   ]
+  }
  },
  {
   "id": "b-ba-787-10-genx-heathrow",
@@ -25887,23 +25947,70 @@
  },
  {
   "id": "b-wizz-air-tarifas-menos-10",
-  "kind": "brief",
-  "title": "Wizz Air prevé subir sus tarifas menos de un 10% pese al encarecimiento del combustible",
-  "summary": "Su consejero delegado, József Váradi, sostiene que la aerolínea puede afrontar el alto precio del queroseno mucho mejor que la mayoría de las europeas.",
-  "en": {
-   "title": "Wizz Air expects fare rises of less than 10% despite costlier fuel",
-   "summary": "Chief executive József Váradi says the airline is far better placed than most European carriers to cope with high fuel prices."
-  },
-  "source": "Preferente",
-  "url": "https://www.preferente.com/rss1/wizz-air-fia-su-futuro-a-una-formula-entre-ryanair-e-iberia-353462.html",
-  "thumb": "https://www.preferente.com/wp-content/uploads/2023/12/wizz-ryanair.jpg",
-  "publishedAt": "2026-12-07",
+  "title": "Wizz Air prevé subir sus tarifas menos de un 10% gracias a sus coberturas de combustible",
   "category": "FIN",
-  "aiScore": 60,
+  "publishedAt": "2026-12-07",
+  "source": "Qué!",
+  "url": "https://www.que.es/2026/12/07/wizz-air-espana-30-millones-plazas/",
+  "summary": "Wizz Air subirá sus tarifas menos de un 10%, frente al 20% que ha apuntado Ryanair para el próximo verano, según su consejero delegado, József Váradi. La aerolínea húngara tiene cubierto el 82% de su combustible de invierno y el 51% del de verano.",
+  "body": [
+   {
+    "t": "El consejero delegado y fundador de Wizz Air, József Váradi, promete tarifas contenidas y subidas de precios por debajo del 10%, según recoge Qué! el 7 de diciembre a partir de una entrevista del directivo con Expansión. La cifra contrasta con el 20% que ha apuntado Ryanair para el próximo verano.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Váradi sostiene que las tarifas aéreas no siguen el ritmo de la inflación general y que han subido menos que productos como el pan, la leche o el detergente. La compañía defiende que juega con ventaja frente al encarecimiento del queroseno gracias a sus coberturas: tiene asegurado el 82% del combustible para el invierno y el 51% para el verano, según el medio.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "A ello suma su flota de A321neo, que consume en torno a un 20% menos de combustible. Aun así, el coste del carburante ha llevado a la aerolínea a moderar su crecimiento de invierno del 30% al 20%, según Qué!.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Wizz Air opera hoy 276 aviones y prevé llegar a 335 en 2030, y espera resolver a finales de 2027 sus problemas de motores. En España, donde tiene bases en Valencia, Madrid y Santiago de Compostela, aspira a pasar de unos 15 millones de plazas anuales a 30 millones en 2030.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Qué!",
+    "url": "https://www.que.es/2026/12/07/wizz-air-espana-30-millones-plazas/",
+    "date": "2026-12-07"
+   }
+  ],
+  "why": "Si Wizz Air sube precios bastante menos que Ryanair en 2027, aumentará la presión en tarifas sobre Vueling e Iberia Express en España, donde la húngara quiere duplicar su capacidad.",
   "iagImpact": "indirecto",
   "europe": true,
-  "addedAt": "2026-12-08T11:09:22Z",
-  "addedBy": "claude"
+  "aiScore": 60,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/c9cd9c9e-ea1c-4f49-9f5c-0cf28f9fd4ec.jpeg",
+  "imageId": "b-wizz-air-tarifas-menos-10",
+  "photoSource": "Flymag",
+  "addedAt": "2026-12-08T12:29:46Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "bars",
+   "title": "Subida de tarifas prevista para 2027 (%)",
+   "bars": [
+    {
+     "l": "Wizz Air",
+     "v": 10,
+     "t": "<10%"
+    },
+    {
+     "l": "Ryanair",
+     "v": 20,
+     "t": "20%"
+    }
+   ]
+  }
  },
  {
   "id": "b-dertour-espana-reservas-verano-2027",
