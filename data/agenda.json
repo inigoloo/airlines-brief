@@ -398,8 +398,8 @@
    "palabras": "TAP.*Lufthansa|Lufthansa.*TAP",
    "pendiente": "autorizaciones y cierre de la compra del 49,9%",
    "desde": "2026-11-02",
-   "rumores": 7,
-   "ultimaBusqueda": "2026-12-04 18:24"
+   "rumores": 5,
+   "ultimaBusqueda": "2026-12-08 13:30"
   },
   {
    "tema": "Futuro de Plus Ultra (venta, cierre o rescate)",
@@ -407,8 +407,8 @@
    "palabras": "Plus Ultra",
    "pendiente": "decisión de la SEPI, posible venta a Iberojet o concurso",
    "desde": "2026-11-23",
-   "rumores": 3,
-   "ultimaBusqueda": "2026-12-07 13:30"
+   "rumores": 1,
+   "ultimaBusqueda": "2026-12-08 13:30"
   },
   {
    "tema": "Air Europa: rescate, Turkish Airlines y procesos judiciales",
@@ -416,7 +416,7 @@
    "palabras": "Air Europa.*(Turkish|rescate|SEPI)|Turkish.*Air Europa",
    "pendiente": "entrada o ampliación de Turkish, devolución del rescate, resoluciones judiciales",
    "desde": "2026-11-01",
-   "rumores": 1,
+   "rumores": 0,
    "ultimaBusqueda": "2026-12-04 18:24"
   },
   {
@@ -425,7 +425,7 @@
    "palabras": "Volotea.*(compr|venta|oferta|acreedor|Lexaudit)",
    "pendiente": "ofertas de compradores, negociación con acreedores y SEPI",
    "desde": "2026-12-03",
-   "rumores": 1,
+   "rumores": 0,
    "ultimaBusqueda": "2026-12-07 13:30"
   }
  ],
@@ -645,6 +645,34 @@
    "hora": "2026-12-08T11:22:00Z",
    "id": "b-dertour-espana-reservas-verano-2027",
    "titulo": "b-dertour-espana-reservas-verano-2027",
+   "accion": "conversion-lanzada"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "2026-12-08T12:25:38Z",
+   "url": "https://www.tourinews.es (Plus Ultra aplaza concurso, 07-dic 20:34)",
+   "titulo": "Plus Ultra aplaza su concurso de acreedores (Tourinews; y Preferente 353452)",
+   "accion": "lanzada"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "2026-12-08T12:25:38Z",
+   "url": "https://www.preferente.com/rss1/avoris-entierra-la-compra-de-plus-ultra-es-imposible-353409.html",
+   "titulo": "Ávoris descarta la compra de Plus Ultra (Preferente; fecha por verificar)",
+   "accion": "lanzada"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "2026-12-08T12:25:38Z",
+   "id": "b-lufthansa-tap-sin-oferta-vinculante",
+   "titulo": "b-lufthansa-tap-sin-oferta-vinculante",
+   "accion": "conversion-lanzada"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "2026-12-08T12:25:38Z",
+   "id": "b-wizz-air-tarifas-menos-10",
+   "titulo": "b-wizz-air-tarifas-menos-10",
    "accion": "conversion-lanzada"
   }
  ],
