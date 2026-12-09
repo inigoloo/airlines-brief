@@ -13,15 +13,9 @@ Preparado el 9-dic-2026. Este documento recoge todo lo que vive en la cuenta de 
 
 ### 1. Conectores (en la cuenta nueva)
 
-En Enterprise, puede que el propietario de la organización tenga que habilitarlos antes.
-
-| Conector | Para qué | Quién lo usa |
-|---|---|---|
-| GitHub (app de Claude con acceso a `inigoloo/airlines-brief`) | Leer el repositorio, hacer commit y push, y lanzar el workflow `collect-feeds.yml` (`mcp__github__actions_run_trigger`) | Todas las tareas |
-| Cloudflare Developer Platform | Consultar y editar la base de datos D1 (configuración de la newsletter, ediciones, likes) | Mantenimiento manual (no las tareas diarias) |
-| Klaviyo | Subir las fotos de las Destacadas (`mcp__Klaviyo__upload_image_from_url`) y obtener una URL pública estable. Ya no se envían emails desde Klaviyo | Tarea de Destacadas |
-
-Si en Enterprise no se puede usar Klaviyo, hay que cambiar el paso 4 (FOTO) de la tarea de Destacadas por otro método de descarga de la imagen. Avisa al Claude de la cuenta nueva.
+- **GitHub** (imprescindible): app de Claude con acceso a `inigoloo/airlines-brief`. Sirve para leer el repositorio, hacer commit y push, y lanzar los procesos de GitHub (`mcp__github__actions_run_trigger`): `collect-feeds.yml` (recogida de noticias) y `fetch-image.yml` (descarga de la foto de cada Destacada).
+- **Cloudflare**: no hace falta. Las tareas no lo usan. La configuración de la newsletter se gestiona desde la propia web (panel «Próxima edición») y las ediciones se registran solas al generar el borrador con el .exe.
+- **Klaviyo**: ya no hace falta. Desde el 9-dic-2026 las fotos las descarga el proceso de GitHub `fetch-image.yml`.
 
 ### 2. Registro de diagnóstico de la tarea de Destacadas
 
