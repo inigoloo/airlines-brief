@@ -875,6 +875,34 @@
    "url": "",
    "titulo": "Pasada horaria 15:22 Madrid: recogida lanzada por REST (gh api dispatches) y commit Candidatas 14:24Z recibido. Urgentes: c173 no-urgente; c188/c354/c482 ya cubiertas. Breves con peso: ninguna nueva. Reintentos pendientes (b-wizz-quiebras, b-iberia-airhelp, b-ala-enaire, conversion-lanzada a 11:26Z): se reintentan en la pasada de 16:22 si siguen Breve. Eventos de hoy: ninguno pendiente. No se lanzó nada ni se borró nada.",
    "accion": "nota"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "2026-12-09T15:24:47Z",
+   "id": "b-iberia-airhelp-score-2026",
+   "titulo": "Iberia AirHelp Score (IAG directo)",
+   "accion": "reintento-lanzado"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "2026-12-09T15:24:47Z",
+   "id": "b-ala-enaire-tarifas-rebaja-4",
+   "titulo": "ALA celebra rebaja 4% tarifas Enaire 2027",
+   "accion": "reintento-lanzado"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "2026-12-09T15:24:47Z",
+   "id": "b-wizz-quiebras-aerolineas-europeas",
+   "titulo": "Wizz Air avisa de quiebras (aiScore 70)",
+   "accion": "reintento-lanzado"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "2026-12-09T15:24:47Z",
+   "url": "",
+   "titulo": "Pasada horaria 16:22 Madrid: recogida RSS lanzada por REST y commit Candidatas 15:24Z recibido. Urgentes: c201/c213/c372/c494 ya cubiertas; sin urgentes nuevas. Eventos de hoy: ninguno. Lanzados 3 reintentos de conversión (ids arriba). Poda de entradas antiguas no realizada: pendiente de confirmación del editor.",
+   "accion": "nota"
   }
  ],
  "paraLaPasada": []
