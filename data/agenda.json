@@ -390,7 +390,7 @@
    "pendiente": "autorización de la Comisión Europea y cierre de la compra",
    "desde": "2026-11-11",
    "rumores": 0,
-   "ultimaBusqueda": "2026-12-08 18:24"
+   "ultimaBusqueda": "2026-12-09 18:25"
   },
   {
    "tema": "Entrada de Lufthansa en TAP",
@@ -398,8 +398,8 @@
    "palabras": "TAP.*Lufthansa|Lufthansa.*TAP",
    "pendiente": "autorizaciones y cierre de la compra del 49,9%",
    "desde": "2026-11-02",
-   "rumores": 5,
-   "ultimaBusqueda": "2026-12-09 13:25"
+   "rumores": 7,
+   "ultimaBusqueda": "2026-12-09 18:25"
   },
   {
    "tema": "Futuro de Plus Ultra (venta, cierre o rescate)",
@@ -408,7 +408,7 @@
    "pendiente": "decisión de la SEPI, posible venta a Iberojet o concurso",
    "desde": "2026-11-23",
    "rumores": 3,
-   "ultimaBusqueda": "2026-12-09 13:25"
+   "ultimaBusqueda": "2026-12-09 18:25"
   },
   {
    "tema": "Air Europa: rescate, Turkish Airlines y procesos judiciales",
@@ -417,7 +417,7 @@
    "pendiente": "entrada o ampliación de Turkish, devolución del rescate, resoluciones judiciales",
    "desde": "2026-11-01",
    "rumores": 0,
-   "ultimaBusqueda": "2026-12-08 18:24"
+   "ultimaBusqueda": "2026-12-09 18:25"
   },
   {
    "tema": "Venta de Volotea (proceso de compradores)",
@@ -426,7 +426,7 @@
    "pendiente": "ofertas de compradores, negociación con acreedores y SEPI",
    "desde": "2026-12-03",
    "rumores": 0,
-   "ultimaBusqueda": "2026-12-08 18:24"
+   "ultimaBusqueda": "2026-12-09 18:25"
   }
  ],
  "urgentesVistos": [
@@ -909,6 +909,13 @@
    "hora": "2026-12-09T16:22:00Z",
    "url": "",
    "titulo": "Pasada horaria 17:22 Madrid: recogida lanzada por REST (gh api dispatches) y commit Candidatas 16:24Z recibido. Urgentes: 4, todas ya tratadas. Breves IAG/España con reintento ya usado (Iberia AirHelp, ALA Enaire, Iberia Canarias agencias): no se relanzan. Sin eventos pendientes de hoy. Sin lanzamientos.",
+   "accion": "nota"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "2026-12-09T18:25:00Z",
+   "url": "",
+   "titulo": "Pasada completa 18:22 Madrid: recogida lanzada por REST (gh api dispatches), commit Candidatas 17:24Z. Sin urgentes nuevas (las 3 ya tratadas); sin Breves que cumplan criterios; sin eventos pendientes de hoy. Búsquedas de temas (5): sin hecho nuevo. Rumores actualizados. No se lanzó nada a Destacadas. Nota: no se borró ninguna entrada (pendiente de confirmación del editor).",
    "accion": "nota"
   }
  ],
