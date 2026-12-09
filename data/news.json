@@ -27143,23 +27143,60 @@
  },
  {
   "id": "b-wizz-quiebras-aerolineas-europeas",
-  "kind": "brief",
-  "title": "El presidente de Wizz Air avisa de que habrá quiebras de aerolíneas europeas en los próximos meses",
-  "summary": "Según el directivo, los altos precios del combustible y la falta de liquidez ponen en riesgo de desaparición a algunas compañías del sector.",
-  "en": {
-   "title": "Wizz Air president warns of European airline failures in coming months",
-   "summary": "According to the executive, high fuel prices and a lack of liquidity put some of the sector's companies at risk of disappearing."
-  },
-  "source": "Cinco Días – Empresas",
-  "url": "https://cincodias.elpais.com/companias/2026-12-08/el-presidente-de-wizz-air-advierte-de-quiebras-de-aerolineas-europeas-en-los-proximos-meses.html",
-  "thumb": "https://imagenes.elpais.com/resizer/v2/ECXYGPEP7VDMHGIWMW7ZDFKAMA.jpg?auth=702ff99cfd66f2eeea30cb81a1a82b234078696637e12651b7b10710a71cb8d5",
-  "publishedAt": "2026-12-08",
+  "title": "El presidente de Wizz Air prevé más quiebras de aerolíneas europeas en un invierno «difícil»",
   "category": "STR",
-  "aiScore": 70,
+  "publishedAt": "2026-12-08",
+  "source": "EFE (Infobae)",
+  "url": "https://www.infobae.com/america/agencias/2026/12/08/lider-de-wizz-air-dice-que-un-dificil-invierno-llevara-a-aerolineas-a-la-quiebra/",
+  "summary": "József Váradi, presidente de Wizz Air, avisa de que las aerolíneas sin liquidez suficiente corren especial peligro este invierno por el alto precio del combustible. Prevé que en mayo o junio queden menos compañías en pie y que Wizz resista con unos 2.000 millones en caja.",
+  "body": [
+   {
+    "t": "El presidente de la aerolínea húngara de bajo coste Wizz Air, József Váradi, advirtió el martes 8 de diciembre de que varias aerolíneas europeas podrían desaparecer en los próximos meses, según recogió la agencia EFE desde Budapest a partir de declaraciones citadas por el portal económico portfolio.hu. Váradi señaló que «nuevas aerolíneas podrían quebrar en un invierno difícil».",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Según el directivo, corren un peligro especial las compañías «que no cuenten con suficiente liquidez», las que operan aviones más antiguos y las que no están cubiertas frente a las subidas del combustible. Váradi espera que en mayo o junio queden menos aerolíneas en pie que ahora. EFE vincula el encarecimiento del combustible a la guerra de Irán.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El presidente de Wizz Air explicó que algunas aerolíneas están pagando con retraso a aeropuertos, al Estado, a sus proveedores y a las empresas de leasing, y advirtió: «Esto solo puede ser una solución transitoria». También prevé que el precio del combustible siga alto durante 2027 y sostiene que solo podrán afrontar la situación las empresas con combustible almacenado y liquidez.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Sobre su propia compañía, Váradi afirmó que Wizz Air cuenta con unos 2.000 millones de euros en efectivo, lo que le da «una importante flexibilidad». La aerolínea opera unos 200 aviones, en su mayoría Airbus A320, y espera completar en 2028 su renovación de flota con el A321. En su último ejercicio fiscal, cerrado en marzo de 2026, ingresó 5.700 millones de euros y transportó unos 70 millones de pasajeros.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "EFE (Infobae)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/08/lider-de-wizz-air-dice-que-un-dificil-invierno-llevara-a-aerolineas-a-la-quiebra/",
+    "date": "2026-12-08"
+   }
+  ],
+  "why": "Un competidor directo de IAG anticipa una criba en Europa por el combustible y la liquidez: las quiebras liberarían slots y demanda en mercados donde compiten Vueling, Iberia Express y Aer Lingus.",
   "iagImpact": "indirecto",
   "europe": true,
-  "addedAt": "2026-12-09T11:07:37Z",
-  "addedBy": "claude"
+  "aiScore": 66,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/33f9cf30-1aee-4def-bf93-83d2a1746ccc.jpeg",
+  "imageId": "b-wizz-quiebras-aerolineas-europeas",
+  "photoSource": "Preferente",
+  "addedAt": "2026-12-09T15:27:13Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "2.000 M€",
+   "label": "en caja de Wizz Air, según Váradi",
+   "sub": "Prevé menos aerolíneas en pie en mayo o junio"
+  }
  },
  {
   "id": "b-iberia-airhelp-score-2026",
@@ -27490,5 +27527,62 @@
   "aiScore": 50,
   "addedAt": "2026-12-09T11:07:37Z",
   "addedBy": "claude"
+ },
+ {
+  "id": "aer-lingus-forsa-voto-huelga-despidos",
+  "title": "Cabina y oficinas de Aer Lingus votan medidas de presión, huelga incluida, contra los despidos",
+  "category": "STR",
+  "publishedAt": "2026-12-09",
+  "source": "The Irish Times",
+  "url": "https://www.irishtimes.com/business/2026/12/09/aer-lingus-cabin-crew-and-office-workers-vote-on-industrial-action/",
+  "summary": "Unos 2.000 afiliados de Fórsa en la tripulación de cabina y las oficinas de Aer Lingus votan desde el miércoles medidas de presión, huelga incluida, contra los despidos forzosos. La votación cierra el 15 de diciembre, en plena negociación del recorte de 500 empleos.",
+  "body": [
+   {
+    "t": "La tripulación de cabina y el personal de oficinas de Aer Lingus han empezado a votar medidas de presión contra la amenaza de despidos forzosos, según publicó The Irish Times el 9 de diciembre. El sindicato Fórsa confirmó que unos 2.000 afiliados de ambos colectivos comenzaron a votar el miércoles por la tarde acciones que pueden llegar «hasta la huelga, incluida».",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Según el sindicato, la votación responde a la intención de la dirección de aplicar varios despidos forzosos dentro de su plan de reestructuración. Fórsa explica que busca «proteger a los afiliados de los despidos forzosos» y defender los empleos y las oportunidades de promoción frente a cambios unilaterales. La consulta se cierra el martes 15 de diciembre.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "La aerolínea irlandesa negocia desde el verano con los sindicatos su plan para recortar 500 empleos, con el que quiere cumplir los objetivos de beneficio fijados por su propietario, International Airlines Group (IAG). Aer Lingus anunció ese verano los recortes de plantilla y otras medidas de ahorro en toda la empresa.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Antes de que empezaran las conversaciones, Fórsa, Siptu y la asociación de pilotos Ialpa ya avisaron de que se opondrían a cualquier pérdida de empleo forzosa. La compañía, por su parte, sostiene que intentará evitar los despidos en la medida de lo posible, según el diario.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "The Irish Times",
+    "url": "https://www.irishtimes.com/business/2026/12/09/aer-lingus-cabin-crew-and-office-workers-vote-on-industrial-action/",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "Es el primer paso hacia una posible huelga en una aerolínea de IAG en Dublín: el ajuste de 500 empleos con el que Aer Lingus persigue los objetivos de beneficio del grupo puede acabar afectando a su operación.",
+  "iagImpact": "directo",
+  "europe": true,
+  "aiScore": 55,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/9f827526-980f-42ef-85c3-dc63f6babde6.jpeg",
+  "imageId": "aer-lingus-forsa-voto-huelga-despidos",
+  "photoSource": "The Irish Times",
+  "addedAt": "2026-12-09T15:27:13Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "2.000",
+   "label": "afiliados de Fórsa votan medidas de presión",
+   "sub": "La votación cierra el 15 de diciembre"
+  }
  }
 ]
