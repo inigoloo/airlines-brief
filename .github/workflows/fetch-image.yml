@@ -1,0 +1,78 @@
+name: Descargar foto de una Destacada
+
+# Lo lanza la tarea de Destacadas (mcp__github__actions_run_trigger, workflow_id "fetch-image.yml")
+# con el id de la noticia y la URL de la foto. Descarga la imagen desde GitHub (sin las limitaciones
+# de red de las sesiones de Claude), la convierte a JPEG de máx. 1200 px de ancho y calidad 82,
+# y la guarda en img/<id>.jpg. Sustituye a la subida a Klaviyo.
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "id de la noticia (nombre del fichero: img/<id>.jpg)"
+        required: true
+      url:
+        description: "URL https de la foto"
+        required: true
+      commit:
+        description: "Guardar en el repositorio (false = solo probar la descarga)"
+        required: false
+        default: "true"
+
+concurrency:
+  group: fetch-image-${{ github.event.inputs.id }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow requests
+      - name: Descargar y convertir
+        env:
+          IMG_ID: ${{ github.event.inputs.id }}
+          IMG_URL: ${{ github.event.inputs.url }}
+        run: |
+          python - <<'EOF'
+          import io, os, re, sys, requests
+          from PIL import Image
+          iid, url = os.environ["IMG_ID"].strip(), os.environ["IMG_URL"].strip()
+          if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,120}", iid): sys.exit(f"id no válido: {iid!r}")
+          if not url.startswith("https://"): sys.exit("la URL tiene que ser https")
+          ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          r = requests.get(url, headers={"User-Agent": ua, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8", "Referer": url}, timeout=30)
+          r.raise_for_status()
+          im = Image.open(io.BytesIO(r.content)); im.load()
+          if im.width < 400: sys.exit(f"foto demasiado pequeña: {im.width}x{im.height}")
+          im = im.convert("RGB")
+          if im.width > 1200: im = im.resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS)
+          os.makedirs("img", exist_ok=True)
+          im.save(f"img/{iid}.jpg", "JPEG", quality=82, optimize=True)
+          print(f"OK img/{iid}.jpg {im.width}x{im.height} ({os.path.getsize(f'img/{iid}.jpg')} bytes)")
+          EOF
+      - name: Commit y push
+        if: ${{ github.event.inputs.commit != 'false' }}
+        env:
+          IMG_ID: ${{ github.event.inputs.id }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4; do
+            cp "img/$IMG_ID.jpg" /tmp/foto.jpg
+            git fetch -q origin main && git reset -q --hard FETCH_HEAD
+            cp /tmp/foto.jpg "img/$IMG_ID.jpg"
+            git add "img/$IMG_ID.jpg"
+            git diff --cached --quiet && { echo "Sin cambios"; exit 0; }
+            git commit -q -m "Foto: img/$IMG_ID.jpg"
+            git push -q origin HEAD:main && exit 0
+            echo "main avanzó; reintento ($i)"; sleep $((i*5))
+          done
+          exit 1
