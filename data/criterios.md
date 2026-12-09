@@ -80,6 +80,10 @@ Toda noticia que trate de **España** (aerolíneas, aeropuertos, Aena, rutas, re
 - En el resumen, una línea: «Barrido (e): <qué encontró y qué hizo con ello>» o «Barrido (e): nada nuevo». Si un mismo medio aparece varias veces con noticias que no teníamos, dilo para valorar añadirlo como feed.
 - La tarea de Breves no hace este barrido.
 
+## Newsletter: peso de las noticias de todo el sector y de las incidencias (9-dic-2026)
+- Las noticias que marcan el año para TODO el sector (previsiones anuales de la IATA, grandes cifras de demanda o beneficio de la industria, cambios regulatorios de primer orden) llevan aiScore 80 o más. Con 80+, la portada y la newsletter las ponen al nivel de las de IAG. Ejemplo: «La IATA prevé que el beneficio de las aerolíneas caiga a 13.900 millones de dólares en 2027» (8-dic-2026): el editor la metió a mano en la newsletter Nº 4.
+- Las incidencias operativas de un día (colas, huelgas puntuales de seguridad, retrasos), aunque sean en un hub de IAG, llevan aiScore por debajo de 60: se publican, pero no compiten por la newsletter. Ejemplo: «La huelga de vigilantes provoca largas colas en los controles de El Prat en pleno puente» (4-dic-2026) se puntuó 64 y el editor la sacó de la newsletter.
+
 ## Horario de las tareas y segunda pasada del lunes (25-nov-2026)
 - Horario (hora de Madrid). De lunes a viernes: recogida 11:28, Destacadas 11:40, Breves 12:05, traducción 12:35. Los lunes, además, la cadena de la mañana: recogida 8:28, Destacadas 8:40, Breves 9:05, traducción 9:35. Las horas que citen los mensajes de las tareas (9:00, 9:45, 10:13…) quedan sustituidas por estas.
 - Lunes, pasada de las 8:40/9:05: es la del fin de semana (ventana de 72 horas, cupos de lunes, reparto por sábado y domingo).
