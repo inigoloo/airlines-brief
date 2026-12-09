@@ -861,6 +861,20 @@
    "url": "",
    "titulo": "Pasada horaria 14:22 Madrid: recogida RSS lanzada por REST y commit Candidatas 13:24Z recibido. Urgentes: c131 no-urgente; c147/c316/c453 ya cubiertas. Breves con peso: ninguna nueva (Iberia-Canarias ya en reintento). Sin eventos pendientes de hoy. No se lanzó nada ni se borró nada.",
    "accion": "nota"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "2026-12-09T14:25:03Z",
+   "url": "c173",
+   "titulo": "Wizz Air aumenta su participación en Causeway (kalkine, 09-dic): misma pieza que c131, no es informe de resultados",
+   "accion": "no-urgente"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "2026-12-09T14:25:03Z",
+   "url": "",
+   "titulo": "Pasada horaria 15:22 Madrid: recogida lanzada por REST (gh api dispatches) y commit Candidatas 14:24Z recibido. Urgentes: c173 no-urgente; c188/c354/c482 ya cubiertas. Breves con peso: ninguna nueva. Reintentos pendientes (b-wizz-quiebras, b-iberia-airhelp, b-ala-enaire, conversion-lanzada a 11:26Z): se reintentan en la pasada de 16:22 si siguen Breve. Eventos de hoy: ninguno pendiente. No se lanzó nada ni se borró nada.",
+   "accion": "nota"
   }
  ],
  "paraLaPasada": []
