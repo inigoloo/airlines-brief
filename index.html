@@ -734,7 +734,8 @@ function tally(){
 /* Editorial priority: IAG direct > IAG indirect > Europe > rest; aiScore orders within a tier */
 // Priority tiers (IAG direct > IAG indirect > Europe) only lift news of real industry/economic weight (aiScore >= 60);
 // minor news (consumer promos, onboard products, anniversaries) rank by importance alone.
-function tier(n){ if((n.aiScore||0) < 60) return 0; return n.iagImpact === "directo" ? 3 : n.iagImpact === "indirecto" ? 2 : n.europe ? 1 : 0; }
+// aiScore 80+ = movimiento de primer orden para todo el sector (p. ej. previsiones anuales de la IATA): compite con las de IAG
+function tier(n){ const s = n.aiScore||0; if(s < 60) return 0; if(s >= 80) return 3; return n.iagImpact === "directo" ? 3 : n.iagImpact === "indirecto" ? 2 : n.europe ? 1 : 0; }
 // Slight boost for fresher news (+6 for today/yesterday, -1 per older day), same rule as the newsletter.
 function recencyBoost(n){ const age = Math.round((Date.parse(todayISO()) - Date.parse(n.publishedAt||"1970-01-01")) / 864e5); return Math.max(0, 6 - Math.max(0, age - 1)); }
 // Cercanía al negocio del equipo, siempre (también por debajo de 60): IAG y Air Europa/competidores suben,
@@ -748,7 +749,9 @@ function sentIds(){ const s = new Set(); pastEditions().forEach(e => (e.newsIds|
 // Weekly edition: news published from the previous send day (Monday) to the day before this send (Sunday); same rule as tools/brief.py.
 function windowStart(){
   const send = state.cfg.nextSend || todayISO();
-  return addDays(send, -(+state.cfg.windowDays || 7));
+  // From the day the last edition was sent, so editions never overlap (even when a send moves because of a holiday)
+  const last = pastEditions().map(e => e.forSend || String(e.sentAt || "").slice(0,10)).filter(d => d && d < send).sort().pop();
+  return last || addDays(send, -(+state.cfg.windowDays || 7));
 }
 function edOverrides(){
   const c = state.cfg, ok = c.overridesFor && c.overridesFor === (c.nextSend || "");
@@ -1320,6 +1323,13 @@ $("#mark-yes").addEventListener("click", async () => {
   $("#confirmbox").hidden = true;
   const s = selection(); if(!s.items.length) return;
   const issue = nextIssue(); const now = new Date().toISOString();
+  // If the Outlook draft already recorded this edition (what really went out), keep it: just move on to the next send date
+  const auto = state.editions.find(e => e.forSend && e.forSend === state.cfg.nextSend);
+  if(auto){
+    try{ await state.db.doc("config/settings").set({...state.cfg, nextSend: addDays(state.cfg.nextSend, +state.cfg.cadenceDays || 7)}); flash($("#e-msg"), `La edición Nº ${String(issue).padStart(2,"0")} ya estaba registrada desde el borrador de Outlook`); }
+    catch(e){ flash($("#e-msg"), "No se pudo guardar. Inténtalo de nuevo en un momento.", true); }
+    return;
+  }
   try{
     await state.db.doc("editions/issue-"+String(issue).padStart(3,"0")).set({
       issue, sentAt: now, forSend: state.cfg.nextSend || "", newsIds: s.items.map(x => x.n.id),

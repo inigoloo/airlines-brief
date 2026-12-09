@@ -8,7 +8,7 @@ const MONTHS = ["ENE","FEB","MAR","ABR","MAY","JUN","JUL","AGO","SEP","OCT","NOV
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fmtDate = iso => { if(!iso) return "—"; const [y, m, d] = iso.slice(0, 10).split("-"); return `${d} ${MONTHS[+m - 1]} ${y}`; };
 const isValid = n => n && n.title && n.source && /^https:\/\/\S+$/.test(n.url || "") && /^\d{4}-\d{2}-\d{2}$/.test(n.publishedAt || "");
-const tier = n => (n.aiScore || 0) < 60 ? 0 : n.iagImpact === "directo" ? 3 : n.iagImpact === "indirecto" ? 2 : n.europe ? 1 : 0;
+const tier = n => (n.aiScore || 0) < 60 ? 0 : (n.aiScore || 0) >= 80 ? 3 : n.iagImpact === "directo" ? 3 : n.iagImpact === "indirecto" ? 2 : n.europe ? 1 : 0;   // 80+ compite con IAG (igual que index.html)
 
 export async function onRequestGet({ request, env }){
   try{
@@ -24,9 +24,12 @@ export async function onRequestGet({ request, env }){
     Object.values(votes || {}).forEach(({ v }) => Object.entries(v || {}).forEach(([nid, val]) => { if(val === 1) t[nid] = (t[nid] || 0) + 1; }));
     const net = n => t[n.id] || 0;
 
-    const we = cfg.nextSend || today, ws = addDays(we, -(+cfg.windowDays || 7));
+    const we = cfg.nextSend || today;
     // Editions already sent (the one auto-recorded for this same send date doesn't count: regenerating the draft gives the same thing)
     const past = (eds || []).filter(e => e.forSend !== we), mine = (eds || []).find(e => e.forSend === we);
+    // Window: from the day the last edition was sent (so nothing overlaps, even if a send moves because of a holiday) to the day before this send
+    const lastSend = past.map(e => e.forSend || String(e.sentAt || "").slice(0, 10)).filter(d => d && d < we).sort().pop();
+    const ws = lastSend || addDays(we, -(+cfg.windowDays || 7));
     const sent = new Set(); past.forEach(e => (e.newsIds || []).forEach(id => sent.add(id)));
     // Same defaults as the web (index.html state.cfg)
     const X = +cfg.threshold || 2, min = +cfg.minItems || 6, max = +cfg.maxItems || 6;
