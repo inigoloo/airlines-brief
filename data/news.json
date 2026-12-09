@@ -26799,7 +26799,6 @@
   "publishedAt": "2026-12-08",
   "category": "STR",
   "aiScore": 70,
-  "promote": true,
   "iagImpact": "indirecto",
   "europe": true,
   "addedAt": "2026-12-09T11:07:37Z",
@@ -26819,7 +26818,6 @@
   "publishedAt": "2026-12-09",
   "category": "CUS",
   "aiScore": 42,
-  "promote": true,
   "iagImpact": "directo",
   "europe": true,
   "addedAt": "2026-12-09T11:07:37Z",
@@ -26848,23 +26846,92 @@
  },
  {
   "id": "b-ue-ets-vuelos-internacionales-division",
-  "kind": "brief",
-  "title": "La UE se divide sobre cobrar el CO2 a los vuelos internacionales: Consejo y Eurocámara chocan",
-  "summary": "La presidencia del Consejo quiere dejar esos vuelos fuera del mercado de carbono europeo; una comisión del Parlamento votó mantenerlos. Las aerolíneas seguirán meses sin saber cuánto pagarán.",
-  "en": {
-   "title": "EU split over charging international flights for carbon as Council and Parliament clash",
-   "summary": "The Council presidency wants those flights kept out of Europe's carbon market, while a Parliament committee voted to keep them in. Airlines face months of uncertainty over what they will pay."
-  },
+  "title": "El Consejo de la UE frena el cobro de CO2 a vuelos internacionales y la Eurocámara insiste",
+  "category": "REG",
+  "publishedAt": "2026-12-08",
   "source": "Skift",
   "url": "https://skift.com/2026/12/08/eu-splits-over-charging-international-flights-for-carbon/",
-  "thumb": "https://skift.com/wp-content/uploads/2026/12/20261022_EP-213429A_0101-MEDIUM.jpg?w=1024",
-  "publishedAt": "2026-12-08",
-  "category": "REG",
-  "aiScore": 66,
-  "promote": true,
+  "summary": "La presidencia irlandesa del Consejo de la UE ha retirado de su texto de compromiso la ampliación del mercado de CO2 a los vuelos con destinos a menos de 5.000 km. La comisión de Medio Ambiente del Parlamento votó, por 54 a 31, incluir todos los vuelos de salida desde 2029.",
+  "body": [
+   {
+    "t": "La presidencia irlandesa del Consejo de la UE ha eliminado de su texto de compromiso sobre la revisión del mercado europeo de derechos de emisión (ETS) la ampliación a los vuelos internacionales que propuso la Comisión Europea, según publicaron el 8 de diciembre Skift y Reuters. El texto lo justifica, según Skift, por «la amplia oposición a su inclusión». La comisión de Medio Ambiente (ENVI) del Parlamento Europeo votó en sentido contrario.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La Comisión propuso el 17 de julio de 2026 aplicar el ETS a los vuelos que salen de Europa hacia destinos situados a menos de 5.000 kilómetros de Fráncfort, con inicio previsto en 2029. Según Reuters, la medida habría alcanzado rutas como las de Dubái y Estambul, pero no las de Estados Unidos o China.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   {
+    "t": "El compromiso del Consejo mantiene las reglas actuales del ETS para la aviación y la inclusión de la aviación de negocios en los vuelos de salida desde 2028, y rebaja de 110 a 72 millones el límite de derechos destinados a apoyar el combustible sostenible (SAF), según Skift. Avi-Go cita a Francia, Croacia, Finlandia, Grecia, Letonia y Malta entre los Estados que se oponen a la ampliación y prefieren una coordinación internacional a través de la OACI.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "t": "La ENVI aprobó el 7 de diciembre, por 54 votos a favor y 31 en contra, mantener en el sistema todos los vuelos de salida del Espacio Económico Europeo desde 2029, con una revisión en 2032. Además, eleva al 75% la parte de los ingresos del ETS dedicada a la descarbonización, frente al 50% que proponía la Comisión, y añade 150 millones de derechos para el SAF hasta 2040.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "t": "ACI Europe sostiene que la ampliación perjudicaría la conectividad de los aeropuertos regionales, mientras que 42 empresas de tecnologías limpias pidieron al Consejo el 3 de diciembre lo contrario. Los ministros de Medio Ambiente deben fijar la posición del Consejo el viernes 11 de diciembre y el pleno del Parlamento votará el 15 en Estrasburgo; después negociarán ambas instituciones con la Comisión. Avi-Go apunta a un acuerdo final para el final del primer trimestre de 2027.",
+    "s": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Skift",
+    "url": "https://skift.com/2026/12/08/eu-splits-over-charging-international-flights-for-carbon/",
+    "date": "2026-12-08"
+   },
+   {
+    "name": "Reuters (Global Banking & Finance Review)",
+    "url": "https://www.globalbankingandfinance.com/eu-draft-compromise-carbon-market-review-drops-aviation/",
+    "date": "2026-12-08"
+   },
+   {
+    "name": "Avi-Go",
+    "url": "https://avi-go.com/news/articles/0ac5721d315b8cd12f84578251780c36",
+    "date": "2026-12-08"
+   }
+  ],
+  "why": "Si sale adelante la postura del Parlamento, Iberia, Vueling y Aer Lingus pagarían CO2 en sus vuelos desde la UE a destinos como Oriente Medio o el norte de África; el Consejo quiere evitarlo.",
+  "iagImpact": "indirecto",
   "europe": true,
-  "addedAt": "2026-12-09T11:07:37Z",
-  "addedBy": "claude"
+  "aiScore": 70,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/3e48fdc7-6784-425b-8249-073e81e6bcce.jpeg",
+  "imageId": "b-ue-ets-vuelos-internacionales-division",
+  "photoSource": "Skift",
+  "addedAt": "2026-12-09T11:29:27Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "bars",
+   "title": "Votación en la comisión ENVI del Parlamento (votos)",
+   "bars": [
+    {
+     "l": "A favor",
+     "v": 54,
+     "t": "54"
+    },
+    {
+     "l": "En contra",
+     "v": 31,
+     "t": "31"
+    }
+   ]
+  }
  },
  {
   "id": "b-ga-telesis-republic-tren-aterrizaje",
