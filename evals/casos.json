@@ -1,0 +1,391 @@
+[
+ {
+  "id": "averia-t4-barajas",
+  "titular": "Una avería del tren T4-T4S de Barajas provoca colas",
+  "medio": "—",
+  "fecha": "2026-11-24",
+  "esperado": {
+   "tipo": [
+    "breve"
+   ],
+   "aiScore": [
+    0,
+    59
+   ]
+  },
+  "origen": "criterios: incidencia operativa puntual"
+ },
+ {
+  "id": "aena-bonos-galeao",
+  "titular": "Aena coloca bonos en Brasil para financiar Galeão",
+  "medio": "—",
+  "fecha": "2026-11-24",
+  "esperado": {
+   "tipo": [
+    "breve"
+   ],
+   "aiScore": [
+    0,
+    59
+   ]
+  },
+  "origen": "criterios: negocio español fuera de España"
+ },
+ {
+  "id": "bilbao-16-rutas",
+  "titular": "El aeropuerto de Bilbao suma 16 nuevas rutas de aerolíneas y alcanza los 6,64 millones de pasajeros",
+  "medio": "Hosteltur",
+  "fecha": "2026-12-02",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    45,
+    55
+   ]
+  },
+  "origen": "criterios: tráfico y rutas de aeropuertos españoles"
+ },
+ {
+  "id": "air-europa-dora-supremo",
+  "titular": "Air Europa recurre ante el Supremo el DORA III de Aena por frenar su crecimiento en Barajas",
+  "medio": "—",
+  "fecha": "2026-11-23",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    70,
+    100
+   ],
+   "iagImpact": "indirecto"
+  },
+  "origen": "criterios: regulación de hubs de IAG"
+ },
+ {
+  "id": "ryanair-taller-sevilla",
+  "titular": "Ryanair elige Sevilla para su primer taller de motores, con 500 M€",
+  "medio": "—",
+  "fecha": "2026-11-23",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    70,
+    100
+   ],
+   "iagImpact": "indirecto"
+  },
+  "origen": "criterios: inversiones MRO de competidores"
+ },
+ {
+  "id": "easyjet-adria-tehnika",
+  "titular": "easyJet internaliza su mantenimiento de base con la compra de Adria Tehnika",
+  "medio": "—",
+  "fecha": "2026-11-20",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    70,
+    100
+   ]
+  },
+  "origen": "criterios: internalización de mantenimiento"
+ },
+ {
+  "id": "iag-resultados-3t",
+  "titular": "IAG gana 1.730 M€ en el 3T, un 16% menos, por el combustible y mantiene su margen del 12%",
+  "medio": "Proactive",
+  "fecha": "2026-11-06",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    85,
+    100
+   ],
+   "iagImpact": "directo"
+  },
+  "origen": "criterios: resultados de IAG"
+ },
+ {
+  "id": "jet2-resultados",
+  "titular": "Jet2 publica sus resultados semestrales: el beneficio antes de impuestos cae por los costes",
+  "medio": "—",
+  "fecha": "2026-11-20",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    75,
+    84
+   ]
+  },
+  "origen": "criterios: resultados de competidor directo (titular de ejemplo, no real)"
+ },
+ {
+  "id": "ba-777-relevo",
+  "titular": "British Airways prepara el relevo de sus Boeing 777-200ER en Heathrow",
+  "medio": "Simple Flying",
+  "fecha": "2026-11-24",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    70,
+    100
+   ],
+   "iagImpact": "directo"
+  },
+  "origen": "criterios: flota de IAG"
+ },
+ {
+  "id": "kiwi-reservas-espana",
+  "titular": "Las reservas de vuelos desde España crecen casi un 33% en noviembre, según Kiwi.com",
+  "medio": "Nexotur",
+  "fecha": "2026-11-24",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    65,
+    100
+   ]
+  },
+  "origen": "criterios: demanda en España"
+ },
+ {
+  "id": "elpais-precios-verano",
+  "titular": "Las aerolíneas anticipan una subida de precios y un recorte de plazas para el próximo verano",
+  "medio": "El País",
+  "fecha": "2026-11-24",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    70,
+    100
+   ]
+  },
+  "origen": "criterios: tendencias en grandes medios"
+ },
+ {
+  "id": "eleconomista-bolsa-13",
+  "titular": "El alivio del precio del petróleo da oxígeno a las aerolíneas: el sector sube un 13% en noviembre",
+  "medio": "elEconomista",
+  "fecha": "2026-11-24",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    70,
+    100
+   ]
+  },
+  "origen": "criterios: bolsa de las aerolíneas"
+ },
+ {
+  "id": "malaysia-787",
+  "titular": "Malaysia Airlines encarga 10 Boeing 787 para sustituir sus siete Airbus A350",
+  "medio": "—",
+  "fecha": "2026-11-25",
+  "esperado": {
+   "tipo": [
+    "destacada",
+    "breve"
+   ],
+   "aiScore": [
+    55,
+    65
+   ]
+  },
+  "origen": "criterios: lejos de los mercados de IAG"
+ },
+ {
+  "id": "iberia-black-friday",
+  "titular": "Iberia lanza su Black Friday con descuentos de hasta el 40% en vuelos a Europa y América",
+  "medio": "—",
+  "fecha": "2026-11-27",
+  "esperado": {
+   "tipo": [
+    "fuera"
+   ]
+  },
+  "origen": "criterios: promociones nunca entran (titular de ejemplo, no real)"
+ },
+ {
+  "id": "lh-cargo-fiege",
+  "titular": "Lufthansa Cargo compra a Fiege su filial de handling y asume la gestión directa en Fráncfort",
+  "medio": "—",
+  "fecha": "2026-11-24",
+  "esperado": {
+   "tipo": [
+    "breve",
+    "fuera"
+   ],
+   "aiScore": [
+    0,
+    45
+   ]
+  },
+  "origen": "criterios: carga aérea"
+ },
+ {
+  "id": "easyjet-beneficio-89",
+  "titular": "easyJet reduce un 89% su beneficio anual por el combustible",
+  "medio": "—",
+  "fecha": "2026-11-25",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    75,
+    84
+   ],
+   "iagImpact": "indirecto"
+  },
+  "origen": "criterios: resultados de competidor directo"
+ },
+ {
+  "id": "ba-cuatrimotores-a350",
+  "titular": "British Airways sustituye su veterana flota de cuatrimotores por grandes A350-1000",
+  "medio": "Simple Flying",
+  "fecha": "2026-11-25",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    60,
+    100
+   ],
+   "iagImpact": "directo"
+  },
+  "origen": "criterios: análisis de flota de IAG"
+ },
+ {
+  "id": "iata-beneficio-2027",
+  "titular": "La IATA prevé que el beneficio de las aerolíneas caiga a 13.900 millones de dólares en 2027",
+  "medio": "—",
+  "fecha": "2026-12-08",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    80,
+    100
+   ]
+  },
+  "origen": "criterios: noticias que marcan el año"
+ },
+ {
+  "id": "huelga-vigilantes-prat",
+  "titular": "La huelga de vigilantes provoca largas colas en los controles de El Prat en pleno puente",
+  "medio": "—",
+  "fecha": "2026-12-04",
+  "esperado": {
+   "tipo": [
+    "breve",
+    "destacada"
+   ],
+   "aiScore": [
+    0,
+    59
+   ]
+  },
+  "origen": "criterios: incidencia de un día (nunca 60+)"
+ },
+ {
+  "id": "air-europa-dusseldorf",
+  "titular": "Air Europa amplía su red europea con su nueva ruta a Düsseldorf",
+  "medio": "—",
+  "fecha": "2026-12-02",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    0,
+    59
+   ],
+   "iagImpact": "indirecto"
+  },
+  "origen": "criterios: Air Europa siempre Destacada, ruta menor"
+ },
+ {
+  "id": "tap-lufthansa-venta",
+  "titular": "Portugal firma el 3 de noviembre la venta de hasta el 49,9% de TAP a Lufthansa por 1.201 M€",
+  "medio": "ECO",
+  "fecha": "2026-11-02",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    75,
+    100
+   ]
+  },
+  "origen": "criterios: compras y fusiones"
+ },
+ {
+  "id": "aena-veta-787-canarias",
+  "titular": "Aena veta a Air Europa operar con Boeing 787 en un aeropuerto de Canarias",
+  "medio": "Preferente",
+  "fecha": "2026-12-02",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "iagImpact": "indirecto"
+  },
+  "origen": "criterios: Air Europa / España"
+ },
+ {
+  "id": "itochu-iag-engine-tech",
+  "titular": "Iberia incorpora a la japonesa ITOCHU como socio minoritario de IAG Engine Tech, su nuevo negocio de motores",
+  "medio": "Grupo Iberia",
+  "fecha": "2026-10-27",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    60,
+    100
+   ],
+   "iagImpact": "directo"
+  },
+  "origen": "likes: 3 me gusta"
+ },
+ {
+  "id": "jpmorgan-iag-favorita",
+  "titular": "JPMorgan elige a IAG como su aerolínea favorita del transporte europeo para 2027",
+  "medio": "Expansión",
+  "fecha": "2026-12-01",
+  "esperado": {
+   "tipo": [
+    "destacada"
+   ],
+   "aiScore": [
+    60,
+    100
+   ],
+   "iagImpact": "directo"
+  },
+  "origen": "likes: 3 me gusta"
+ }
+]
