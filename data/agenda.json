@@ -390,7 +390,7 @@
    "pendiente": "autorización de la Comisión Europea y cierre de la compra",
    "desde": "2026-11-11",
    "rumores": 0,
-   "ultimaBusqueda": "2026-12-09 18:25"
+   "ultimaBusqueda": "2026-12-10 18:22"
   },
   {
    "tema": "Entrada de Lufthansa en TAP",
@@ -399,7 +399,7 @@
    "pendiente": "autorizaciones y cierre de la compra del 49,9%",
    "desde": "2026-11-02",
    "rumores": 4,
-   "ultimaBusqueda": "2026-12-10 13:22"
+   "ultimaBusqueda": "2026-12-10 18:22"
   },
   {
    "tema": "Futuro de Plus Ultra (venta, cierre o rescate)",
@@ -408,7 +408,7 @@
    "pendiente": "decisión de la SEPI, posible venta a Iberojet o concurso",
    "desde": "2026-11-23",
    "rumores": 6,
-   "ultimaBusqueda": "2026-12-10 13:22"
+   "ultimaBusqueda": "2026-12-10 18:22"
   },
   {
    "tema": "Air Europa: rescate, Turkish Airlines y procesos judiciales",
@@ -417,7 +417,7 @@
    "pendiente": "entrada o ampliación de Turkish, devolución del rescate, resoluciones judiciales",
    "desde": "2026-11-01",
    "rumores": 0,
-   "ultimaBusqueda": "2026-12-09 18:25"
+   "ultimaBusqueda": "2026-12-10 18:22"
   },
   {
    "tema": "Venta de Volotea (proceso de compradores)",
@@ -426,7 +426,7 @@
    "pendiente": "ofertas de compradores, negociación con acreedores y SEPI",
    "desde": "2026-12-03",
    "rumores": 0,
-   "ultimaBusqueda": "2026-12-09 18:25"
+   "ultimaBusqueda": "2026-12-10 18:22"
   }
  ],
  "urgentesVistos": [
@@ -967,7 +967,35 @@
    "url": "",
    "titulo": "Pasada horaria 17:22 Madrid: recogida lanzada por gh API (dispatches), commit Candidatas 16:24Z; urgentes revisadas sin novedades; lanzada Destacadas con el reintento de b-iag-consenso-bajista-wizz",
    "accion": "nota"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "2026-12-10T17:30Z",
+   "url": "",
+   "titulo": "Pasada completa 18:22 Madrid: recogida lanzada por gh API (dispatches), commit Candidatas 17:24Z. Urgentes nuevas: ninguna. Breves a convertir: ninguna nueva (b-iag-consenso y b-iberia-airhelp ya con reintento). Búsquedas (5, una por tema): Plus Ultra, TAP, Air Europa, easyJet/Apollo, Volotea. Hechos nuevos: Ávoris descarta Plus Ultra y Volotea busca comprador, apuntados en paraLaPasada para la pasada de Destacadas de mañana 11:40. INCIDENCIA: el lanzamiento con fire_trigger fue DENEGADO por el clasificador de acciones; no se lanzó nada a Destacadas. Pendiente de revisión humana. No se borró nada.",
+   "accion": "nota"
   }
  ],
- "paraLaPasada": []
+ "paraLaPasada": [
+  {
+   "hora": "2026-12-11T10:40:00Z",
+   "tipo": "nueva",
+   "empresa": "Plus Ultra",
+   "hecho": "Ávoris considera imposible adquirir Plus Ultra: se pierde otra alternativa de rescate (concurso en marcha)",
+   "titular": "Plus Ultra pierde otra alternativa de rescate: Ávoris considera imposible su adquisición",
+   "medio": "Aviación News",
+   "url": "https://www.aviacionnews.com/2026/12/plus-ultra-pierde-otra-alternativa-de-rescate-avoris-considera-imposible-su-adquisicion/",
+   "id": "pu-avoris-descarta-2026-12"
+  },
+  {
+   "hora": "2026-12-11T10:40:00Z",
+   "tipo": "nueva",
+   "empresa": "Volotea",
+   "hecho": "Volotea busca comprador y encarga a Lexaudit evaluar interés de compradores en paralelo a la negociación con acreedores",
+   "titular": "Volotea: «Se busca comprador»",
+   "medio": "Aviación News",
+   "url": "https://www.aviacionnews.com/2026/12/volotea-se-busca-comprador/",
+   "id": "volotea-busca-comprador-2026-12"
+  }
+ ]
 }
