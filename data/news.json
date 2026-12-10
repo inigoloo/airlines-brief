@@ -28961,7 +28961,6 @@
   "publishedAt": "2026-12-09",
   "category": "FIN",
   "aiScore": 60,
-  "promote": true,
   "iagImpact": "directo",
   "europe": true,
   "addedAt": "2026-12-10T11:09:16Z",
@@ -28969,40 +28968,169 @@
  },
  {
   "id": "b-corsia-2027-aerolineas",
-  "kind": "brief",
-  "title": "CORSIA hará obligatorio en 2027 compensar las emisiones de la aviación internacional",
-  "summary": "A partir del 1 de enero, el plan CORSIA obligará a las aerolíneas a compensar emisiones e impulsará el uso de combustible sostenible (SAF).",
-  "en": {
-   "title": "CORSIA to make offsetting of international aviation emissions mandatory in 2027",
-   "summary": "From 1 January, the CORSIA scheme will require airlines to offset emissions and will spur the use of sustainable aviation fuel (SAF)."
-  },
-  "source": "Expansión",
-  "url": "https://www.expansion.com/sostenibilidad/2026/12/10/2027-ano-aerolineas-enfrentaran-corsia.html",
-  "thumb": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17968638352961.jpg",
-  "publishedAt": "2026-12-10",
+  "title": "CORSIA será obligatorio en 2027 y su coste se duplicará hasta 2.600 M$, según la IATA",
   "category": "REG",
-  "aiScore": 65,
-  "promote": true,
-  "addedAt": "2026-12-10T11:09:16Z",
+  "publishedAt": "2026-12-08",
+  "source": "IATA",
+  "url": "https://www.iata.org/en/iata-repository/publications/economic-reports/global-outlook-for-air-transport-december-2026/",
+  "summary": "La IATA calcula que el plan de compensación de emisiones CORSIA costará a las aerolíneas 2.600 millones de dólares en 2027, frente a 1.300 millones en 2026. El año próximo deja de ser voluntario y participarán 134 Estados, frente a los 130 de este año.",
+  "body": [
+   {
+    "t": "La IATA calcula que CORSIA, el plan mundial para compensar las emisiones de la aviación internacional, costará a las aerolíneas 2.600 millones de dólares en 2027, frente a 1.300 millones en 2026. La previsión figura en su informe «Global Outlook for Air Transport» de diciembre y en la nota que publicó el día 8. En 2027 el esquema deja de ser voluntario y pasa a ser obligatorio para prácticamente todos los Estados de la OACI.",
+    "s": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Según la IATA, participarán 134 Estados desde 2027, frente a 130 en 2026; AeroXplorer señala que entran por primera vez China, India y Brasil. Quedan exentos los países menos adelantados, los pequeños Estados insulares, los países en desarrollo sin litoral y los que tenían menos del 0,5% del tráfico aéreo mundial en 2018. Se compensan las emisiones que superen el 85% del nivel de 2019.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "t": "Los 2.600 millones son la estimación central: la IATA da una horquilla de 1.500 a 2.900 millones en 2027, según el precio de las unidades y el tráfico. Las aerolíneas pueden cumplir comprando unidades de emisión admisibles o usando combustibles admisibles, entre ellos el sostenible (SAF). La asociación cifra la producción de SAF en 2,4 millones de toneladas en 2026, el 0,8% del queroseno, y en 3,2 millones en 2027, el 1%.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "t": "En Europa, CORSIA convive con el régimen de comercio de derechos de emisión (ETS). La IATA calcula que las aerolíneas comprarán en 2026 unos 65 millones de derechos a una media de 80 euros, por 5.200 millones de euros, y que en 2027 el coste podría superar los 5.700 millones. La asociación sostiene que la propuesta de extender el ETS fuera del territorio europeo encarecería el cumplimiento y amenaza con socavar CORSIA.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La consultora IBA ya estimaba en septiembre de 2025 que en 2027 habría que compensar 79,25 millones de toneladas de CO2 y que solo Emirates podría afrontar hasta 346 millones de dólares ese año. Esta segunda fase de CORSIA se extiende hasta 2035. «Mientras la demanda aumenta con fuerza, la oferta sigue limitada», advertía entonces IBA sobre los créditos disponibles.",
+    "s": [
+     4
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "IATA (Global Outlook)",
+    "url": "https://www.iata.org/en/iata-repository/publications/economic-reports/global-outlook-for-air-transport-december-2026/",
+    "date": "2026-12-08"
+   },
+   {
+    "name": "IATA (nota de prensa)",
+    "url": "https://www.iata.org/en/pressroom/2026-releases/08-12-airline-margins-will-be-squeezed-in-2027/",
+    "date": "2026-12-08"
+   },
+   {
+    "name": "AeroXplorer",
+    "url": "https://aeroxplorer.com/articles/corsia-goes-mandatory-in-2027-heres-what-changes-for-airlines",
+    "date": "2026-08-30"
+   },
+   {
+    "name": "GreenAir News",
+    "url": "https://www.greenairnews.com/?p=7938",
+    "date": "2025-09-03"
+   }
+  ],
+  "why": "Suma un coste regulatorio creciente a un año de márgenes muy ajustados. IAG, con una gran red de largo radio y sujeta también al ETS europeo, deberá gestionar a la vez los dos regímenes de carbono.",
+  "iagImpact": "indirecto",
+  "aiScore": 72,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/12898fc7-258d-43de-acc3-552e7d9f83ef.jpeg",
+  "photoSource": "Expansión",
+  "art": {
+   "kind": "bars",
+   "title": "Coste de CORSIA para las aerolíneas (miles de millones de dólares)",
+   "bars": [
+    {
+     "l": "2026",
+     "v": 1.3,
+     "t": "1,3"
+    },
+    {
+     "l": "2027",
+     "v": 2.6,
+     "t": "2,6"
+    }
+   ]
+  },
+  "imageId": "b-corsia-2027-aerolineas",
+  "addedAt": "2026-12-10T11:30:54Z",
   "addedBy": "claude"
  },
  {
   "id": "b-melrose-oferta-advent-bain",
-  "kind": "brief",
-  "title": "Advent y Bain preparan una oferta de 8.800 millones de libras por el grupo aeroespacial Melrose",
-  "summary": "El consejo de Melrose, proveedor de estructuras y componentes de motores, se inclina por recomendar la propuesta de 700 peniques en efectivo por acción si se formaliza.",
-  "en": {
-   "title": "Advent and Bain line up £8.8bn bid for aerospace group Melrose",
-   "summary": "The board of Melrose, a supplier of airframe structures and engine components, is minded to recommend the proposed 700p-a-share cash offer if it is made firm."
-  },
+  "title": "Advent y Bain estudian una oferta de 8.800 millones de libras por la británica Melrose",
+  "category": "MRO",
+  "publishedAt": "2026-12-09",
   "source": "City AM",
   "url": "https://www.cityam.com/melrose-receives-8-8bn-takeover-bid-from-private-equity-firms/",
-  "publishedAt": "2026-12-09",
-  "category": "MRO",
-  "aiScore": 72,
-  "promote": true,
+  "summary": "Melrose dijo haber recibido una propuesta de 8.800 millones de libras de un consorcio respaldado por Advent International y Bain Capital, a 705,4 peniques por acción. Los inversores tienen hasta el 6 de enero de 2027 para anunciar una oferta en firme o retirarse.",
+  "body": [
+   {
+    "t": "Melrose comunicó el 9 de diciembre que ha recibido una propuesta de 8.800 millones de libras de un consorcio respaldado por Advent International y Bain Capital. Equivale a 705,4 peniques por acción: 700 en efectivo más un dividendo final de hasta 5,4 peniques. Advent y Bain confirmaron a la Bolsa de Londres que estudian conjuntamente una posible oferta en efectivo por todo el capital de la compañía.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La acción subió un 22,8%, hasta 660,2 peniques. Según City AM, el consejo considera que la propuesta tiene un valor que «estaría dispuesto a recomendar a los accionistas» si llega una oferta en firme; el comunicado de los inversores precisa que la recomendación sería unánime y está sujeta a acordar los demás términos. Advent y Bain deben anunciar una oferta en firme o retirarse antes de las 17:00 (hora de Londres) del 6 de enero de 2027, un plazo que solo puede ampliarse con permiso del Takeover Panel.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Melrose, con sede en Londres, es dueña de GKN Aerospace y tiene dos negocios. Motores aporta en torno al 75% del beneficio operativo ajustado de 2025, con base sobre todo en Suecia y Estados Unidos; Estructuras aporta cerca del 25%, principalmente en Reino Unido y Estados Unidos. The Independent señala que fabrica piezas de motores para cazas, helicópteros militares y aviones civiles, y que su beneficio ajustado antes de impuestos fue de 282 millones de libras en los seis meses hasta junio.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Los inversores sostienen que Melrose «se ha visto afectada en los últimos años por desafíos que han generado incertidumbre y han añadido presión a las perspectivas de generación de caja del negocio», y que salir de bolsa le permitiría planificar a largo plazo. Prometen trabajar con los gobiernos, en particular los de Suecia, Estados Unidos y Reino Unido, para mantener el suministro y proteger las capacidades soberanas. Como aval citan la inversión de Bain en ITP Aero, donde, según el comunicado, se ha contratado a más de 2.000 empleados desde 2022 y se han destinado más de 400 millones de euros a capacidad de fabricación.",
+    "s": [
+     2
+    ]
+   },
+   {
+    "t": "De cerrarse, la operación pondría fin a 14 años de Melrose en el FTSE 100, según City AM. El diario recuerda otras compras recientes de cotizadas británicas, como la de Intertek por EQT, en junio, y la de easyJet por Apollo, acordada en agosto por 5.700 millones de libras.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "City AM",
+    "url": "https://www.cityam.com/melrose-receives-8-8bn-takeover-bid-from-private-equity-firms/",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Advent y Bain (comunicado a la Bolsa, vía 6ix)",
+    "url": "https://6ix.com/news/statement-regarding-possible-offer-for-melrose",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "The Independent (Yahoo Finance)",
+    "url": "https://uk.finance.yahoo.com/news/aerospace-firm-melrose-talks-over-124554457.html",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "Melrose es un eslabón clave de la cadena de motores y aeroestructuras. Su paso a manos de fondos que ya conocen ITP Aero podría cambiar inversiones y prioridades entre los proveedores europeos.",
   "europe": true,
-  "addedAt": "2026-12-10T11:09:16Z",
+  "aiScore": 72,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/d17e340c-6100-4a4a-9531-05cf622aa4b8.jpeg",
+  "photoSource": "The Independent",
+  "art": {
+   "kind": "big",
+   "value": "8.800 M£",
+   "label": "valor de la propuesta por Melrose",
+   "sub": "705,4 peniques por acción"
+  },
+  "imageId": "b-melrose-oferta-advent-bain",
+  "addedAt": "2026-12-10T11:30:54Z",
   "addedBy": "claude"
  },
  {
@@ -29236,6 +29364,63 @@
   "category": "FIN",
   "aiScore": 35,
   "addedAt": "2026-12-10T11:09:16Z",
+  "addedBy": "claude"
+ },
+ {
+  "id": "air-france-transavia-huelga-navidad-2026",
+  "title": "Cuatro sindicatos convocan huelga en Air France y Transavia del 17 al 26 de diciembre",
+  "category": "STR",
+  "publishedAt": "2026-12-10",
+  "source": "Air Journal",
+  "url": "https://www.air-journal.fr/2026-12-10-paris-cdg-et-paris-orly-air-france-et-transavia-deux-conflits-sociaux-distincts-menacent-les-vols-de-noel-5280442.html",
+  "summary": "Pilotos y tripulantes de cabina de Air France y Transavia France están llamados a la huelga del 17 al 26 de diciembre, con Nochebuena y Navidad incluidas. Rechazan que las indemnizaciones de fin de carrera tributen a partir de 48.060 euros, como votó el Senado.",
+  "body": [
+   {
+    "t": "Cuatro sindicatos han convocado una huelga en Air France y Transavia France, anunciada el martes 8 de diciembre. La llaman SNPL y SPAF, por los pilotos, y UNAC Air France y UNSA PNC/SNPNC FO, por los tripulantes de cabina. El paro comenzaría el jueves 17 de diciembre a las 00:00 y terminaría el sábado 26 a las 23:59, hora de París, de modo que incluye el 24 y el 25.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El origen está en el proyecto de presupuestos franceses de 2027. Los sindicatos rechazan perder la exención fiscal de las indemnizaciones de fin de carrera: el Senado votó el 23 de noviembre un tope por el que tributaría lo que supere los 48.060 euros. El texto todavía no es definitivo.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Las tripulaciones ya se movilizaron en otoño contra una reforma de la compatibilidad entre empleo y jubilación. Según TourMaG, citado por Air Journal, obtuvieron satisfacción tras hablar con el Gobierno.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "La convocatoria es distinta de la de Aéroports de Paris (ADP), donde CGT y FO llaman a la huelga al personal de los aeropuertos de París-CDG y Orly del 17 de diciembre a las 5:00 al 20 a medianoche, sin controladores ni tripulaciones. Ambas coinciden con el primer fin de semana de las vacaciones escolares, que empiezan el sábado 19. A 10 de diciembre ninguna aerolínea había anunciado cancelaciones, según Air Journal, que no recoge la respuesta de las compañías.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Air Journal",
+    "url": "https://www.air-journal.fr/2026-12-10-paris-cdg-et-paris-orly-air-france-et-transavia-deux-conflits-sociaux-distincts-menacent-les-vols-de-noel-5280442.html",
+    "date": "2026-12-10"
+   }
+  ],
+  "why": "Golpea a un competidor directo de IAG en plena campaña de Navidad. Si el paro se confirma, Air France y Transavia podrían perder vuelos y parte de la demanda desde París buscaría asiento en otras aerolíneas.",
+  "iagImpact": "indirecto",
+  "europe": true,
+  "aiScore": 62,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/1c1011fd-3554-442f-bd04-285768f6db72.jpeg",
+  "photoSource": "Air Journal",
+  "art": {
+   "kind": "big",
+   "value": "10 días",
+   "label": "de huelga convocada en Air France y Transavia France",
+   "sub": "del 17 al 26 de diciembre"
+  },
+  "imageId": "air-france-transavia-huelga-navidad-2026",
+  "addedAt": "2026-12-10T11:30:54Z",
   "addedBy": "claude"
  }
 ]
