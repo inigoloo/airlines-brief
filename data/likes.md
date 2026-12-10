@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-10T14:23+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-10T16:23+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -39,10 +39,11 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 1 ♥ · 2026-12-03 · MRO · Destacada · aiScore 40 · AviTrader · IAG Engine Tech ficha a Laïla Nouasri, de Air Canada, para dirigir su estrategia de proveedores
 - 1 ♥ · 2026-12-03 · FLT · Destacada · aiScore 64 · El Español · Air Europa tendrá en propiedad parte de sus A350 y recibe ocho Boeing 737 MAX en 2026
 - 1 ♥ · 2026-12-03 · STR · Destacada · aiScore 66 · Aerospace Global News · Air France-KLM pasa a llamarse Aravel Group antes de integrar SAS y renueva a Smith hasta 2030
+- 1 ♥ · 2026-12-09 · FIN · Destacada · aiScore 63 · Yahoo Finance UK · IAG cotiza por encima del nivel previo a la guerra de Irán pese a la escalada del queroseno
 
 ## Likes por sección (noticias · likes)
 
-- FIN: 60 noticias · 19 likes
+- FIN: 60 noticias · 20 likes
 - STR: 60 noticias · 16 likes
 - NET: 102 noticias · 7 likes
 - FLT: 50 noticias · 4 likes
@@ -54,7 +55,7 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 264 · 50
+- Destacada: 264 · 51
 - Breve: 222 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
