@@ -27532,20 +27532,84 @@
  },
  {
   "id": "b-boeing-entregas-diciembre-32",
-  "kind": "brief",
-  "title": "Boeing necesita 32 entregas en diciembre para superar el total de 2025 y su mejor año desde 2018",
-  "summary": "Las entregas se retrasan mientras los pedidos nuevos superan a los aviones entregados; con 32 en diciembre, Boeing alcanzaría su mayor cifra anual desde 2018.",
-  "en": {
-   "title": "Boeing needs 32 deliveries in December to top last year and post its best year since 2018",
-   "summary": "Deliveries are slipping as new orders outpace handovers; with 32 in December, Boeing would reach its highest annual tally since 2018."
-  },
-  "source": "AeroTime",
-  "url": "https://www.aerotime.aero/articles/boeing-november-2026-orders-deliveries",
-  "publishedAt": "2026-12-08",
+  "title": "Boeing baja a 45 entregas en noviembre, su mínimo de 2026, y prepara 2.500 despidos",
   "category": "FLT",
-  "aiScore": 50,
-  "addedAt": "2026-12-09T11:07:37Z",
-  "addedBy": "claude"
+  "publishedAt": "2026-12-08",
+  "source": "Aerospace Global News",
+  "url": "https://aerospaceglobalnews.com/news/boeing-november-2026-orders-deliveries-737-production/",
+  "summary": "Boeing entregó 45 aviones en noviembre, su cifra más baja de 2026, de los que 31 fueron 737 MAX. Suma 569 en el año, un 6% más, pero no llegará a las 500 entregas del 737 que preveía, mientras prepara un recorte del 5% de la plantilla de aviones comerciales, unos 2.500 puestos.",
+  "body": [
+   {
+    "t": "Boeing entregó 45 aviones en noviembre, frente a 49 en octubre, según los datos que publicó el 8 de diciembre. Es su nivel más bajo de 2026. De ellos, 31 fueron 737 MAX, también el mínimo mensual del año para ese modelo.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "En los once primeros meses acumula 569 entregas, alrededor de un 6% más que las 537 del mismo periodo de 2025. Airbus le saca 140 aviones de ventaja, con 709. Del 737 lleva 432 unidades, incluidas seis de la generación anterior para el programa P-8, y la dirección ha admitido que no alcanzará el objetivo inicial de unas 500.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "En pedidos, noviembre fue mejor: 86 brutos, frente a 23 de Airbus. La cartera pendiente suma 7.017 aviones, 5.003 de ellos 737 MAX.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "La entrega de cifras coincide con el ajuste laboral. La empresa prepara un recorte de alrededor del 5% de la plantilla de aviones comerciales, unos 2.500 puestos, y los primeros afectados empezaban a recibir las notificaciones el 9 de diciembre. Boeing asegura que no afectará al personal necesario para aumentar la producción, según Air Data News.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El fabricante espera estabilizar la producción del 737 en 47 aviones al mes a principios de 2027 y subir a 52 en el segundo semestre. Jefferies calcula que en los últimos tres meses la media fue de unos 43.",
+    "s": [
+     1,
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Aerospace Global News",
+    "url": "https://aerospaceglobalnews.com/news/boeing-november-2026-orders-deliveries-737-production/",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Air Data News",
+    "url": "https://www.airdatanews.com/boeing-prepares-job-cuts-with-737-max-production-still-below-target/",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "Los retrasos del 737 MAX condicionan el crecimiento de clientes europeos como Ryanair y el relevo de flota de Vueling (IAG), que se prepara para recibir sus primeros aviones de este modelo.",
+  "iagImpact": "indirecto",
+  "aiScore": 67,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/5adaf71f-b6da-4c2c-98a2-9546eb0246ad.jpeg",
+  "imageId": "b-boeing-entregas-diciembre-32",
+  "photoSource": "Aerospace Global News",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "bars",
+   "title": "Entregas de Boeing por mes (aviones)",
+   "bars": [
+    {
+     "l": "Octubre",
+     "v": 49,
+     "t": "49"
+    },
+    {
+     "l": "Noviembre",
+     "v": 45,
+     "t": "45"
+    }
+   ]
+  }
  },
  {
   "id": "aer-lingus-forsa-voto-huelga-despidos",
@@ -27619,6 +27683,902 @@
     },
     {
      "t": "Before talks began, Fórsa, Siptu and the pilots' association Ialpa had already warned that they would oppose any compulsory job losses. The company, for its part, says it will try to avoid redundancies as far as possible, according to the paper."
+    }
+   ]
+  }
+ },
+ {
+  "id": "airbaltic-saeima-aval-aprobado-diciembre",
+  "title": "El Parlamento letón aprueba el aval de hasta 175 millones a airBaltic con 74 votos a favor",
+  "category": "FIN",
+  "publishedAt": "2026-12-10",
+  "source": "LSM",
+  "url": "https://www.lsm.lv/raksts/zinas/ekonomika/10.12.2026-saeimas-galavards-airbaltic-sanems-valsts-galvojumu-lidz-175-miljoniem-eiro.a675512/",
+  "summary": "El Parlamento letón aprobó el 10 de diciembre, por 74 votos a 18, el aval de hasta 175 millones de euros para airBaltic. Permite optar al segundo tramo de su financiación, con 125 millones de principal, que la aerolínea necesita para evitar un déficit de liquidez antes de fin de mes.",
+  "body": [
+   {
+    "t": "El Saeima, el Parlamento de Letonia, dio el 10 de diciembre su visto bueno definitivo al aval público de hasta 175 millones de euros para airBaltic, con 74 votos a favor y 18 en contra, según la radiotelevisión pública LSM. La decisión sigue a la que tomó el Gobierno el 8 de diciembre y a la de la Comisión Europea del día 1.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El aval cubre 125 millones de euros de principal del segundo tramo de la financiación de la aerolínea durante su reestructuración y 50 millones que corresponden al rendimiento mínimo de los prestamistas. Si el Estado tuviera que pagar, asumiría los derechos de cobro y las garantías de esos acreedores. airBaltic sostiene en un escrito judicial que necesita ese dinero para evitar el déficit de liquidez previsto antes de finales de diciembre.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Según Dienas Bizness, la financiación total puede llegar a 350 millones de euros en tres tramos, con un interés de alrededor del 12%. El primer ministro, Andris Kulbergs, ha advertido de que, si en primavera no aparecen un inversor estratégico y un financiador para esa deuda, el Estado podría tener que responder por el aval. El medio cifra en 779,3 millones los ingresos de la aerolínea en 2025, con unas pérdidas de 44,3 millones.",
+    "s": [
+     3
+    ]
+   },
+   {
+    "t": "En paralelo, el tribunal de Nueva York que tramita su Chapter 11 autorizó el 8 de diciembre a airBaltic a rechazar el arrendamiento de otros cinco Airbus A220-300, con lo que suma 11 de los 12 que ha pedido devolver. La compañía tenía 54 aviones al iniciar el proceso, el 14 de septiembre, y su plan de agosto preveía operar 36 a finales de 2026, según Aviacionline. Lufthansa Group posee un 10% del capital.",
+    "s": [
+     4
+    ]
+   },
+   {
+    "t": "La próxima cita es la vista judicial del 17 de diciembre. El plazo para lograr compromisos vinculantes de inversión y de financiación de la reestructuración se amplía hasta el 13 de marzo de 2027.",
+    "s": [
+     1,
+     3
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "LSM",
+    "url": "https://www.lsm.lv/raksts/zinas/ekonomika/10.12.2026-saeimas-galavards-airbaltic-sanems-valsts-galvojumu-lidz-175-miljoniem-eiro.a675512/",
+    "date": "2026-12-10"
+   },
+   {
+    "name": "Saeima (nota oficial)",
+    "url": "https://www.saeima.lv/lv/aktualitates/saeima-piekrit-valsts-galvojuma-sniegsanai-air-baltic-corporation-as-restrukturizacijai/",
+    "date": "2026-12-10"
+   },
+   {
+    "name": "Dienas Bizness",
+    "url": "https://db.lv/zinas/atbalsta-valsts-galvojumu-iairbaltici",
+    "date": "2026-12-10"
+   },
+   {
+    "name": "Aviacionline",
+    "url": "https://www.aviacionline.com/english/commercial-aviation/europe/airbaltic-can-now-return-11-airbus-a220s-in-its-us-bankruptcy-and-still-has-seven-too-many_a6b1a1e1d3e6f23fed88352d6",
+    "date": "2026-12-10"
+   }
+  ],
+  "why": "El aval aleja el riesgo de parada en diciembre de una aerolínea europea participada por Lufthansa, pero deja pendiente el inversor: la consolidación y los A220 que libera siguen en el aire.",
+  "europe": true,
+  "aiScore": 70,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/b26e43f2-7d4e-4dd0-b4d9-f86f35d5dd32.jpeg",
+  "imageId": "airbaltic-saeima-aval-aprobado-diciembre",
+  "photoSource": "LSM (Postimees Grupp)",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "175 M€",
+   "label": "aval máximo del Estado letón",
+   "sub": "74 votos a favor y 18 en contra"
+  }
+ },
+ {
+  "id": "impuesto-catalan-nox-abogada-tjue",
+  "title": "La abogada general del TJUE avala el impuesto catalán a las emisiones de los vuelos",
+  "category": "REG",
+  "publishedAt": "2026-12-09",
+  "source": "Forbes España (EP)",
+  "url": "https://forbes.es/ultima-hora/1083932/la-abogada-general-del-tjue-avala-el-impuesto-catalan-sobre-las-emisiones-contaminantes-de-vuelos-comerciales/",
+  "summary": "La abogada general del TJUE considera que el derecho de la UE no impide a Cataluña gravar la contaminación de los despegues y aterrizajes, aunque el combustible de aviación esté exento. El dictamen, no vinculante, responde al Supremo en el pleito entre la Generalitat y Norwegian.",
+  "body": [
+   {
+    "t": "La abogada general del Tribunal de Justicia de la UE (TJUE) avaló el 9 de diciembre el impuesto catalán sobre las emisiones contaminantes de los vuelos comerciales. A su juicio, el derecho europeo no impide gravar la contaminación que generan el aterrizaje y el despegue, aunque el combustible de aviación esté exento de impuestos.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El caso nace de una reclamación de Norwegian, que desde junio de 2017 pide que se le devuelva lo pagado por el año anterior. El Tribunal Superior de Justicia de Cataluña le dio la razón en abril de 2023, al entender que la norma vulneraba la libertad de establecimiento, entre otros motivos por excluir los vuelos de carga y aplicar un tipo reducido a rutas de conexión de largo radio. La Generalitat recurrió al Supremo, que consultó al TJUE.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La aerolínea sostiene que el tributo grava de forma indirecta el consumo de combustible. La abogada general aprecia, en cambio, una «notable falta de correlación» entre el combustible quemado y los óxidos de nitrógeno emitidos: la cuota puede cuadruplicarse entre dos aviones con el mismo consumo. Extender la exención a este tipo de impuestos podría, según advierte, «socavar los objetivos medioambientales» de las normas europeas de calidad del aire.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El impuesto se calcula sobre los kilogramos de óxidos de nitrógeno emitidos por los aviones de pasajeros en el ciclo de aterrizaje y despegue, según explica el despacho Cuatrecasas, que recuerda que el tributo puede repercutirse a los viajeros a través del precio del billete.",
+    "s": [
+     3
+    ]
+   },
+   {
+    "t": "Las conclusiones no son vinculantes, aunque suelen anticipar el sentido de la sentencia en la mayoría de los casos. Cuando el tribunal europeo se pronuncie, el Supremo tendrá que resolver el litigio.",
+    "s": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Forbes España (Europa Press)",
+    "url": "https://forbes.es/ultima-hora/1083932/la-abogada-general-del-tjue-avala-el-impuesto-catalan-sobre-las-emisiones-contaminantes-de-vuelos-comerciales/",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Demócrata",
+    "url": "https://www.democrata.es/economia/la-abogada-general-de-la-ue-respalda-el-impuesto-catalan-a-las-emisiones-de-vuelos-comerciales/",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Cuatrecasas",
+    "url": "https://www.cuatrecasas.com/es/spain/fiscalidad-contenciosa/art/impuesto-catalan-emision-aviacion-comercial",
+    "date": "2026-01-12"
+   }
+  ],
+  "why": "Si el TJUE sigue este criterio, el coste fiscal de operar en El Prat, hub de Vueling (IAG), quedaría respaldado y otras regiones europeas tendrían vía libre para gravar emisiones locales.",
+  "iagImpact": "indirecto",
+  "europe": true,
+  "aiScore": 67,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/0afb0432-3260-424d-8907-6c2d79fbd1f2.jpeg",
+  "imageId": "impuesto-catalan-nox-abogada-tjue",
+  "photoSource": "Demócrata (Clara Margais/dpa)",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "x4",
+   "label": "puede variar la cuota entre aviones de igual consumo",
+   "sub": "Impuesto catalán sobre emisiones de vuelos"
+  }
+ },
+ {
+  "id": "air-europa-arajet-interlinea",
+  "title": "Air Europa y la dominicana Arajet venderán en un solo billete sus vuelos entre Europa y América",
+  "category": "NET",
+  "publishedAt": "2026-12-09",
+  "source": "Infobae (Europa Press)",
+  "url": "https://www.infobae.com/america/agencias/2026/12/09/air-europa-amplia-su-conectividad-en-el-caribe-y-america-gracias-a-un-acuerdo-interlinea-con-la-dominicana-arajet/",
+  "summary": "Air Europa y Arajet firmaron el 9 de diciembre un acuerdo interlínea para combinar sus vuelos en un solo billete a través de República Dominicana. La venta empezará en el primer trimestre de 2027 y abrirá a los pasajeros de la aerolínea española todas las rutas de la dominicana.",
+  "body": [
+   {
+    "t": "Air Europa y la aerolínea dominicana Arajet firmaron el miércoles 9 de diciembre un acuerdo interlínea para ampliar la conectividad entre Europa, el Caribe y el resto de América. Los pasajeros podrán combinar vuelos de las dos compañías en un mismo billete.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La comercialización está prevista para el primer trimestre de 2027, cuando también volarán con Arajet los primeros pasajeros de Air Europa. Las fuentes consultadas no detallan precios ni un calendario por rutas.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Air Europa vuela a Santo Domingo, Punta Cana y Santiago de los Caballeros; Arajet opera desde Santo Domingo y Punta Cana. Según Francisco Pérez Menéndez, director regional de Air Europa para el Caribe, los clientes de la aerolínea española accederán a todas las rutas de Arajet, incluidos destinos a los que hoy no llega.",
+    "s": [
+     2
+    ]
+   },
+   {
+    "t": "El consejero delegado y fundador de Arajet, Víctor Pacheco Méndez, afirmó que el acuerdo «representa un paso trascendental para Arajet y para la aviación dominicana». Pérez Menéndez recordó que República Dominicana «ha sido siempre un destino clave» para Air Europa.",
+    "s": [
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Infobae (Europa Press)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/09/air-europa-amplia-su-conectividad-en-el-caribe-y-america-gracias-a-un-acuerdo-interlinea-con-la-dominicana-arajet/",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Aviación News",
+    "url": "https://www.aviacionnews.com/2026/12/arajet-y-air-europa-firman-acuerdo-interlinea/",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "Air Europa gana alcance en América sin poner aviones propios y refuerza Madrid como puerta de entrada, justo en el mercado latinoamericano donde compite de frente con Iberia (IAG).",
+  "iagImpact": "indirecto",
+  "europe": true,
+  "aiScore": 64,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/1b1cda76-9344-4084-8d3c-3fb0d3137142.jpeg",
+  "imageId": "air-europa-arajet-interlinea",
+  "photoSource": "El Ibérico (Depositphotos)",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "route",
+   "title": "Conexión Europa-América vía Santo Domingo",
+   "badge": "Interlínea",
+   "points": [
+    {
+     "code": "MAD",
+     "city": "Madrid",
+     "lat": 40.47,
+     "lon": -3.56
+    },
+    {
+     "code": "SDQ",
+     "city": "Santo Domingo",
+     "lat": 18.43,
+     "lon": -69.67
+    }
+   ]
+  }
+ },
+ {
+  "id": "iag-bolsa-por-encima-preguerra",
+  "title": "IAG cotiza por encima del nivel previo a la guerra de Irán pese a la escalada del queroseno",
+  "category": "FIN",
+  "publishedAt": "2026-12-09",
+  "source": "Yahoo Finance UK",
+  "url": "https://uk.finance.yahoo.com/news/war-sent-jet-fuel-soaring-073000196.html",
+  "summary": "Las acciones de IAG valen más que antes de la guerra de Irán, aunque el queroseno se encareció más de un 80% en tres semanas, según un análisis de Stockopedia. En verano ingresó un 11% más por asiento hacia Norteamérica, aunque su resultado operativo bajó una décima parte hasta septiembre.",
+  "body": [
+   {
+    "t": "Las acciones de IAG cotizan por encima del nivel que tenían antes de la guerra de Irán, según un análisis de Stockopedia publicado el 9 de diciembre en Yahoo Finance UK. El valor perdió una quinta parte al estallar el conflicto, a finales de febrero, y en junio marcó un máximo histórico.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El queroseno subió más de un 80% en las tres primeras semanas de guerra. Luis Gallego, al frente del grupo, avisó en mayo de que el encarecimiento llevaría «inevitablemente a un beneficio este año inferior al que preveíamos». El resultado operativo de los nueve primeros meses fue alrededor de una décima parte menor que el del año anterior.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El análisis explica la recuperación por el desvío de viajeros: las rutas del Golfo suponían cerca del 3% de los vuelos de IAG, mientras Qatar Airways retiró dos millones de asientos entre junio y octubre y Dubái recibió un 28% menos de pasajeros en nueve meses. IAG señaló en julio que British Airways se había beneficiado de la demanda adicional de clientes que evitaban Oriente Medio, sobre todo viajeros de empresa.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "En el trimestre de verano, el grupo ofreció hacia Norteamérica casi los mismos asientos que un año antes e ingresó un 11% más por cada uno.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El texto también apunta riesgos. IAG tiene asegurado el precio de menos de la mitad del combustible que necesitará el año que viene y, a mediados de noviembre, Emirates ya operaba más del 90% de su capacidad previa a la guerra. El grupo publicará sus resultados anuales el 26 de febrero y califica de fuertes las reservas de principios de 2027.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Yahoo Finance UK (Stockopedia)",
+    "url": "https://uk.finance.yahoo.com/news/war-sent-jet-fuel-soaring-073000196.html",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "Resume la tesis inversora sobre IAG: la fortaleza del Atlántico norte y el desvío de tráfico del Golfo han pesado más que el combustible, dos apoyos que se pondrán a prueba en 2027.",
+  "iagImpact": "directo",
+  "europe": true,
+  "aiScore": 63,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/0053fa48-fa76-4307-96f0-ee1c9bdd8792.jpeg",
+  "imageId": "iag-bolsa-por-encima-preguerra",
+  "photoSource": "Yahoo Finance (British Airways)",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "+11%",
+   "label": "ingreso por asiento de IAG hacia Norteamérica",
+   "sub": "Trimestre de verano de 2026"
+  }
+ },
+ {
+  "id": "aer-lingus-cork-seis-rutas-2027",
+  "title": "Aer Lingus retira uno de sus tres aviones en Cork y cancela seis rutas en el verano de 2027",
+  "category": "NET",
+  "publishedAt": "2026-12-09",
+  "source": "RTÉ",
+  "url": "https://www.rte.ie/news/business/2026/1209/1602342-aer-lingus-forsa/",
+  "summary": "Aer Lingus reducirá de tres a dos los aviones con base en Cork y no operará seis rutas en el verano de 2027, entre ellas Palma, Bilbao y Santiago. También recorta frecuencias a Málaga, Lanzarote y Faro y suspende Tenerife de mayo a septiembre, pero mantiene íntegro Londres-Heathrow.",
+  "body": [
+   {
+    "t": "Aer Lingus, del grupo IAG, anunció el 9 de diciembre que reducirá de tres a dos los aviones con base en el aeropuerto irlandés de Cork y que en el verano de 2027 no operará seis rutas: Palma de Mallorca, Bilbao, Santiago de Compostela, Niza, Praga y Burdeos.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La aerolínea recortará además las frecuencias a Málaga, Lanzarote y Faro y suspenderá Tenerife entre mayo y septiembre. Mantiene completa la conexión con Londres-Heathrow, y los vuelos de Aer Lingus Regional, que opera Emerald Airlines, no se ven afectados. Cork perderá seis de sus 47 rutas, según Travel Extra.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El ajuste forma parte del plan anunciado en julio, que incluye reducir un 6% la capacidad y abandonar rutas menos rentables. Los cambios «son necesarios para reforzar los resultados financieros de la aerolínea y apoyar inversiones futuras», defendió Aer Lingus, que asegura que Cork «sigue siendo una parte importante» de su red.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "t": "En Cork trabajan unos 220 empleados de la compañía, y la dirección les trasladó que el efecto sobre la plantilla local se conocerá en marzo de 2027, según recoge Cork Safety Alerts citando al Irish Examiner.",
+    "s": [
+     3
+    ]
+   },
+   {
+    "t": "El aeropuerto calificó la decisión de «profundamente lamentable». Para el consejero delegado de la Cámara de Comercio de Cork, Conor Healy, resulta «decepcionante, dados el crecimiento y las oportunidades que existen en Cork».",
+    "s": [
+     1,
+     3
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "RTÉ",
+    "url": "https://www.rte.ie/news/business/2026/1209/1602342-aer-lingus-forsa/",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Travel Extra",
+    "url": "https://www.travelextra.ie/aer-lingus-to-cut-six-routes-from-cork-in-summer-2027/",
+    "date": "2026-12-10"
+   },
+   {
+    "name": "Cork Safety Alerts",
+    "url": "https://news.corksafetyalerts.com/aer-lingus-to-cut-six-cork-airport-routes-and-reduce-flights-to-three-holiday-destinations-for-summer-2027/",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "IAG aplica disciplina de capacidad en su filial irlandesa en plena negociación laboral: retira un avión de una base regional, protege Heathrow y deja hueco en rutas a España para sus rivales.",
+  "iagImpact": "directo",
+  "europe": true,
+  "aiScore": 57,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/ff5f9b8e-8e29-4efa-ae9a-1df813a3d11d.jpeg",
+  "imageId": "aer-lingus-cork-seis-rutas-2027",
+  "photoSource": "Aeropuerto de Cork",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "bars",
+   "title": "Aviones de Aer Lingus con base en Cork",
+   "bars": [
+    {
+     "l": "Actual",
+     "v": 3,
+     "t": "3"
+    },
+    {
+     "l": "Verano 2027",
+     "v": 2,
+     "t": "2"
+    }
+   ]
+  }
+ },
+ {
+  "id": "afklm-brasil-60-vuelos-verano-2027",
+  "title": "Air France-KLM supera sus previsiones en Brasil y sube a 60 sus vuelos semanales para 2027",
+  "category": "NET",
+  "publishedAt": "2026-12-09",
+  "source": "Reuters (WHTC)",
+  "url": "https://whtc.com/2026/12/09/air-france-klm-sees-stronger-than-expected-brazil-results-in-2026-adds-peak-season-flights/",
+  "summary": "Air France-KLM cerrará 2026 en Brasil por encima de sus propias previsiones y elevará a 60 sus vuelos semanales con Europa en el pico del verano austral de 2027, frente a 58 un año antes. Desde febrero llevará a São Paulo las nuevas suites La Première de Air France.",
+  "body": [
+   {
+    "t": "Air France-KLM espera terminar 2026 en Brasil con resultados superiores a sus propias previsiones, según explicó el 9 de diciembre en São Paulo su director general para Latinoamérica, Guilhem Mallet. El grupo no ha facilitado cifras concretas del mercado brasileño.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "En la punta del verano austral de 2027 ofrecerá hasta 60 vuelos semanales entre Brasil y Europa, frente a los 58 de la temporada de 2026. Air France añade frecuencias a Salvador, Fortaleza y Río de Janeiro, y KLM, a São Paulo y Río, según Passageiro de Primeira.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "t": "«Vamos a cerrar el año con cifras bastante altas y, de hecho, vamos a superar las expectativas para 2026», afirmó Mallet. El grupo, que la semana pasada anunció que pasará a llamarse Aravel Group, vuela a São Paulo, Río de Janeiro, Fortaleza, Salvador y Belém.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Brasil es también una pieza de su apuesta por el viajero de alto poder adquisitivo. Las nuevas suites La Première de Air France llegarán a algunos vuelos a São Paulo en febrero de 2027 y se extenderán a partir de abril.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El grupo ha creado además una dirección única para Latinoamérica con sede en São Paulo, que abarca desde Guatemala hasta Argentina.",
+    "s": [
+     1,
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Reuters (WHTC)",
+    "url": "https://whtc.com/2026/12/09/air-france-klm-sees-stronger-than-expected-brazil-results-in-2026-adds-peak-season-flights/",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Reuters (Terra)",
+    "url": "https://www.terra.com.br/economia/air-france-e-klm-tem-desempenho-acima-do-esperado-no-brasil-e-reforcam-oferta-para-o-verao,88be21dfed9d5b5434c509d8457232743y69ecu7.html",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Passageiro de Primeira",
+    "url": "https://passageirodeprimeira.com/nova-la-premiere-no-brasil-e-mais-voos-air-france-klm-anuncia-novidades-para-2027/",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "Un rival directo de Iberia (IAG) y Air Europa en Latinoamérica gana peso en Brasil con más frecuencias y producto de primera clase, mientras Lufthansa avanza en TAP, otra puerta a ese mercado.",
+  "iagImpact": "indirecto",
+  "europe": true,
+  "aiScore": 63,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/8cfeabbb-af38-4410-8e49-58b231cc395c.png",
+  "imageId": "afklm-brasil-60-vuelos-verano-2027",
+  "photoSource": "Passageiro de Primeira",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "bars",
+   "title": "Vuelos semanales Brasil-Europa en temporada alta",
+   "bars": [
+    {
+     "l": "Verano 2026",
+     "v": 58,
+     "t": "58"
+    },
+    {
+     "l": "Verano 2027",
+     "v": 60,
+     "t": "60"
+    }
+   ]
+  }
+ },
+ {
+  "id": "easyjet-invierno-2027-2028-34-millones",
+  "title": "easyJet saca a la venta 34 millones de plazas para el otoño e invierno de 2027-2028",
+  "category": "NET",
+  "publishedAt": "2026-12-09",
+  "source": "Hosteltur",
+  "url": "https://www.hosteltur.com/180481_easyjet-amplia-en-21-dias-su-campana-de-otono-e-invierno-2027-2028-y-eleva-un-36-las-plazas-ofertadas.html",
+  "summary": "easyJet ha puesto a la venta unos 34 millones de plazas en más de 184.000 vuelos entre el 27 de septiembre de 2027 y el 30 de enero de 2028. Son un 36% más que en el lanzamiento anterior, pero la campaña dura 21 días más: la media diaria crece cerca de un 13,3%, según Hosteltur.",
+  "body": [
+   {
+    "t": "easyJet ha abierto la venta de unos 34 millones de plazas para el otoño y el invierno de 2027-2028, repartidas en más de 184.000 vuelos entre el 27 de septiembre de 2027 y el 30 de enero de 2028. La programación conecta 22 aeropuertos británicos con más de 140 destinos en Europa y el norte de África.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "La cifra supone alrededor de nueve millones de plazas y 46.000 vuelos más que el lanzamiento de hace un año, cuando la aerolínea ofreció más de 25 millones de plazas en unas 138.000 operaciones.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Hosteltur advierte, sin embargo, de que ese 36% no es un crecimiento comparable: la campaña pasa de 105 a 126 días. Según su cálculo, la media diaria aumenta de unas 238.000 a unas 270.000 plazas, cerca de un 13,3% más.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Entre los destinos de sol destacados figuran Tenerife, Lanzarote y Alicante. En España, la compañía tenía previsto cerrar 2026 con 21,9 millones de plazas, un 6,5% más que en 2025. En el invierno en curso, los ajustes de programación afectan a entre 1,3 y 1,4 millones de plazas respecto a los planes iniciales, según el mismo medio.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Hosteltur",
+    "url": "https://www.hosteltur.com/180481_easyjet-amplia-en-21-dias-su-campana-de-otono-e-invierno-2027-2028-y-eleva-un-36-las-plazas-ofertadas.html",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "easyJet, rival directo de Vueling y de British Airways en Gatwick, programa más capacidad con mucha antelación: una señal de presión sobre tarifas en rutas a España si no la recorta después.",
+  "iagImpact": "indirecto",
+  "europe": true,
+  "aiScore": 61,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/f6976ff6-72f5-4129-b464-7e115bb4f8ea.jpeg",
+  "imageId": "easyjet-invierno-2027-2028-34-millones",
+  "photoSource": "Hosteltur (easyJet)",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "bars",
+   "title": "Plazas a la venta en el lanzamiento (millones)",
+   "bars": [
+    {
+     "l": "Inv. 2026-27",
+     "v": 25,
+     "t": "+25 M"
+    },
+    {
+     "l": "Inv. 2027-28",
+     "v": 34,
+     "t": "34 M"
+    }
+   ]
+  }
+ },
+ {
+  "id": "willis-lease-60-motores-leap",
+  "title": "Willis Lease encarga a CFM otros 60 motores LEAP de repuesto y eleva su compromiso a 130",
+  "category": "MRO",
+  "publishedAt": "2026-12-09",
+  "source": "AviTrader",
+  "url": "https://avitrader.com/2026/12/09/willis-lease-seals-major-deal-for-60-leap-engines/",
+  "summary": "La arrendadora estadounidense Willis Lease comprará a CFM International 60 motores LEAP de repuesto: 30 LEAP-1A para la familia Airbus A320neo y 30 LEAP-1B para el Boeing 737 MAX. Con el acuerdo, anunciado el 9 de diciembre, sus compromisos por este motor suben a 130 unidades.",
+  "body": [
+   {
+    "t": "Willis Lease Finance Corporation, arrendadora de motores con sede en Florida, anunció el 9 de diciembre la compra de 60 motores LEAP adicionales a CFM International, que destinará a repuestos para aerolíneas.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El pedido se reparte a partes iguales: 30 LEAP-1A, que equipan a la familia Airbus A320neo, y 30 LEAP-1B, del Boeing 737 MAX. Con ellos, la empresa alcanza un compromiso total de 130 motores LEAP de repuesto. Ninguna de las dos fuentes detalla el importe ni las fechas de entrega.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Willis empezó a invertir en el LEAP en 2017 y amplió su apuesta en 2025, al ejercer derechos de compra de su acuerdo original. Su presidente y consejero delegado, Austin C. Willis, sostiene que la ampliación «refleja nuestra confianza en el rendimiento del motor».",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "A finales de septiembre, la arrendadora tenía en sus activos 341 motores y 31 aviones, según un documento bursátil citado por FlightGlobal.",
+    "s": [
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "AviTrader",
+    "url": "https://avitrader.com/2026/12/09/willis-lease-seals-major-deal-for-60-leap-engines/",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "FlightGlobal",
+    "url": "https://www.flightglobal.com/engines/2026/12/willis-lease-to-acquire-another-60-leap-turbofans/",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "Más motores de repuesto en manos de arrendadores dan margen a las aerolíneas europeas con A320neo y 737 MAX cuando un motor entra en taller, un mercado que siguen de cerca los talleres de IAG.",
+  "aiScore": 60,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/9069bdbc-f81b-44e8-bd13-8906faed0057.jpeg",
+  "imageId": "willis-lease-60-motores-leap",
+  "photoSource": "FlightGlobal (Boeing)",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "130",
+   "label": "motores LEAP de repuesto comprometidos",
+   "sub": "60 de ellos en el nuevo pedido"
+  }
+ },
+ {
+  "id": "plus-ultra-hueco-madrid-lima-canarias",
+  "title": "Sin Plus Ultra, Madrid-Lima pierde un 15,5% de plazas y Canarias, su vuelo a Venezuela",
+  "category": "NET",
+  "publishedAt": "2026-12-09",
+  "source": "Aviacionline",
+  "url": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/venezuela/sin-plus-ultra-madrid-lima-pierde-15-de-sus-asientos-y-canarias-se-queda-sin-vuelo-a-venezuela_a6b1a174ee87555fbe9aebb69",
+  "summary": "La ruta Madrid-Lima tiene en diciembre un 15,5% menos de plazas que en octubre tras el cese de Plus Ultra, según un análisis de Aviacionline. Madrid-Caracas, en cambio, gana un 2% gracias a Iberia y Estelar, y Tenerife Norte se queda sin vuelo directo a Venezuela.",
+  "body": [
+   {
+    "t": "El cese de operaciones de Plus Ultra, el 23 de noviembre, deja un efecto desigual en las rutas entre España y Latinoamérica, según un análisis de Aviacionline publicado el 9 de diciembre con datos de Cirium, Aena y la autoridad argentina ANAC.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El mayor hueco está en Madrid-Lima. Plus Ultra aportaba 16.744 plazas en octubre, el 17,1% del total. Para diciembre, en plena temporada alta, hay programadas 82.577, un 15,5% menos que en octubre: Iberia ha sumado 3.678, pero LATAM y Air Europa mantienen su oferta.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "En Madrid-Caracas, la capacidad ya se ha repuesto: las 37.892 plazas de diciembre superan en un 2% a las de octubre, sin contar a Laser. Iberia, que volvió a la ruta en septiembre con tres vuelos semanales, pasó a cinco en noviembre, y Estelar ha duplicado su oferta en diciembre con un Airbus A330-300 alquilado con tripulación.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Tenerife Norte pierde su único enlace directo con Caracas, que en octubre movió 1.917 pasajeros con una ocupación del 71%. Ninguna aerolínea ha anunciado un reemplazo.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "En la ruta entre Madrid y Buenos Aires-Ezeiza, Iberia, Aerolíneas Argentinas y Air Europa sumaron el 92% de los pasajeros en octubre. El medio advierte de que las cifras de diciembre reflejan la programación a 9 de diciembre y pueden cambiar.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Aviacionline",
+    "url": "https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/venezuela/sin-plus-ultra-madrid-lima-pierde-15-de-sus-asientos-y-canarias-se-queda-sin-vuelo-a-venezuela_a6b1a174ee87555fbe9aebb69",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "Con menos plazas en Madrid-Lima en temporada alta, Iberia (IAG) y Air Europa ganan poder de fijación de precios en una ruta clave de sus redes latinoamericanas y margen para crecer.",
+  "iagImpact": "indirecto",
+  "europe": true,
+  "aiScore": 57,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/6b5d5418-b3c4-4f0d-ac5b-16671abc7123.jpeg",
+  "imageId": "plus-ultra-hueco-madrid-lima-canarias",
+  "photoSource": "Libertad Digital (Europa Press)",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "−15,5%",
+   "label": "plazas en Madrid-Lima en diciembre frente a octubre",
+   "sub": "Tras el cese de Plus Ultra"
+  }
+ },
+ {
+  "id": "ryanair-madrid-malaga-abril-2027",
+  "title": "Ryanair alarga hasta el 4 de abril su ruta Madrid-Málaga y añade 65.000 plazas sin el AVE",
+  "category": "NET",
+  "publishedAt": "2026-12-09",
+  "source": "PressDigital (Agencias)",
+  "url": "https://www.pressdigital.es/articulo/economia/2026-12-09/6125950-ryanair-amplia-vuelos-entre-madrid-malaga-hasta-4-abril-2027-65000-plazas-adicionales",
+  "summary": "Ryanair mantendrá sus dos vuelos diarios entre Madrid y Málaga hasta el 4 de abril de 2027, Semana Santa incluida, con 65.000 plazas adicionales. La línea de alta velocidad sigue cortada desde el accidente de Urda, e Iberia, Wizz Air y Volotea también refuerzan sus vuelos.",
+  "body": [
+   {
+    "t": "Ryanair prolongará hasta el 4 de abril de 2027 su ruta entre Madrid y Málaga, que acababa el 10 de enero. La ampliación, anunciada el 9 de diciembre, suma 65.000 plazas, mantiene las dos frecuencias diarias actuales y cubre el resto de la temporada de invierno, incluida la Semana Santa.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La aerolínea abrió la conexión el 14 de noviembre y justifica la ampliación por la interrupción del tren: la línea de alta velocidad entre ambas ciudades sigue cerrada tras el accidente ocurrido en Urda (Toledo) el 28 de octubre.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "«Seguimos pensando en todas las personas afectadas por el trágico accidente ocurrido en Toledo el pasado mes de octubre», señaló Alejandra Ruiz, portavoz de Ryanair en España.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Otras aerolíneas refuerzan también el mercado doméstico. Iberia aumentará en el primer trimestre de 2027 su capacidad desde Madrid a Málaga, Sevilla, Jerez y Barcelona. Wizz Air sumará un cuarto avión en Madrid desde el 4 de enero y pasará de 31 a 52 vuelos semanales en sus rutas a Sevilla, Málaga, Jerez y Almería. Volotea ha duplicado su oferta en la capital.",
+    "s": [
+     1,
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "PressDigital (Agencias)",
+    "url": "https://www.pressdigital.es/articulo/economia/2026-12-09/6125950-ryanair-amplia-vuelos-entre-madrid-malaga-hasta-4-abril-2027-65000-plazas-adicionales",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Área Costa del Sol",
+    "url": "https://www.areacostadelsol.com/malaga/ryanair-mantendra-dos-vuelos-diarios-entre-malaga-y-madrid-hasta-despues-de-semana-santa/",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "El corte del AVE está atrayendo a las low cost al mercado doméstico de Madrid, terreno de Iberia (IAG) y Air Europa; la duda es cuánta de esa oferta seguirá cuando vuelva el tren.",
+  "iagImpact": "indirecto",
+  "europe": true,
+  "aiScore": 55,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/b1e9c198-c2ad-41c0-a203-7be02ae3298c.jpeg",
+  "imageId": "ryanair-madrid-malaga-abril-2027",
+  "photoSource": "PressDigital",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "route",
+   "title": "Ryanair Madrid-Málaga",
+   "badge": "Hasta el 4-abr",
+   "points": [
+    {
+     "code": "MAD",
+     "city": "Madrid",
+     "lat": 40.47,
+     "lon": -3.56
+    },
+    {
+     "code": "AGP",
+     "city": "Málaga",
+     "lat": 36.67,
+     "lon": -4.5
+    }
+   ]
+  }
+ },
+ {
+  "id": "argentina-paro-ate-24-aeropuertos-navidad",
+  "title": "Un paro en 24 aeropuertos argentinos del 15 al 31 amenaza los vuelos de Iberia y Air Europa",
+  "category": "APT",
+  "publishedAt": "2026-12-09",
+  "source": "El Cronista",
+  "url": "https://www.cronista.com/economia-politica/paro-en-aeropuertos-ate-confirmo-17-dias-de-protesta-y-hay-alerta-por-los-vuelos-en-las-fiestas/",
+  "summary": "El sindicato ATE convoca paros del 15 al 31 de diciembre en 24 aeropuertos argentinos, entre ellos Ezeiza, donde operan Iberia y Air Europa. Según su notificación, en las áreas operativas se garantiza al menos el 75% de los vuelos, y hasta un 25% podría retrasarse o reprogramarse.",
+  "body": [
+   {
+    "t": "La Asociación de Trabajadores del Estado (ATE) de Argentina anunció paros en 24 aeropuertos del país entre el 15 y el 31 de diciembre, en plena temporada navideña. Los convoca entre el personal de la Administración Nacional de Aviación Civil (ANAC); no incluyen a controladores ni a pilotos.",
+    "s": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Ezeiza figura entre los aeropuertos afectados. Iberia y Air Europa son las dos aerolíneas españolas con ruta directa y ambas operan allí, recuerda Moncloa.com, que precisa que un paro administrativo no deja por sí solo los aviones en tierra, aunque puede ralentizar las inspecciones.",
+    "s": [
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Según la notificación del sindicato que recoge Aire de Santa Fe, en las áreas operativas el paro será parcial, con al menos el 75% de los vuelos programados garantizados en cada franja; hasta un 25% podría retrasarse o reprogramarse, con un aviso mínimo de 48 horas. El cese será total en las áreas administrativas y de instrucción.",
+    "s": [
+     2
+    ]
+   },
+   {
+    "t": "ATE reclama reabrir la negociación salarial del sector, que no se convoca desde noviembre de 2023, y actualizar conceptos congelados desde diciembre de 2025. «Si en Navidad no hay vuelos, es responsabilidad del Gobierno», afirmó su secretario general, Rodolfo Aguiar.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El Gobierno no había dictado la conciliación obligatoria y estudiaba sanciones al considerar esencial el servicio, según Aire de Santa Fe.",
+    "s": [
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "El Cronista",
+    "url": "https://www.cronista.com/economia-politica/paro-en-aeropuertos-ate-confirmo-17-dias-de-protesta-y-hay-alerta-por-los-vuelos-en-las-fiestas/",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Aire de Santa Fe",
+    "url": "https://www.airedesantafe.com.ar/actualidad/anuncian-paro-24-aeropuertos-el-15-al-31-diciembre-argentina-que-pasa-los-vuelos-n679556",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Moncloa.com",
+    "url": "https://www.moncloa.com/2026/12/09/paro-aeropuertos-argentina-iberia-air-europa-3483810",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "Buenos Aires es una ruta de largo radio clave para Iberia (IAG) y Air Europa: aunque el paro es parcial, puede complicar la puntualidad y sumar costes de reprogramación en plena temporada alta.",
+  "iagImpact": "directo",
+  "aiScore": 50,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/36351089-b607-4586-b546-698d9ce2b250.jpeg",
+  "imageId": "argentina-paro-ate-24-aeropuertos-navidad",
+  "photoSource": "El Cronista",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "24",
+   "label": "aeropuertos argentinos con paros",
+   "sub": "Del 15 al 31 de diciembre de 2026"
+  }
+ },
+ {
+  "id": "ba-heathrow-miami-tercer-vuelo-2027",
+  "title": "British Airways sumará un tercer vuelo diario entre Heathrow y Miami desde el 28 de marzo",
+  "category": "NET",
+  "publishedAt": "2026-12-09",
+  "source": "AeroRoutes",
+  "url": "https://www.aeroroutes.com/eng/261208-bans27mia",
+  "summary": "British Airways añadirá un tercer vuelo diario entre Londres-Heathrow y Miami a partir del 28 de marzo de 2027, operado con Boeing 777-200ER, según la programación que recoge AeroRoutes. La frecuencia adicional no estará disponible entre el 9 de agosto y el 21 de septiembre.",
+  "body": [
+   {
+    "t": "British Airways ha incorporado a su programación del verano de 2027 un tercer vuelo diario entre Londres-Heathrow y Miami, que empezará el 28 de marzo con un Boeing 777-200ER, según publicó AeroRoutes el 9 de diciembre.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El nuevo BA205 saldrá de Heathrow a las 13:50 y llegará a Miami a las 18:40. El regreso, con el número BA204, despegará a las 20:30 para aterrizar en Londres a las 10:25 del día siguiente.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La frecuencia adicional no se ofrecerá entre el 9 de agosto y el 21 de septiembre. Las otras dos salidas diarias desde Heathrow son el BA207, por la mañana, y el BA209, a media tarde.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Deep Arrival señala que el avión y los horarios siguen sujetos a cambios de la aerolínea.",
+    "s": [
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/261208-bans27mia",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Deep Arrival",
+    "url": "https://deeparrival.com/news/british-airways-heathrow-miami-third-daily-flight-march-2027/",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "British Airways (IAG) refuerza el Atlántico norte y dedica más capacidad de Heathrow a Miami en el verano de 2027; es un ajuste de red que confirma dónde quiere crecer, no un cambio de rumbo.",
+  "iagImpact": "directo",
+  "europe": true,
+  "aiScore": 47,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/bba67b2a-0069-4ee2-8971-b1c3781cfd2a.jpeg",
+  "imageId": "ba-heathrow-miami-tercer-vuelo-2027",
+  "photoSource": "Deep Arrival (Southsea_Matt)",
+  "addedAt": "2026-12-10T08:34:45Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "route",
+   "title": "Tercer vuelo diario de British Airways",
+   "badge": "Desde 28-mar",
+   "points": [
+    {
+     "code": "LHR",
+     "city": "Londres",
+     "lat": 51.47,
+     "lon": -0.45
+    },
+    {
+     "code": "MIA",
+     "city": "Miami",
+     "lat": 25.79,
+     "lon": -80.29
     }
    ]
   }
