@@ -954,6 +954,48 @@
    "url": "",
    "titulo": "Pasada horaria 11:22 Madrid: recogida lanzada por gh API (dispatches), commit Candidatas 10:24Z recibido. Urgentes: c119 ya publicada; c118, c197 y c439 ya tratadas. Breves España/IAG/Air Europa: ninguna nueva (Iberia AirHelp ya usó su reintento). Eventos pendientes de hoy: ninguno. Nada lanzado a Destacadas (pasada de las 11:40 a menos de 30 min). No se borró nada: las entradas de más de 3 días siguen pendientes de tu confirmación.",
    "accion": "nota"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "2026-12-10T11:26:00Z",
+   "id": "b-iag-consenso-bajista-wizz",
+   "titulo": "IAG se desmarca del pesimismo bursátil (IAG directo)",
+   "accion": "conversion-lanzada"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "2026-12-10T11:26:00Z",
+   "id": "b-corsia-2027-aerolineas",
+   "titulo": "CORSIA 2027 compensación emisiones (promote true)",
+   "accion": "conversion-lanzada"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "2026-12-10T11:26:00Z",
+   "id": "b-melrose-oferta-advent-bain",
+   "titulo": "Advent y Bain oferta por Melrose (promote true)",
+   "accion": "conversion-lanzada"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "2026-12-10T11:26:00Z",
+   "id": "c130",
+   "titulo": "Wizz Air tráfico mensual (Yahoo): no es informe financiero",
+   "accion": "no-urgente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "2026-12-10T11:26:00Z",
+   "id": "c156",
+   "titulo": "Wizz Air reduce 67% beneficio semestral (El Economista): mismo hecho que c119, ya publicado",
+   "accion": "ya-publicada"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "2026-12-10T11:26:00Z",
+   "url": "",
+   "titulo": "Pasada horaria 12:22 Madrid: recogida lanzada por gh API, commit Candidatas 11:24Z recibido. Urgentes nuevas: ninguna (c130 no urgente, c156 ya publicada). Eventos de hoy: ninguno. Breves con peso: 3 convertidas (ids arriba) vía fire_trigger. No se borró nada: las entradas de más de 3 días siguen pendientes de tu confirmación.",
+   "accion": "nota"
   }
  ],
  "paraLaPasada": []
