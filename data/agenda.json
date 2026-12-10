@@ -398,8 +398,8 @@
    "palabras": "TAP.*Lufthansa|Lufthansa.*TAP",
    "pendiente": "autorizaciones y cierre de la compra del 49,9%",
    "desde": "2026-11-02",
-   "rumores": 7,
-   "ultimaBusqueda": "2026-12-09 18:25"
+   "rumores": 4,
+   "ultimaBusqueda": "2026-12-10 13:22"
   },
   {
    "tema": "Futuro de Plus Ultra (venta, cierre o rescate)",
@@ -407,8 +407,8 @@
    "palabras": "Plus Ultra",
    "pendiente": "decisión de la SEPI, posible venta a Iberojet o concurso",
    "desde": "2026-11-23",
-   "rumores": 3,
-   "ultimaBusqueda": "2026-12-09 18:25"
+   "rumores": 6,
+   "ultimaBusqueda": "2026-12-10 13:22"
   },
   {
    "tema": "Air Europa: rescate, Turkish Airlines y procesos judiciales",
@@ -995,6 +995,21 @@
    "hora": "2026-12-10T11:26:00Z",
    "url": "",
    "titulo": "Pasada horaria 12:22 Madrid: recogida lanzada por gh API, commit Candidatas 11:24Z recibido. Urgentes nuevas: ninguna (c130 no urgente, c156 ya publicada). Eventos de hoy: ninguno. Breves con peso: 3 convertidas (ids arriba) vía fire_trigger. No se borró nada: las entradas de más de 3 días siguen pendientes de tu confirmación.",
+   "accion": "nota"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "2026-12-10T12:23:00Z",
+   "url": "",
+   "id": "c162",
+   "titulo": "Wizz Air: tráfico mensual (Yahoo), mismo hecho que c130: no es informe financiero",
+   "accion": "no-urgente"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "2026-12-10T12:23:00Z",
+   "url": "",
+   "titulo": "Pasada completa 13:22 Madrid: recogida lanzada por gh API (dispatches) y commit Candidatas 12:24Z. Urgentes nuevas: solo c162 (no-urgente). c187/c258/c467/c584 ya cubiertas. Breves: b-iag-consenso-bajista-wizz (conversión de 11:26Z, aún no llega a 3 h); b-iberia-airhelp y b-ala-enaire ya usaron reintento. Eventos de hoy: ninguno. Búsquedas TAP y Plus Ultra: sin hecho nuevo. Nada lanzado a Destacadas (próxima pasada fija 11:40 de mañana, sin conflicto). No se borró nada.",
    "accion": "nota"
   }
  ],
