@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-11T10:28+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-11T12:23+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -43,20 +43,20 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Likes por sección (noticias · likes)
 
-- FIN: 60 noticias · 20 likes
-- STR: 60 noticias · 16 likes
-- NET: 100 noticias · 7 likes
-- FLT: 50 noticias · 4 likes
+- FIN: 62 noticias · 20 likes
+- STR: 66 noticias · 16 likes
+- NET: 102 noticias · 7 likes
+- FLT: 53 noticias · 4 likes
 - CUS: 30 noticias · 1 likes
-- MRO: 73 noticias · 1 likes
-- REG: 40 noticias · 1 likes
+- MRO: 80 noticias · 1 likes
+- REG: 41 noticias · 1 likes
 - TUR: 19 noticias · 1 likes
-- APT: 53 noticias · 0 likes
+- APT: 58 noticias · 0 likes
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 263 · 51
-- Breve: 222 · 0
+- Destacada: 271 · 51
+- Breve: 240 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
 
