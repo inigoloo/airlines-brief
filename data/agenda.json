@@ -1126,6 +1126,41 @@
    "id": "pasada-19:22",
    "titulo": "Pasada horaria 19:22 Madrid: recogida nueva por gh API; sin urgentes nuevos; Breves sin criterios para convertir; sin eventos pendientes para hoy; sin lanzamiento",
    "accion": "nota"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "2026-12-14T08:25:30Z",
+   "id": "b-aer-lingus-base-pilotos-cork",
+   "titulo": "Aer Lingus Cork (IAG directo, promote): conversion-lanzada en pasada 9:22",
+   "accion": "conversion-lanzada"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "2026-12-14T08:25:30Z",
+   "id": "b-vueling-jerez-bilbao-santiago-2027",
+   "titulo": "Vueling Jerez-Bilbao/Santiago 2027 (IAG directo, promote): conversion-lanzada en pasada 9:22",
+   "accion": "conversion-lanzada"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "2026-12-14T08:25:30Z",
+   "id": "b-air-europa-madrid-san-salvador",
+   "titulo": "Air Europa Madrid-San Salvador (promote): conversion-lanzada en pasada 9:22",
+   "accion": "conversion-lanzada"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "2026-12-14T08:25:30Z",
+   "id": "b-air-europa-clausula-reclamaciones",
+   "titulo": "Air Europa cláusula reclamaciones (AESA): conversion-lanzada en pasada 9:22",
+   "accion": "conversion-lanzada"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "2026-12-14T08:25:30Z",
+   "url": "",
+   "titulo": "Pasada horaria 9:22 Madrid: recogida RSS lanzada con gh api dispatches; commit Candidatas 08:24Z recibido. Urgentes: ninguna de hoy/ayer con marca operacion/resultados nueva. Eventos de hoy pendientes: ninguno. Breves con criterio: 5 (b-aena-superavit-tarifa-500m queda fuera por el máximo de 4; se recogerá en la siguiente pasada si sigue Breve). Lanzadas 4 conversiones a Destacadas. Sin deleciones: la poda de entradas antiguas sigue pendiente de confirmación del editor. paraLaPasada: 2 entradas ya marcadas 'lanzada' el 11-dic; no se han quitado por la misma razón.",
+   "accion": "nota"
   }
  ],
  "paraLaPasada": [
