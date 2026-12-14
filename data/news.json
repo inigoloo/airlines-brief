@@ -31439,7 +31439,6 @@
   "publishedAt": "2026-12-12",
   "category": "APT",
   "aiScore": 66,
-  "promote": true,
   "europe": true,
   "addedAt": "2026-12-14T08:12:02Z",
   "addedBy": "claude"
@@ -31465,62 +31464,234 @@
  },
  {
   "id": "b-vueling-jerez-bilbao-santiago-2027",
-  "kind": "brief",
-  "title": "Vueling recuperará en junio de 2027 sus vuelos de Jerez a Bilbao y Santiago",
-  "summary": "Jerez-Bilbao volverá el 14 de junio con hasta seis frecuencias semanales y Jerez-Santiago, el 16 de junio con dos, hasta el 11 de septiembre.",
-  "en": {
-   "title": "Vueling to restore Jerez flights to Bilbao and Santiago in June 2027",
-   "summary": "Jerez-Bilbao returns on 14 June with up to six weekly flights, while Jerez-Santiago resumes on 16 June with two a week until 11 September."
-  },
+  "title": "Vueling recuperará en junio de 2027 los vuelos de Jerez con Bilbao y Santiago",
+  "category": "NET",
+  "publishedAt": "2026-12-12",
   "source": "lavozdelsur.es",
   "url": "https://www.lavozdelsur.es/actualidad/sociedad/vueling-pone-fecha-al-regreso-de-los-vuelos-directos-desde-jerez-a-bilbao-y-santiago-de-compostela.html",
-  "publishedAt": "2026-12-12",
-  "category": "NET",
-  "aiScore": 46,
-  "promote": true,
+  "summary": "Vueling volverá a enlazar Jerez con Bilbao el 14 de junio de 2027, con hasta seis frecuencias semanales, y con Santiago de Compostela el día 16, con dos. El aeropuerto jerezano había confirmado para ese verano cuatro rutas, incluidas Barcelona y Palma de Mallorca.",
+  "body": [
+   {
+    "t": "Vueling restablecerá en junio de 2027 las conexiones del aeropuerto de Jerez con Bilbao y Santiago de Compostela, según publicó lavozdelsur.es el 12 de diciembre de 2026. La ruta vasca regresará el lunes 14 de junio y la gallega, el miércoles 16.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El enlace con Bilbao, de unos 90 minutos, partía de cinco frecuencias semanales y ahora llega hasta seis, con operación todos los días excepto los martes. Las salidas están previstas hacia las 9:00, salvo los lunes, cuando serán a las 21:25.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "La conexión con Santiago, de 1 hora y 35 minutos, tendrá dos frecuencias semanales hasta el sábado 11 de septiembre, aunque algunas webs muestran una tercera. Los vuelos saldrán los miércoles a las 13:40 y los sábados a las 13:35.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "En septiembre, El MIRA informó de que el aeropuerto había confirmado cuatro rutas de Vueling desde junio para el verano de 2027. Además de Bilbao, entonces con cinco vuelos semanales, y Santiago, figuraban Barcelona, con entre 11 y 13 según el periodo, y Palma de Mallorca, con uno diario.",
+    "s": [
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "lavozdelsur.es",
+    "url": "https://www.lavozdelsur.es/actualidad/sociedad/vueling-pone-fecha-al-regreso-de-los-vuelos-directos-desde-jerez-a-bilbao-y-santiago-de-compostela.html",
+    "date": "2026-12-12"
+   },
+   {
+    "name": "El MIRA",
+    "url": "https://www.elmira.es/articulo/jerez/aeropuerto-jerez-confirma-cuatro-rutas-vueling-verano-2027/20260917192358617115.html",
+    "date": "2026-09-17"
+   }
+  ],
+  "why": "Vueling, del grupo IAG, refuerza su red en un aeropuerto regional español; conviene seguir frecuencias y días de operación antes del verano de 2027 y su encaje en la oferta del grupo.",
   "iagImpact": "directo",
   "europe": true,
-  "addedAt": "2026-12-14T08:12:02Z",
+  "aiScore": 42,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/58a40e94-578b-4341-9b07-e741978f91f6.jpeg",
+  "photoSource": "lavozdelsur.es",
+  "art": {
+   "kind": "route",
+   "title": "Vueling desde Jerez, verano 2027",
+   "badge": "Desde junio de 2027",
+   "points": [
+    {
+     "code": "XRY",
+     "city": "Jerez",
+     "lat": 36.74,
+     "lon": -6.06
+    },
+    {
+     "code": "BIO",
+     "city": "Bilbao",
+     "lat": 43.3,
+     "lon": -2.91
+    },
+    {
+     "code": "SCQ",
+     "city": "Santiago",
+     "lat": 42.9,
+     "lon": -8.42
+    }
+   ]
+  },
+  "imageId": "b-vueling-jerez-bilbao-santiago-2027",
+  "addedAt": "2026-12-14T08:36:07Z",
   "addedBy": "claude"
  },
  {
   "id": "b-air-europa-madrid-san-salvador",
-  "kind": "brief",
   "title": "Air Europa estrenará el 18 de diciembre su vuelo directo entre Madrid y San Salvador",
-  "summary": "La ruta tendrá tres frecuencias semanales, según la agencia regional de turismo CATA, y competirá con Iberojet, que ya enlaza San Salvador con Madrid desde septiembre.",
-  "en": {
-   "title": "Air Europa to launch direct Madrid-San Salvador flights on 18 December",
-   "summary": "The route will run three times a week, according to regional tourism agency CATA, competing with Iberojet, which has linked San Salvador with Madrid since September."
-  },
-  "source": "Qué!",
-  "url": "https://www.que.es/2026/12/12/vuelo-madrid-san-salvador-air-europa/",
-  "publishedAt": "2026-12-12",
   "category": "NET",
-  "aiScore": 52,
-  "promote": true,
+  "publishedAt": "2026-12-08",
+  "source": "El Diario de Hoy",
+  "url": "https://www.elsalvador.com/turismo/rutas-y-aventuras/vuelos-directos-madrid-diciembre/1307660/2026/",
+  "summary": "Air Europa unirá Madrid y San Salvador con vuelos directos desde el viernes 18 de diciembre de 2026, según anunció la ministra de Turismo salvadoreña, Morena Valdez. La aerolínea ofrecerá tres frecuencias semanales con aviones Boeing 787-8 Dreamliner.",
+  "body": [
+   {
+    "t": "La ministra de Turismo de El Salvador, Morena Valdez, ha anunciado que el primer vuelo directo de Air Europa procedente de Madrid llegará el viernes 18 de diciembre de 2026. La compañía incorpora así San Salvador en la temporada de invierno de 2026.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "t": "La ruta conectará Madrid-Barajas con el Aeropuerto Internacional San Óscar Arnulfo Romero los miércoles, viernes y domingos. Air Europa la operará con el Boeing 787-8 Dreamliner.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "t": "Las salidas desde San Salvador están programadas a las 12:10 y las de Madrid, a la 1:45, hora local de la capital española.",
+    "s": [
+     2
+    ]
+   },
+   {
+    "t": "Los billetes están a la venta desde agosto, algo que la aerolínea confirmó el día 3 de ese mes. Por su parte, Iberojet comenzó en septiembre a volar entre El Salvador y España, con Madrid y Barcelona.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "elsalvador.com",
+    "url": "https://www.elsalvador.com/turismo/rutas-y-aventuras/vuelos-directos-madrid-diciembre/1307660/2026/",
+    "date": "2026-12-08"
+   },
+   {
+    "name": "elsalvador.com",
+    "url": "https://www.elsalvador.com/turismo/rutas-y-aventuras/vuelo-directo-san-salvador-madrid/1307139/2026/",
+    "date": "2026-12-04"
+   },
+   {
+    "name": "AeroRoutes",
+    "url": "https://www.aeroroutes.com/eng/260708-uxnw26sal",
+    "date": "2026-07-08"
+   }
+  ],
+  "why": "La ruta amplía el largo radio de Air Europa desde Madrid hacia Centroamérica, en competencia con Iberia por el tráfico latinoamericano; conviene seguir su efecto en las conexiones en Barajas.",
   "iagImpact": "indirecto",
   "europe": true,
-  "addedAt": "2026-12-14T08:12:02Z",
+  "aiScore": 50,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/068c4f0e-04ae-480a-9287-ddce77bcf759.jpeg",
+  "photoSource": "Hosteltur",
+  "art": {
+   "kind": "route",
+   "title": "Nueva ruta directa de Air Europa",
+   "badge": "3 vuelos semanales",
+   "points": [
+    {
+     "code": "MAD",
+     "city": "Madrid",
+     "lat": 40.47,
+     "lon": -3.56
+    },
+    {
+     "code": "SAL",
+     "city": "San Salvador",
+     "lat": 13.44,
+     "lon": -89.06
+    }
+   ]
+  },
+  "imageId": "b-air-europa-madrid-san-salvador",
+  "addedAt": "2026-12-14T08:36:07Z",
   "addedBy": "claude"
  },
  {
   "id": "b-aer-lingus-base-pilotos-cork",
-  "kind": "brief",
-  "title": "Aer Lingus avisa de que puede cerrar su base de pilotos en Cork antes del verano de 2027",
-  "summary": "La medida afectaría a los 32 pilotos destinados en Cork, 16 comandantes y 16 copilotos, tras el recorte de rutas anunciado por la filial de IAG.",
-  "en": {
-   "title": "Aer Lingus warns it may close Cork pilot base before summer 2027",
-   "summary": "The move would affect the 32 pilots based in Cork, 16 captains and 16 first officers, following the route cuts announced by the IAG airline."
-  },
-  "source": "Echo Live",
-  "url": "https://www.echolive.ie/corknews/arid-41949889.html",
-  "publishedAt": "2026-12-13",
+  "title": "Aer Lingus plantea cerrar su base de pilotos en Cork si no halla una solución en Shannon",
   "category": "STR",
-  "aiScore": 58,
-  "promote": true,
+  "publishedAt": "2026-12-11",
+  "source": "The Irish Times",
+  "url": "https://www.irishtimes.com/business/2026/12/11/aer-lingus-pilots-want-taoiseach-to-intervene-as-cork-base-under-threat/",
+  "summary": "Aer Lingus avisa de que puede cerrar su base de pilotos en Cork antes del verano de 2027, lo que según el sindicato Ialpa afectaría a 32 pilotos. Tendrían que trasladarse a Dublín o aceptar una indemnización, en plena disputa por el recorte de 500 empleos.",
+  "body": [
+   {
+    "t": "Aer Lingus ha advertido de que puede cerrar su base de pilotos en Cork, una medida que, según el sindicato de pilotos Ialpa, afectaría a 32 profesionales de la zona. El director de operaciones de vuelo, Evan Cullen, lo trasladó a los pilotos en una carta el viernes 11 de diciembre.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Cullen escribió que, salvo que se encuentre una salida viable con vuelos transatlánticos desde Shannon, cerrar la base «antes del programa de verano de 2027 será la única opción viable». En ese caso, los pilotos afrontarían un traslado a Dublín o la posibilidad de acogerse a una indemnización. El directivo señaló que se reuniría el martes con los pilotos de Cork.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "La compañía ya había anunciado que dejaría en dos los tres aviones que tiene en Cork, pero sin decir públicamente que la decisión afectaría a pilotos. Ahora asegura que inicia con ellos un proceso de consulta que incluirá posibles soluciones para asegurar el futuro de la base.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Ialpa sostiene que trasladar pilotos de Cork a Dublín no tiene «ningún beneficio comercial ni operativo», por los costes añadidos de hotel, viajes y dietas. El sindicato denuncia además un «ambiente de trabajo tóxico» y defiende que la codicia empresarial no debería dictar el empleo regional ni la conectividad. También anuncia que contactará con el primer ministro, Micheál Martin.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El conflicto se enmarca en un recorte de 500 empleos con el que la aerolínea quiere cumplir los objetivos de rentabilidad de IAG, su propietaria: un margen del 12% al 15%, frente a alrededor del 11%. Fórsa, que representa a personal de cabina y oficinas, sostiene que la dirección pretende hacer despidos forzosos al no lograr suficientes voluntarios. Unos 2.000 afiliados votan hasta el martes 15 de diciembre, y un sí podría traer huelga u otras medidas desde el martes 22.",
+    "s": [
+     1,
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "The Irish Times",
+    "url": "https://www.irishtimes.com/business/2026/12/11/aer-lingus-pilots-want-taoiseach-to-intervene-as-cork-base-under-threat/",
+    "date": "2026-12-11"
+   },
+   {
+    "name": "The Irish Times",
+    "url": "https://www.irishtimes.com/business/2026/12/09/aer-lingus-cabin-crew-and-office-workers-vote-on-industrial-action/",
+    "date": "2026-12-09"
+   }
+  ],
+  "why": "Muestra cómo los objetivos de margen de IAG en Aer Lingus alcanzan a las bases regionales y a las relaciones laborales, factores clave al evaluar costes, red y riesgo operativo.",
   "iagImpact": "directo",
   "europe": true,
-  "addedAt": "2026-12-14T08:12:02Z",
+  "aiScore": 58,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/165db8b3-2dc5-4402-aa06-f6a805e3c4a0.jpeg",
+  "photoSource": "Euro Weekly News",
+  "art": {
+   "kind": "big",
+   "value": "32",
+   "label": "pilotos de la zona de Cork afectados",
+   "sub": "según el sindicato Ialpa"
+  },
+  "imageId": "b-aer-lingus-base-pilotos-cork",
+  "addedAt": "2026-12-14T08:36:07Z",
   "addedBy": "claude"
  },
  {
