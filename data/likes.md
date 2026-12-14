@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-11T18:23+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-14T07:28+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -7,7 +7,6 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 ## Más votadas
 
 - 4 ♥ · 2026-11-06 · FIN · Destacada · aiScore 90 · Proactive (Yahoo) · IAG gana 1.730 M€ en el 3T, un 16% menos, por el combustible y mantiene su margen del 12%
-- 3 ♥ · 2026-10-27 · STR · Destacada · aiScore 66 · Grupo Iberia · Iberia incorpora a la japonesa ITOCHU como socio minoritario de IAG Engine Tech, su nuevo negocio de motores
 - 3 ♥ · 2026-11-12 · FIN · Destacada · aiScore 72 · AskTraders · Wizz Air gana un 66,6% menos en el semestre por el combustible pese a ingresar un 13,8% más
 - 3 ♥ · 2026-12-01 · FIN · Destacada · aiScore 62 · Expansión · JPMorgan elige a IAG como su aerolínea favorita del transporte europeo para 2027
 - 2 ♥ · 2026-11-02 · STR · Destacada · aiScore 86 · ECO · Portugal firma el 3 de noviembre la venta de hasta el 49,9% de TAP a Lufthansa por 1.201 M€
@@ -18,7 +17,6 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 2 ♥ · 2026-11-24 · NET · Destacada · aiScore 55 · Nexotur · Iberia y Air Europa descartan recortar plazas en verano pese a la subida del queroseno
 - 2 ♥ · 2026-11-25 · FIN · Destacada · aiScore 80 · Reuters · easyJet hunde un 89% su beneficio anual por el combustible y no da previsiones por Apollo
 - 2 ♥ · 2026-12-01 · FIN · Destacada · aiScore 70 · Cinco Días · Scope ve a IAG, Lufthansa y AF-KLM más resistentes que las low cost a la crisis del combustible
-- 1 ♥ · 2026-10-28 · NET · Destacada · aiScore 45 · Iberia · Iberia amplía un 20% sus plazas a Andalucía y topa tarifas a 99 euros tras el accidente de Urda
 - 1 ♥ · 2026-11-09 · FLT · Destacada · aiScore 72 · AeroTime · Boeing recortará un 5% de la plantilla de aviones comerciales por el retraso en su producción
 - 1 ♥ · 2026-11-12 · NET · Destacada · aiScore 60 · Hosteltur · La red española de Aena crece un 3,5% en octubre: Barajas sube un 6,4% y El Prat, un 0,3%
 - 1 ♥ · 2026-11-13 · STR · Destacada · aiScore 64 · Aviacionline · IAG lanza IAG Media para vender publicidad en sus cinco aerolíneas a 122 millones de clientes
@@ -43,10 +41,10 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Likes por sección (noticias · likes)
 
-- FIN: 63 noticias · 20 likes
-- STR: 67 noticias · 16 likes
-- NET: 103 noticias · 7 likes
-- FLT: 53 noticias · 4 likes
+- FIN: 58 noticias · 20 likes
+- STR: 66 noticias · 13 likes
+- NET: 101 noticias · 6 likes
+- FLT: 51 noticias · 4 likes
 - CUS: 30 noticias · 1 likes
 - MRO: 80 noticias · 1 likes
 - REG: 41 noticias · 1 likes
@@ -55,15 +53,11 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 276 · 51
+- Destacada: 266 · 47
 - Breve: 238 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
 
-- 2026-10-27 · FLT · aiScore 82 · Boeing reduce su pérdida a 116 M$ en el 3T y eleva su cartera a un récord de 745.000 M$
-- 2026-10-28 · FIN · aiScore 72 · Aena gana 1.774,7 millones hasta septiembre (+12,4%) con 257,2 millones de pasajeros en España
-- 2026-10-28 · FLT · aiScore 78 · Airbus eleva un 7% sus ingresos hasta septiembre y mantiene el objetivo de 870 entregas en 2026
-- 2026-10-29 · FIN · aiScore 70 · Air Canada logra ingresos récord en el 3T y rebaja su guía de EBITDA de 2026 por el combustible
 - 2026-11-02 · FIN · aiScore 88 · Ryanair gana 2.150 M€ en el semestre, un 15% menos, y estudia congelar sueldos por el queroseno
 - 2026-11-03 · FIN · aiScore 85 · Lufthansa logra récord de ingresos en el 3T, pero recorta su previsión anual por el combustible
 - 2026-11-03 · FIN · aiScore 72 · LATAM gana 441 M$ en el 3T, un 16,3% más, pero rebaja su guía de EBITDA por el combustible
@@ -85,3 +79,7 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 2026-11-26 · APT · aiScore 76 · Los Comunes piden aparcar la tercera pista de Heathrow: el Gobierno no ha justificado el plan
 - 2026-11-26 · APT · aiScore 72 · Heathrow pide recuperar vía tasas otros 304 millones de libras para preparar la tercera pista
 - 2026-11-27 · FIN · aiScore 76 · TAP vuelve a pérdidas hasta septiembre, 37,9 millones, por una factura de combustible al alza
+- 2026-11-28 · REG · aiScore 70 · Air Europa decidirá en diciembre sus acciones contra Aena por la T4 y prevé lanzarlas en enero
+- 2026-12-03 · STR · aiScore 72 · Volotea contrata a Lexaudit para analizar ofertas de compra mientras negocia con sus acreedores
+- 2026-12-07 · STR · aiScore 72 · Wizz Air aspira a ser la tercera aerolínea de España y a duplicar sus plazas hasta 30 millones
+- 2026-12-06 · FLT · aiScore 70 · British Airways retira más vuelos de A380 en 2027 mientras reconfigura su cabina con 417 plazas
