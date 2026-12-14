@@ -32091,5 +32091,80 @@
   "aiScore": 30,
   "addedAt": "2026-12-14T08:12:02Z",
   "addedBy": "claude"
+ },
+ {
+  "id": "boeing-777x-sello-ge9x-plan-b",
+  "title": "El primer arreglo de GE para el motor GE9X del Boeing 777-9 no supera las pruebas",
+  "category": "MRO",
+  "publishedAt": "2026-12-14",
+  "source": "Simple Flying",
+  "url": "https://simpleflying.com/boeing-777x-certification-setback-ge9x-engine-seal-fix-fails/",
+  "summary": "GE Aerospace avisó la semana pasada a Boeing y a la FAA de que su solución inicial para la durabilidad del sello intermedio del GE9X no rindió según lo esperado y ya trabaja en otro diseño. La FAA debe aprobar esa pieza antes de certificar el 777-9.",
+  "body": [
+   {
+    "t": "La primera respuesta de GE Aerospace al problema de durabilidad de su motor GE9X ha fracasado en los ensayos, según informó la compañía a Boeing y a la FAA la semana pasada. La pieza afectada es el sello intermedio, que une la parte delantera del motor con la trasera. The Air Current avanzó la noticia, que Boeing y GE han confirmado.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Un portavoz de Boeing explicó que, según les comunicó GE, los nuevos resultados «no validaron el diseño de GE para abordar el problema de durabilidad del sello intermedio». El fabricante del motor desarrolla ahora una alternativa distinta, descrita por un portavoz como «plan B», después de que los ensayos mostraran que la anterior no alcanzaría sus estándares. No han trascendido detalles técnicos.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "GE hizo público el problema en febrero de 2026. En septiembre, su director financiero, Rahul Ghai, señaló que la causa raíz estaba identificada y el sello rediseñado, y la compañía indicó más tarde que este iba instalado en todos los GE9X en producción. No se ha confirmado si esos motores incorporan el diseño que ahora ha fallado.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El visto bueno de la FAA al sello es condición previa para el certificado de tipo del 777-9. El regulador precisó en octubre que los motores destinados a los ensayos ETOPS no necesitaban llevar la versión rediseñada. Esas pruebas todavía no se han completado.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Boeing mantiene como objetivo entregar el primer 777-9 en 2027, cuando la entrada en servicio se había previsto inicialmente para 2020. El carguero 777-8 se espera unos dos años después de esa primera entrega, y el 777-8 de pasajeros, no antes de 2030.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Lufthansa ha sacado el avión de su programación para el verano de 2027, mientras que Emirates, con 270 pedidos, cuenta con recibir entre tres y cinco unidades hacia finales de ese año, según su presidente, Tim Clark. ANA, British Airways, Cathay Pacific, Qatar Airways y Singapore Airlines figuran también entre los grandes clientes del 777X.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Simple Flying",
+    "url": "https://simpleflying.com/boeing-777x-certification-setback-ge9x-engine-seal-fix-fails/",
+    "date": "2026-12-14"
+   },
+   {
+    "name": "Aviation A2Z",
+    "url": "https://aviationa2z.com/index.php/2026/12/14/ge-aerospace-revises-ge9x-engine-seal-fix-for-777x/",
+    "date": "2026-12-14"
+   }
+  ],
+  "why": "British Airways, de IAG, figura entre los clientes del 777X: la aprobación pendiente del sello del GE9X es un riesgo a vigilar en la planificación de su flota de largo radio.",
+  "iagImpact": "indirecto",
+  "aiScore": 70,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/072ce509-b5c2-4c26-8e17-c8851bd29285.jpeg",
+  "imageId": "boeing-777x-sello-ge9x-plan-b",
+  "photoSource": "Simple Flying",
+  "addedAt": "2026-12-14T10:46:54Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "2027",
+   "label": "Meta de Boeing para entregar el primer 777-9",
+   "sub": "GE busca otro diseño para el sello del GE9X"
+  }
  }
 ]
