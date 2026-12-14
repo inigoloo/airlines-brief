@@ -38,7 +38,7 @@ jobs:
           for i in 1 2 3 4; do
             git fetch -q origin main && git reset -q --hard FETCH_HEAD
             python tools/collect_feeds.py
-            git add feeds/candidates.json feeds/candidates.txt data/news.json data/likes.md
+            git add feeds/candidates.json feeds/candidates.txt feeds/shortlist.txt data/news.json data/likes.md data/agenda.json
             if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
             git commit -q -m "Candidatas RSS $(date -u +%Y-%m-%dT%H:%MZ)"
             if git push -q origin HEAD:main; then exit 0; fi

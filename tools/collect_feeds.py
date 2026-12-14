@@ -135,6 +135,53 @@ def norm_title(t):
     return re.sub(r"[^a-z0-9áéíóúñü ]", "", (t or "").lower()).strip()
 
 
+IAG_AE = re.compile(r"\b(IAG|Iberia|British Airways|Vueling|Aer Lingus|LEVEL|Avios|IAG Cargo|Air Europa|Globalia)\b", re.I)
+SHORT_MAX = 70
+
+
+def shortlist(items, news, now, hours):
+    """Lista corta para las tareas de Destacadas y Breves (feeds/shortlist.txt): quita lo ya publicado y la cola de
+    prioridad baja, para que no tengan que leer las ~500 candidatas (ahorro de tokens). Siempre incluye las urgentes,
+    las de grandes medios y las que mencionan a IAG o Air Europa."""
+    pub = set()
+    for n in news:
+        if n.get("url"): pub.add(clean_url(n["url"]))
+        for r in n.get("refs") or []:
+            if r.get("url"): pub.add(clean_url(r["url"]))
+    fresh = [it for it in items if clean_url(it.get("url", "")) not in pub]
+    must = [it for it in fresh if it.get("urgent") or IAG_AE.search(it["title"]) or (BIG_ES.search(it.get("source", "")) and not PROMO.search(it["title"]))]
+    ids = {it["id"] for it in must}
+    rest = [it for it in sorted(fresh, key=lambda x: (-x["prio"], x["published"])) if it["id"] not in ids and it["prio"] >= 3]
+    keep = must + rest[:max(0, SHORT_MAX - len(must))]
+    keep.sort(key=lambda x: (-x["prio"], x["published"]))
+    L = [f"# Lista corta: {len(keep)} de {len(items)} candidatas · últimas {hours} h · generado {now.isoformat(timespec='minutes')}",
+         "# Sin las ya publicadas en el portal ni la cola de prioridad baja. Incluye SIEMPRE todas las urgentes, las de grandes medios y las que mencionan a IAG o Air Europa.",
+         "# Detalle (url, entradilla, imagen) en feeds/candidates.json, por id. prio | id | fecha UTC | marca | tema | medio (+ otros medios) | titular",
+         "# Marcas: URG = resultados u operación; GM = gran medio; IAG = menciona a IAG/Air Europa."]
+    for it in keep:
+        tag = ",".join(t for t, c in (("URG", it.get("urgent")), ("GM", BIG_ES.search(it.get("source", ""))), ("IAG", IAG_AE.search(it["title"]))) if c) or "-"
+        also = f" (+{len(it['alsoIn'])}: {', '.join(it['alsoIn'][:3])})" if it.get("alsoIn") else ""
+        L.append(f"{it['prio']:>2} | {it['id']} | {it['published'][5:16].replace('T', ' ')} | {tag} | {it['topic']} | {it['source']}{also} | {it['title']}")
+    (ROOT / "feeds/shortlist.txt").write_text("\n".join(L) + "\n", encoding="utf-8")
+    print(f"lista corta: {len(keep)} de {len(items)} (obligatorias {len(must)})")
+
+
+def prune_agenda(now):
+    """Limpia data/agenda.json: quita de urgentesVistos lo de más de 3 días (la lista crecía sin límite)."""
+    p = ROOT / "data/agenda.json"
+    try:
+        a = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return
+    lim = (now - dt.timedelta(days=3)).date().isoformat()
+    uv = a.get("urgentesVistos") or []
+    a["urgentesVistos"] = [u for u in uv if str(u.get("fecha") or u.get("hora") or "")[:10] >= lim]
+    if len(a["urgentesVistos"]) != len(uv):
+        p.write_text(json.dumps(a, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"agenda: urgentesVistos {len(uv)} -> {len(a['urgentesVistos'])}")
+
+
+
 def likes_report(news, now):
     """Resume los likes del portal para que las tareas aprendan qué valora el equipo (data/likes.md)."""
     import urllib.request
@@ -164,7 +211,7 @@ def likes_report(news, now):
          "las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.",
          "Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se contradicen.",
          "", "## Más votadas", ""]
-    for n in liked[:40]:
+    for n in liked[:15]:
         L.append(f"- {t[n['id']]} ♥ · {n.get('publishedAt')} · {n.get('category','?')} · {'Breve' if n.get('kind') == 'brief' else 'Destacada'} · aiScore {n.get('aiScore','?')} · {n.get('source','')} · {n['title']}")
     if not liked:
         L.append("- (todavía sin likes en este periodo)")
@@ -174,7 +221,7 @@ def likes_report(news, now):
     L += ["", "## Destacadas frente a Breves (noticias · likes)", ""] + [f"- {k}: {a} · {b}" for k, (a, b) in kinds.items()]
     hi = [n for n in recent if (n.get("aiScore") or 0) >= 70 and not t.get(n["id"]) and n.get("publishedAt", "") <= (now - dt.timedelta(days=3)).date().isoformat()]
     L += ["", "## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)", ""]
-    L += [f"- {n.get('publishedAt')} · {n.get('category','?')} · aiScore {n.get('aiScore')} · {n['title']}" for n in hi[:25]] or ["- (ninguna)"]
+    L += [f"- {n.get('publishedAt')} · {n.get('category','?')} · aiScore {n.get('aiScore')} · {n['title']}" for n in hi[:8]] or ["- (ninguna)"]
     (ROOT / "data/likes.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print(f"likes: {sum(t.values())} likes en {len(t)} noticias")
 
@@ -295,6 +342,8 @@ def main():
         also = f" (+{len(it['alsoIn'])}: {', '.join(it['alsoIn'][:3])})" if it.get("alsoIn") else ""
         lines.append(f"{it['prio']:>2} | {it['id']} | {it['published'][5:16].replace('T', ' ')} | {it['topic']} | {it['source']}{also} | {it['title']}")
     (ROOT / "feeds/candidates.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    shortlist(items, news, now, hours)
+    prune_agenda(now)
     out = {"generatedAt": now.isoformat(timespec="minutes"), "hours": hours, "count": len(items),
            "feedsOk": sum(s["ok"] for s in status), "feedsTotal": len(status), "feeds": status, "items": items}
     (ROOT / "feeds/candidates.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
