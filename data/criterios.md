@@ -29,16 +29,16 @@ Los leen las tareas de Destacadas y Breves antes de elegir y puntuar (aiScore). 
 - Negociaciones laborales de otras aerolíneas sin huelga ni impacto concreto.
 - Carga aérea (aerolíneas de carga, filiales cargo, handling de carga, cargueros, P2F): aiScore máx. 45, nunca Destacada ni promote, salvo que afecte claramente al negocio de pasajeros de IAG.
 
-## 4. Que llegue a portada el mismo día
-- La web debe estar lo más actualizada posible: lo que merece Destacada no espera al día siguiente.
+## 4. Que llegue a portada cuanto antes
+- La web debe estar lo más actualizada posible.
 - Resultados y compras/fusiones se publican en cuanto se detectan: si la tarea de Breves ve una que no está en el portal, no la deja como Breve, lanza Destacadas en ese momento (fire_trigger trig_01Ln8za1CBxQhd2r348BwxRk, con el hecho en el texto). Varios medios con el mismo hecho = una sola Destacada, con el otro medio como segunda fuente.
-- Si la tarea de Breves publica una Breve con peso de Destacada, le pone "promote": true; el vigilante lanza Destacadas para convertirla ese día (mismo id). Cuando el vigilante pide convertir, Destacadas lo hace aunque no tenga promote ni aiScore 60, salvo las excepciones de la sección 1.
-- Lista "paraLaPasada" (data/agenda.json): si el vigilante detecta algo a 30 minutos o menos de una pasada de Destacadas, lo apunta ahí en vez de lanzar. Destacadas lee esa lista al empezar y la trata primero (las de tipo "convertir", conservando el id); no modifica data/agenda.json (la limpia el vigilante) y dice en el resumen qué hizo con cada una.
+- Si la tarea de Breves publica una Breve con peso de Destacada, le pone "promote": true y la tarea de Destacadas la convierte en su siguiente pasada (mismo id).
+- (El vigilante está en pausa desde el 14-dic-2026 para ahorrar: no hay pasadas fuera de las de Destacadas y Breves.)
 
 ## 5. Horario, pasadas y fin de semana
 - Hora de Madrid. Lunes a viernes: recogida 11:28, Destacadas 11:40, Breves 12:05, traducción 12:35. Los lunes, además: 8:28, 8:40, 9:05, 9:35. Estas horas sustituyen a las que citen los mensajes de las tareas.
 - Sábado y domingo no hay tareas. La pasada del lunes a las 8:40/9:05 cubre el fin de semana: ventana de 72 h; Destacadas 8–12 (al menos 2 del sábado y 2 del domingo si hay material con peso); Breves 25–35 (al menos 6 del sábado y 6 del domingo). Reparte por días y elige por peso dentro de cada día, no por ser reciente.
-- SEGUNDA PASADA: si hoy ya añadió noticias tu misma tarea (addedAt de hoy, mismo tipo, sin contar las del vigilante), revisa solo lo publicado desde entonces, no repitas hechos y usa cupos reducidos: 2–5 Destacadas (más las de IAG) y 5–12 Breves; sin material con peso, nada. Destacadas no repite las búsquedas (a)–(d) de lo ya cubierto.
+- SEGUNDA PASADA: si hoy ya añadió noticias tu misma tarea (addedAt de hoy, mismo tipo, sin contar las lanzadas por otra tarea), revisa solo lo publicado desde entonces, no repitas hechos y usa cupos reducidos: 2–5 Destacadas (más las de IAG) y 5–12 Breves; sin material con peso, nada. Destacadas no repite las búsquedas (a)–(d) de lo ya cubierto.
 - Prioriza las candidatas del mismo día; no cierres la selección solo con las de ayer si hoy hay noticias con peso.
 
 ## 6. Búsqueda (e) de la tarea de Destacadas
@@ -50,14 +50,14 @@ Los leen las tareas de Destacadas y Breves antes de elegir y puntuar (aiScore). 
 - Busca siempre antes de abrir: abre con WebFetch SOLO direcciones devueltas por un WebSearch de esta sesión, nunca las de feeds/candidates.json (piden permiso y fallan). Nunca construyas ni modifiques una URL (.webp→.jpg, quitar parámetros, de memoria).
 - Los enlaces de Google News (viaGoogle) no se abren nunca: busca la noticia y abre el medio original u otro con el mismo hecho.
 - Webs que no se dejan leer: Preferente, Reportur, elEconomista, Estrategias de Inversión, New Straits Times, Investing.com, negocios.com. No las intentes ni intentes saltarte el bloqueo (cachés, copias, otros navegadores); si ves otra que bloquea, dilo en el resumen.
-- Medio bloqueado o de pago en una Destacada: la fuente principal (url, refs, foto) es otro medio fiable o la nota oficial con el mismo hecho (busca el titular, la empresa más el hecho y una agencia: Europa Press, EFE, Servimedia). No cites el bloqueado como fuente de datos que no has leído. Si nadie más lo cuenta, Breve con titular y entradilla del feed y "promote": true (el vigilante lo reintentará una vez).
+- Medio bloqueado o de pago en una Destacada: la fuente principal (url, refs, foto) es otro medio fiable o la nota oficial con el mismo hecho (busca el titular, la empresa más el hecho y una agencia: Europa Press, EFE, Servimedia). No cites el bloqueado como fuente de datos que no has leído. Si nadie más lo cuenta, Breve con titular y entradilla del feed y "promote": true (la siguiente pasada de Destacadas lo reintenta).
 - Si una página falla, pide permiso o tarda: no esperes; busca otra fuente o deja la noticia para Breves, y anótalo.
 - Usa los resultados de WebSearch (fecha, datos) para filtrar antes de abrir; como máximo una página por noticia y, si hace falta, una segunda fuente.
 - Foto: la og:image de la página abierta; si no vale, la de otra página abierta o de un resultado de búsqueda. Variantes de formato solo en la subida a Klaviyo, nunca con WebFetch.
 
 ## 8. Resultados: no confundirse de año
 - Muchas empresas publican cada año en la misma fecha y los buscadores dan primero el año anterior. Busca con año y periodo («easyJet resultados 2026», «IAG Q3 2026») y comprueba que el artículo es de hoy y del año en curso. Si solo sale el año pasado, busca otra vez en español con el año antes de concluir que no hay resultados.
-- Las fechas previstas de resultados y de hitos de operaciones están en data/agenda.json (las vigila el vigilante).
+- Las fechas previstas de resultados y de hitos de operaciones están en data/agenda.json: si hoy hay alguno, búscalo en la búsqueda (c).
 
 - Cifras del año en curso publicadas al final del año (en noviembre o diciembre) son una «estimación de cierre», no una «previsión»: el titular lo dice así y lo nuevo suele ser cuánto se desvía de lo esperado. Ej.: ACI World y los 9.900 millones de pasajeros de 2026 (9-dic), titulada al principio como «prevé».
 
