@@ -59,6 +59,8 @@ Los leen las tareas de Destacadas y Breves antes de elegir y puntuar (aiScore). 
 - Muchas empresas publican cada año en la misma fecha y los buscadores dan primero el año anterior. Busca con año y periodo («easyJet resultados 2026», «IAG Q3 2026») y comprueba que el artículo es de hoy y del año en curso. Si solo sale el año pasado, busca otra vez en español con el año antes de concluir que no hay resultados.
 - Las fechas previstas de resultados y de hitos de operaciones están en data/agenda.json (las vigila el vigilante).
 
+- Cifras del año en curso publicadas al final del año (en noviembre o diciembre) son una «estimación de cierre», no una «previsión»: el titular lo dice así y lo nuevo suele ser cuánto se desvía de lo esperado. Ej.: ACI World y los 9.900 millones de pasajeros de 2026 (9-dic), titulada al principio como «prevé».
+
 ## 9. Comprobación final obligatoria (antes del commit)
 - Ninguna candidata de Air Europa/Globalia o de IAG y sus aerolíneas dentro de la ventana puede quedar fuera sin motivo: lístalas con Python y cada una entra (si es menor, al final de portada) o queda fuera por un motivo de estos criterios (promoción, incidencia de un día, duplicado, negocio fuera de España, carga…), que anotas en el resumen. Ej.: «Air Europa estrena Madrid–Düsseldorf» (2-dic) se quedó fuera sin motivo.
 - Repasa una por una lo que vas a publicar: lo que aquí «pesa menos» o «no interesa» no va como Destacada; lo que es «siempre Destacada» y ibas a dejar como Breve lleva "promote": true.
