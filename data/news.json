@@ -34436,7 +34436,6 @@
   "publishedAt": "2026-12-15",
   "category": "REG",
   "aiScore": 62,
-  "promote": true,
   "iagImpact": "directo",
   "europe": true,
   "addedAt": "2026-12-16T11:08:32Z",
@@ -34457,48 +34456,137 @@
   "publishedAt": "2026-12-15",
   "category": "STR",
   "aiScore": 45,
-  "promote": true,
   "iagImpact": "directo",
   "addedAt": "2026-12-16T11:08:32Z",
   "addedBy": "claude"
  },
  {
   "id": "b-el-prat-noviembre-caida-57",
-  "kind": "brief",
   "title": "El Prat pierde un 5,7% de pasajeros en noviembre, su primera caída interanual desde 2021",
-  "summary": "El aeropuerto recibió 4,0 millones de viajeros, afectado por las obras en pista. De enero a noviembre suma 54,8 millones, un 3,2% más.",
-  "en": {
-   "title": "Barcelona El Prat traffic falls 5.7% in November, first annual drop since 2021",
-   "summary": "The airport handled 4.0m passengers, hit by runway works. January to November traffic reached 54.8m, up 3.2%."
-  },
+  "category": "APT",
+  "publishedAt": "2026-12-14",
   "source": "VIA Empresa",
   "url": "https://www.viaempresa.cat/es/economia/prat-recibe-57-menos-pasajeros-en-noviembre-primera-caida-interanual-2021_2244927_102.html",
-  "publishedAt": "2026-12-14",
-  "category": "APT",
-  "aiScore": 55,
-  "promote": true,
+  "summary": "El aeropuerto de Barcelona-El Prat registró 4,0 millones de pasajeros en noviembre, un 5,7% menos, mientras el conjunto de Aena en España crecía un 1,9%. Fuentes del gestor atribuyen el descenso a las obras en pista, que redujeron temporalmente la capacidad.",
+  "body": [
+   {
+    "t": "Barcelona-El Prat cerró noviembre con 4.014.341 pasajeros. El tráfico comercial cayó un 5,7% interanual, el primer descenso desde marzo de 2021, según los datos publicados el 14 de diciembre.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El segmento internacional retrocedió un 6,9%, hasta 2.955.038 viajeros, y el nacional un 2,2%, hasta 1.047.453. Las operaciones bajaron un 5,8%, hasta 25.204, y la carga un 3,6%, hasta 17.681 toneladas.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Fuentes de Aena citadas por la agencia ACN atribuyen la caída a las obras en una pista, que redujeron de forma temporal la capacidad del aeropuerto.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "En los once primeros meses del año, El Prat suma 54,8 millones de pasajeros, un 3,2% más. En noviembre, el conjunto de los aeropuertos españoles de Aena creció un 1,9% y Madrid-Barajas, un 9,2%.",
+    "s": [
+     1,
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "VIA Empresa",
+    "url": "https://www.viaempresa.cat/es/economia/prat-recibe-57-menos-pasajeros-en-noviembre-primera-caida-interanual-2021_2244927_102.html",
+    "date": "2026-12-14"
+   },
+   {
+    "name": "Metrópoli Abierta",
+    "url": "https://metropoliabierta.elespanol.com/gran-barcelona/20261214/prat-pierde-fuelle-cae-numero-pasajeros-noviembre-girona-desploma/1003742820441_0.html",
+    "date": "2026-12-14"
+   }
+  ],
+  "why": "El Prat es el hub de Vueling y la base de LEVEL: las restricciones de capacidad por obras afectan a su programación y son una señal a vigilar de cara a futuras intervenciones en las pistas.",
   "iagImpact": "indirecto",
   "europe": true,
-  "addedAt": "2026-12-16T11:08:32Z",
+  "aiScore": 55,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/2c44cf6f-7a2b-48bb-b2bd-defd18c863fc.jpeg",
+  "photoSource": "VIA Empresa",
+  "art": {
+   "kind": "big",
+   "value": "-5,7%",
+   "label": "pasajeros en El Prat en noviembre",
+   "sub": "4,0 millones"
+  },
+  "imageId": "b-el-prat-noviembre-caida-57",
+  "addedAt": "2026-12-17T10:47:35Z",
   "addedBy": "claude"
  },
  {
   "id": "b-malaga-noviembre-19-millones",
-  "kind": "brief",
-  "title": "Málaga crece un 6,3% en noviembre y se sitúa como tercer aeropuerto de la red de Aena",
-  "summary": "Sumó 1,86 millones de pasajeros, solo por detrás de Barajas y El Prat. El diario atribuye parte del alza a los vuelos extra con Madrid.",
-  "en": {
-   "title": "Málaga grows 6.3% in November to rank third in Aena’s Spanish network",
-   "summary": "It handled 1.86m passengers, behind only Madrid and Barcelona. The outlet links part of the rise to extra Madrid flights."
-  },
-  "source": "Andalucía Información",
-  "url": "https://www.andaluciainformacion.es/malaga/malaga-economia/aeropuerto-malaga-roza-19-millones-pasajeros-noviembre-sube-podio-espana/202612142210593565732.html",
-  "publishedAt": "2026-12-14",
+  "title": "Málaga crece un 6,3% en noviembre y roza ya su récord anual de pasajeros",
   "category": "APT",
-  "aiScore": 48,
-  "promote": true,
+  "publishedAt": "2026-12-14",
+  "source": "Aena",
+  "url": "https://www.aena.es/es/prensa/el-aeropuerto-de-malaga-costa-del-sol-cierra-noviembre-con-mas-de-18---millones-de-pasajeros-y-13.325-vuelos.html",
+  "summary": "El aeropuerto de Málaga-Costa del Sol sumó 1,86 millones de pasajeros en noviembre, un 6,3% más, con un salto del 18,4% en el tráfico nacional. De enero a noviembre acumula 26,69 millones, a unos 70.000 viajeros de superar su récord de todo 2025.",
+  "body": [
+   {
+    "t": "El aeropuerto de Málaga-Costa del Sol registró 1.863.065 pasajeros en noviembre, un 6,3% más que un año antes, según informó Aena el 14 de diciembre. Fue el tercero de España en el mes, por detrás de Madrid y Barcelona.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El tráfico nacional avanzó un 18,4%, hasta 358.107 viajeros, y el internacional un 3,9%, hasta 1.502.132. El Reino Unido encabezó los mercados exteriores, con 328.715 pasajeros, seguido de Alemania, con 144.746.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El corredor con Madrid movió 135.816 pasajeros, 84.068 más que en noviembre de 2025. Aena lo vincula a los vuelos de Iberia y Air Europa y a las nuevas rutas de Ryanair, Volotea y Wizz Air, en un contexto de refuerzos tras el accidente ferroviario del 28 de octubre.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Hasta noviembre, Málaga acumula 26.689.957 pasajeros, un 6,4% más. Le bastan unos 70.000 en diciembre para superar los 26.760.549 de todo 2025.",
+    "s": [
+     1,
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Aena",
+    "url": "https://www.aena.es/es/prensa/el-aeropuerto-de-malaga-costa-del-sol-cierra-noviembre-con-mas-de-18---millones-de-pasajeros-y-13.325-vuelos.html",
+    "date": "2026-12-14"
+   },
+   {
+    "name": "101TV",
+    "url": "https://www.101tv.es/malaga/el-aeropuerto-de-malaga-a-unos-70-000-pasajeros-de-superar-su-record-en-un-ano-tras-los-18-millones-registrados-en-noviembre/",
+    "date": "2026-12-14"
+   }
+  ],
+  "why": "El refuerzo aéreo en Madrid-Málaga, con Iberia y Air Europa, muestra cómo una interrupción ferroviaria desplaza demanda al avión; las aerolíneas deben valorar cuánto de ese tráfico se mantendrá.",
+  "iagImpact": "indirecto",
   "europe": true,
-  "addedAt": "2026-12-16T11:08:32Z",
+  "aiScore": 48,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/5ee38696-e77a-421b-923b-240c3c262696.jpeg",
+  "photoSource": "El Debate",
+  "art": {
+   "kind": "big",
+   "value": "+6,3%",
+   "label": "pasajeros en noviembre en Málaga",
+   "sub": "1,86 millones"
+  },
+  "imageId": "b-malaga-noviembre-19-millones",
+  "addedAt": "2026-12-17T10:47:35Z",
   "addedBy": "claude"
  },
  {
@@ -34679,6 +34767,389 @@
   "category": "TUR",
   "aiScore": 40,
   "addedAt": "2026-12-16T11:08:32Z",
+  "addedBy": "claude"
+ },
+ {
+  "id": "aer-lingus-segunda-huelga-26-diciembre",
+  "title": "Fórsa suma una segunda huelga en Aer Lingus el 26 de diciembre por los despidos",
+  "category": "STR",
+  "publishedAt": "2026-12-16",
+  "source": "Fórsa",
+  "url": "https://www.forsa.ie/second-aer-lingus-stoppage-on-st-stephens-day/",
+  "summary": "El sindicato Fórsa ha convocado un segundo paro en Aer Lingus, de 14 horas, el 26 de diciembre, que se añade al de 12 horas del día 23. La aerolínea de IAG pide retirar la acción y negociar; el conflicto nace de los despidos forzosos previstos para enero.",
+  "body": [
+   {
+    "t": "El sindicato irlandés Fórsa anunció el 16 de diciembre un segundo paro en Aer Lingus, de 14 horas, entre las 5:00 y las 19:00 del sábado 26 de diciembre. Se suma al de 12 horas del miércoles 23, que irá acompañado de una huelga de celo desde ese día.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La protesta implica a la tripulación de cabina y al personal de oficina afiliados al sindicato. En la votación participó el 85,2% de poco más de 2.000 miembros y más del 97% respaldó las medidas. El origen es el anuncio de la dirección, el 7 de diciembre, de aplicar despidos forzosos en enero.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La secretaria nacional de Fórsa, Hazel Nolan, aseguró que el sindicato estaría dispuesto a suspender la acción si la empresa acepta por escrito sus exigencias, algo que, según dijo, Aer Lingus ha rechazado. A su juicio, los recortes apenas contribuirán a alcanzar el objetivo de rentabilidad fijado por IAG, porque el principal factor de coste de la compañía es el combustible.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Aer Lingus calificó la noticia de inquietante para quienes viajan en Navidad y pidió a Fórsa que retire la convocatoria en un plazo de 24 horas y se siente a negociar. La compañía precisó que los vuelos de Aer Lingus Regional, operados por Emerald Airlines, no se verán afectados.",
+    "s": [
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Fórsa",
+    "url": "https://www.forsa.ie/second-aer-lingus-stoppage-on-st-stephens-day/",
+    "date": "2026-12-16"
+   },
+   {
+    "name": "The Irish Post",
+    "url": "https://www.irishpost.com/news/forsa-union-announces-second-day-of-strike-action-by-aer-lingus-staff-over-christmas-period-317374",
+    "date": "2026-12-16"
+   }
+  ],
+  "why": "Un segundo paro en plena Navidad agrava el coste operativo y reputacional para Aer Lingus y pone a prueba el plan de ajuste ligado al objetivo de rentabilidad de IAG; conviene seguir si hay mediación.",
+  "iagImpact": "directo",
+  "europe": true,
+  "aiScore": 68,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/b7e08cfa-6558-4620-8f23-39e647d748aa.png",
+  "photoSource": "The Irish Post",
+  "art": {
+   "kind": "bars",
+   "title": "Duración de los paros convocados (horas)",
+   "bars": [
+    {
+     "l": "23 dic",
+     "v": 12,
+     "t": "12 h"
+    },
+    {
+     "l": "26 dic",
+     "v": 14,
+     "t": "14 h"
+    }
+   ]
+  },
+  "imageId": "aer-lingus-segunda-huelga-26-diciembre",
+  "addedAt": "2026-12-17T10:47:35Z",
+  "addedBy": "claude"
+ },
+ {
+  "id": "ryanair-pierde-tjue-ayudas-tap",
+  "title": "La justicia europea desestima el recurso de Ryanair contra las ayudas estatales a TAP",
+  "category": "REG",
+  "publishedAt": "2026-12-17",
+  "source": "MarketScreener",
+  "url": "https://www.marketscreener.com/news/ryanair-loses-court-fight-over-portuguese-airline-tap-s-state-aid-ce7850dcd18cfe23",
+  "summary": "El máximo tribunal de la UE desestimó este jueves el recurso de Ryanair contra la aprobación por la Comisión Europea de las ayudas estatales a TAP durante la pandemia. La sentencia confirma un fallo de 2025 que avaló la ayuda de reestructuración a la aerolínea portuguesa.",
+  "body": [
+   {
+    "t": "El máximo tribunal de la Unión Europea desestimó este jueves 17 de diciembre el recurso de Ryanair contra la aprobación, por parte de la Comisión Europea, de las ayudas estatales concedidas a TAP durante la crisis de la covid-19, según informa Reuters.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La sentencia confirma un fallo de 2025 según el cual la aerolínea portuguesa cumplía las condiciones para recibir ayudas a la reestructuración. El medio IUX24 cifra en 2.550 millones de euros los fondos aportados por Portugal.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Aquel fallo se dictó el 10 de diciembre de 2025, cuando el Tribunal General, el segundo de mayor rango en la UE, desestimó la demanda de Ryanair contra la decisión de la Comisión que autorizaba 2.550 millones de euros en ayudas de reestructuración.",
+    "s": [
+     3
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "MarketScreener (Reuters)",
+    "url": "https://www.marketscreener.com/news/ryanair-loses-court-fight-over-portuguese-airline-tap-s-state-aid-ce7850dcd18cfe23",
+    "date": "2026-12-17"
+   },
+   {
+    "name": "IUX24",
+    "url": "https://www.iux24.com/news/eu-court-dismisses-ryanair-appeal-against-portuguese-airline-tap-state-aid-20261217/",
+    "date": "2026-12-17"
+   },
+   {
+    "name": "MarketScreener (Reuters)",
+    "url": "https://www.marketscreener.com/news/ryanair-loses-challenge-against-portuguese-airline-tap-s-2-55-billion-euros-state-aid-ce7d51d3de8bf124",
+    "date": "2025-12-10"
+   }
+  ],
+  "why": "El fallo respalda la ayuda pública a TAP, competidor directo de IAG en Europa y Latinoamérica, y sirve de referencia sobre el margen de los Estados para rescatar aerolíneas en crisis.",
+  "iagImpact": "indirecto",
+  "europe": true,
+  "aiScore": 60,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/5feaf0df-03e9-43ff-8daa-6de50d9c2589.jpeg",
+  "photoSource": "IUX24",
+  "art": {
+   "kind": "big",
+   "value": "2.550 M€",
+   "label": "Ayuda de reestructuración a TAP",
+   "sub": "Avalada por la justicia de la UE"
+  },
+  "imageId": "ryanair-pierde-tjue-ayudas-tap",
+  "addedAt": "2026-12-17T10:47:35Z",
+  "addedBy": "claude"
+ },
+ {
+  "id": "aena-ciberataque-datos-clientes",
+  "title": "Aena sufre un ciberataque con filtración de datos, sin afectar a la operación aeroportuaria",
+  "category": "APT",
+  "publishedAt": "2026-12-16",
+  "source": "El Plural",
+  "url": "https://www.elplural.com/economia/empresas/aena-sufrio-acceso-no-autorizado-externo-filtracion-datos-14-diciembre_807434102",
+  "summary": "Aena ha comunicado que un agente externo accedió sin autorización a varios repositorios documentales el 14 de diciembre y extrajo información. La operación de los aeropuertos no se vio afectada y la compañía lo ha notificado a la Policía y a la Agencia de Protección de Datos.",
+  "body": [
+   {
+    "t": "Aena informó el miércoles 16 de diciembre de que el lunes 14 un agente externo accedió sin autorización a distintos repositorios documentales de la compañía y filtró información. La empresa tuvo conocimiento del incidente ese mismo día.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Según Mundiario, el gestor ha avisado a clientes de Aena Parking de que los datos afectados incluyen nombre y apellidos, correo electrónico, teléfono y matrícula del vehículo. Aena no ha determinado todavía el volumen total y asegura no tener constancia de que se hayan publicado en las plataformas que vigila.",
+    "s": [
+     2
+    ]
+   },
+   {
+    "t": "La operativa de los aeropuertos españoles no se ha visto afectada y la investigación sigue abierta. Aena ha notificado el incidente a la Policía Nacional, la Agencia Española de Protección de Datos, el CCN-CERT, la Oficina de Coordinación de Ciberseguridad y el Centro Nacional de Protección de Infraestructuras Críticas.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La compañía advierte de que la información podría utilizarse en llamadas o mensajes fraudulentos en su nombre y recomienda desconfiar de comunicaciones inesperadas sobre reservas, reembolsos o aparcamiento, así como no facilitar contraseñas, códigos ni datos bancarios.",
+    "s": [
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "El Plural",
+    "url": "https://www.elplural.com/economia/empresas/aena-sufrio-acceso-no-autorizado-externo-filtracion-datos-14-diciembre_807434102",
+    "date": "2026-12-16"
+   },
+   {
+    "name": "Mundiario",
+    "url": "https://www.mundiario.com/economia/que-datos-clientes-aena-han-quedado-expuestos-ciberataque/20261216214512458814.html",
+    "date": "2026-12-16"
+   }
+  ],
+  "why": "El incidente en el mayor gestor aeroportuario español sitúa la protección de datos en los servicios comerciales al pasajero en la agenda de aeropuertos y aerolíneas, con posibles costes regulatorios.",
+  "europe": true,
+  "aiScore": 58,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/8a2ba64e-a328-4216-942e-fe69cea5ed85.jpeg",
+  "photoSource": "El Plural",
+  "art": {
+   "kind": "ticket",
+   "title": "Acceso no autorizado",
+   "from": "14 DIC",
+   "to": "16 DIC",
+   "note": "Del incidente al comunicado de Aena",
+   "stub": "Sin impacto",
+   "stubLabel": "en la operación"
+  },
+  "imageId": "aena-ciberataque-datos-clientes",
+  "addedAt": "2026-12-17T10:47:35Z",
+  "addedBy": "claude"
+ },
+ {
+  "id": "korean-air-integra-asiana",
+  "title": "Korean Air completa la integración de Asiana y arranca como aerolínea única con 238 aviones",
+  "category": "STR",
+  "publishedAt": "2026-12-16",
+  "source": "The Korea Times",
+  "url": "https://www.koreatimes.co.kr/business/companies/20261216/integrated-korean-air-ushers-in-new-era-of-global-connectivity",
+  "summary": "Korean Air estrena este 17 de diciembre la aerolínea integrada con Asiana, seis años después de anunciar la oferta de compra. Según The Korea Times, la compañía resultante suma 238 aviones y 27.470 empleados y se sitúa entre las diez mayores del mundo por capacidad de pasajeros.",
+  "body": [
+   {
+    "t": "Korean Air pone en marcha este jueves 17 de diciembre la aerolínea integrada con Asiana Airlines. La compañía anunció su oferta por Asiana en noviembre de 2020 y desde entonces ha preparado la fusión durante seis años.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Según The Korea Times, la aerolínea resultante reúne 238 aviones y 27.470 empleados, lo que la coloca entre las diez mayores del mundo por capacidad de pasajeros. Incorpora 11 rutas internacionales que solo operaba Asiana, entre ellas Incheon-Barcelona, y multiplica por cerca de 1,5 su volumen de vuelos.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "En fidelización, las millas de Asiana se gestionarán por separado durante 10 años: las obtenidas volando se convertirán a razón de 1 por 1 y las conseguidas con socios, de 1 por 0,82. El presidente de Hanjin Group y Korean Air, Cho Won-tae, afirmó que la compañía se centrará en ampliar rutas hacia el continente americano y el sudeste asiático.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Delta, socia de Korean Air en una empresa conjunta desde 2018, señala que la alianza atiende a más de 4,8 millones de clientes al año y que, tras la integración, ofrece más de 600 conexiones semanales a través de Seúl.",
+    "s": [
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261216/integrated-korean-air-ushers-in-new-era-of-global-connectivity",
+    "date": "2026-12-16"
+   },
+   {
+    "name": "Delta News Hub",
+    "url": "https://news.delta.com/delta-congratulates-korean-air-completion-asiana-integration-marking-new-chapter-delta-korean-air",
+    "date": "2026-12-15"
+   }
+  ],
+  "why": "Es una de las mayores consolidaciones del sector y una referencia sobre plazos e integración de flotas, redes y programas de fidelidad; además, mantiene la conexión de Seúl con Barcelona, hub de IAG.",
+  "aiScore": 62,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/c2bdc0be-db20-4936-82a0-0f2692b70959.jpeg",
+  "photoSource": "Delta News Hub",
+  "art": {
+   "kind": "plane",
+   "value": "238",
+   "label": "aviones en la aerolínea integrada",
+   "tail": "#3FA9D6"
+  },
+  "imageId": "korean-air-integra-asiana",
+  "addedAt": "2026-12-17T10:47:35Z",
+  "addedBy": "claude"
+ },
+ {
+  "id": "plus-ultra-ere-sin-acuerdo",
+  "title": "Plus Ultra cierra sin acuerdo el ERE y admite problemas para pagar las indemnizaciones",
+  "category": "STR",
+  "publishedAt": "2026-12-16",
+  "source": "El Español",
+  "url": "https://www.elespanol.com/invertia/empresas/turismo/20261216/plus-ultra-cierra-ere-toda-plantilla-sin-acuerdo-trabajadores-dinero-pagar-indemnizaciones/1003744497294_0.html",
+  "summary": "Plus Ultra cerró el 16 de diciembre sin acuerdo el periodo de consultas de un ERE que, según El Español, alcanzará a toda la plantilla, de 679 trabajadores. La aerolínea admite que casi con seguridad no podrá pagar las indemnizaciones legales, según el sindicato USO.",
+  "body": [
+   {
+    "t": "Plus Ultra cerró el miércoles 16 de diciembre sin acuerdo con los sindicatos el periodo de consultas del expediente de regulación de empleo. Según El Español, la aerolínea prevé despedir a toda la plantilla, de 679 personas, y los trabajadores tendrán que acudir al Fogasa.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "El sindicato USO sostiene que la compañía reconoce que «casi con toda seguridad, no podrá pagar las indemnizaciones legales». Sepla, en cambio, afirma que la empresa no ha confirmado a cuántos empleados afectará el ERE ni qué ocurrirá con las indemnizaciones, y apunta a que podría presentarlo el 21 o 22 de diciembre.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El consejo de administración acordó el 23 de noviembre solicitar el concurso voluntario de acreedores, que todavía no se ha presentado. Plus Ultra recibió un rescate de 53 millones de euros de la SEPI.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "La aerolínea ya había suspendido todos sus vuelos a finales de noviembre; la ruta entre Madrid y Caracas fue la última en cancelarse.",
+    "s": [
+     3
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "El Español",
+    "url": "https://www.elespanol.com/invertia/empresas/turismo/20261216/plus-ultra-cierra-ere-toda-plantilla-sin-acuerdo-trabajadores-dinero-pagar-indemnizaciones/1003744497294_0.html",
+    "date": "2026-12-16"
+   },
+   {
+    "name": "Infobae (EFE)",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/16/cierra-sin-acuerdo-el-ere-de-plus-ultra-con-el-despido-de-la-mayoria-de-los-trabajadores/",
+    "date": "2026-12-16"
+   },
+   {
+    "name": "Demócrata",
+    "url": "https://www.democrata.es/economia/plus-ultra-sigue-sin-fecha-para-el-concurso-y-llevara-el-ere-sin-pacto-con-los-sindicatos/",
+    "date": "2026-12-10"
+   }
+  ],
+  "why": "El cierre de Plus Ultra retira un operador español de largo radio y abre interrogantes sobre la recuperación del rescate público; conviene seguir el concurso y el destino de su mercado en Latinoamérica.",
+  "europe": true,
+  "aiScore": 55,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/7f058d0e-9a04-41fe-9c05-3835a244e1fb.jpeg",
+  "photoSource": "El Español",
+  "art": {
+   "kind": "big",
+   "value": "679",
+   "label": "trabajadores en la plantilla",
+   "sub": "ERE sin acuerdo"
+  },
+  "imageId": "plus-ultra-ere-sin-acuerdo",
+  "addedAt": "2026-12-17T10:47:35Z",
+  "addedBy": "claude"
+ },
+ {
+  "id": "level-seguros-viaje-cover-genius",
+  "title": "LEVEL lanza con Cover Genius tres seguros de viaje, uno de ellos contra retrasos",
+  "category": "CUS",
+  "publishedAt": "2026-12-16",
+  "source": "Infobae (Europa Press)",
+  "url": "https://www.infobae.com/america/agencias/2026/12/16/level-y-cover-genius-lanzan-un-nuevo-programa-de-seguros-de-viajes-con-diferentes-coberturas/",
+  "summary": "LEVEL ha anunciado junto a Cover Genius un programa de seguros de viaje con tres modalidades según el país de residencia: cobertura integral, cancelación del viaje y reembolso del billete por retrasos de al menos dos horas, esta última solo para el mercado español.",
+  "body": [
+   {
+    "t": "La aerolínea LEVEL anunció el miércoles 16 de diciembre un nuevo programa de seguros de viaje con Cover Genius, con tres modalidades cuya disponibilidad depende del país de residencia del cliente.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "La opción integral está disponible para residentes en España, Estados Unidos, Chile y Argentina, y llegará próximamente a Perú. Cubre gastos médicos, cancelación e interrupción del viaje e incidencias de equipaje, según la región.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "La modalidad de cancelación se ofrece a residentes en España y Estados Unidos. La tercera, llamada Delay Pay y limitada al mercado español, devuelve el coste del billete cuando el vuelo acumula un retraso de al menos dos horas en la salida o la llegada.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Infobae (Europa Press)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/16/level-y-cover-genius-lanzan-un-nuevo-programa-de-seguros-de-viajes-con-diferentes-coberturas/",
+    "date": "2026-12-16"
+   }
+  ],
+  "why": "LEVEL, de IAG, amplía su oferta de servicios complementarios con seguros por mercado; el reembolso del billete por retrasos es un formato a seguir en el retail de otras aerolíneas.",
+  "iagImpact": "directo",
+  "europe": true,
+  "aiScore": 28,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/a3c20a4f-c0d9-4e32-81f6-4ecbad25b292.jpeg",
+  "photoSource": "Infobae",
+  "art": {
+   "kind": "big",
+   "value": "2 h",
+   "label": "de retraso para reembolsar el billete",
+   "sub": "Delay Pay, solo en España"
+  },
+  "imageId": "level-seguros-viaje-cover-genius",
+  "addedAt": "2026-12-17T10:47:35Z",
   "addedBy": "claude"
  }
 ]
