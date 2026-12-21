@@ -36758,22 +36758,72 @@
  },
  {
   "id": "b-mtu-puja-melrose-gkn",
-  "kind": "brief",
-  "title": "MTU estudia pujar por Melrose, dueña de GKN, frente a la oferta de Advent y Bain",
-  "summary": "El fabricante alemán de motores competiría con una propuesta de 8.790 millones de libras. La norma británica le da hasta el 15 de enero para lanzar una oferta o retirarse.",
-  "en": {
-   "title": "MTU weighs bid for GKN owner Melrose to rival Advent and Bain",
-   "summary": "The German engine maker would compete with an £8.79bn proposal. UK takeover rules give it until 15 January to commit to an offer or walk away."
-  },
-  "source": "Euronext",
-  "url": "https://live.euronext.com/en/financial-news/uks-melrose-receives-preliminary-takeover-interest-germanys-mtu",
-  "publishedAt": "2026-12-18",
+  "story": "b-melrose-oferta-advent-bain",
+  "title": "MTU estudia pujar por Melrose, dueña de GKN Aerospace, y reta a la oferta de Advent y Bain",
   "category": "MRO",
-  "aiScore": 74,
+  "publishedAt": "2026-12-18",
+  "source": "FlightGlobal",
+  "url": "https://www.flightglobal.com/engines/2026/12/mtu-weighs-up-bid-for-gkn-aerospace-parent-melrose/",
+  "summary": "El fabricante alemán de motores evalúa en fase preliminar una oferta por Melrose, propietaria de GKN Aerospace, y compite así con la propuesta de 8.790 millones de libras de Advent y Bain. Según las normas británicas, tiene hasta el 15 de enero para ofertar o retirarse.",
+  "body": [
+   {
+    "t": "MTU Aero Engines, el fabricante de motores con sede en Múnich, comunicó el 18 de diciembre que está en una fase preliminar de evaluación de una posible oferta por Melrose, el grupo británico propietario de GKN Aerospace. La compañía ha contactado con su consejo para registrar su interés y no ha revelado un precio.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Melrose ya estaba en el punto de mira de un consorcio de Advent International y Bain Capital, con una propuesta que lo valora en 8.790 millones de libras. El 9 de diciembre, su consejo indicó que se inclinaba a recomendar una oferta de ambos. Bain controla la mayoría de la española ITP Aero.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Según Reuters, la oferta condicionada de Advent y Bain alcanza hasta 705,4 peniques por acción, dividendo incluido, y los títulos de Melrose marcaron el viernes un máximo histórico de 715 peniques. Melrose asegura que MTU ha tenido el mismo acceso a la información de due diligence que el consorcio.",
+    "s": [
+     2
+    ]
+   },
+   {
+    "t": "MTU facturó 8.700 millones de euros en 2025, frente a unos ingresos de GKN Aerospace de alrededor de 3.500 millones de libras. Ambas participan en el programa del motor PW1000G de Pratt & Whitney. La alemana tiene de plazo hasta las 17.00 GMT del 15 de enero para decir si presenta una oferta.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Reuters señala que GKN fabrica y repara componentes de motores para GE Aerospace, Pratt & Whitney y Rolls-Royce, y suministra estructuras a Airbus, Boeing y Lockheed Martin. Por su participación en programas de defensa como el F-35, cualquier compra se enfrentaría previsiblemente al escrutinio de seguridad nacional del Gobierno británico.",
+    "s": [
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "FlightGlobal",
+    "url": "https://www.flightglobal.com/engines/2026/12/mtu-weighs-up-bid-for-gkn-aerospace-parent-melrose/",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "Reuters (London South East)",
+    "url": "https://www.lse.co.uk/news/uks-melrose-receives-preliminary-takeover-interest-from-germanys-mtu-408og8693dkuz9i.html",
+    "date": "2026-12-18"
+   }
+  ],
+  "why": "Una puja industrial de MTU abre la puerta a una mayor concentración europea en motores y aeroestructuras, con efectos sobre la cadena de suministro y el posventa de programas como el PW1000G.",
   "europe": true,
-  "promote": true,
-  "addedAt": "2026-12-21T08:14:33Z",
-  "addedBy": "claude"
+  "aiScore": 76,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/21643054-52fd-432e-9f29-8d262e11f46c.jpeg",
+  "imageId": "b-mtu-puja-melrose-gkn",
+  "photoSource": "MTU Aero Engines (vía FlightGlobal)",
+  "addedAt": "2026-12-21T10:48:41Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "£8.790 M",
+   "label": "propuesta de Advent y Bain por Melrose",
+   "sub": "MTU tiene hasta el 15 de enero"
+  }
  },
  {
   "id": "b-jazeera-mro-propio-kuwait",
@@ -37296,6 +37346,136 @@
      "t": "Airlines are not passing the relief on to tickets. JetBlue's chief financial officer said on 2 December that fares should hold despite cheaper oil, while in Europe cheap hedges expire in spring."
     }
    ]
+  }
+ },
+ {
+  "id": "ryanair-tarifas-trimestre-diciembre-2026",
+  "title": "Ryanair eleva su previsión y ve subidas de tarifas de dígito medio-alto hasta diciembre",
+  "category": "FIN",
+  "publishedAt": "2026-12-18",
+  "source": "Reuters",
+  "url": "https://live.euronext.com/en/financial-news/ryanair-seeing-high-single-digit-percentage-fare-rise-current-quarter-ceo-says",
+  "summary": "O’Leary afirma que las tarifas del trimestre que termina en diciembre suben a un ritmo de un dígito medio a alto, frente al bajo a medio que la aerolínea previó en noviembre. Calcula que un alza del 10% cubriría los 1.000 millones de euros extra de combustible del próximo año.",
+  "body": [
+   {
+    "t": "Michael O’Leary, consejero delegado de Ryanair, dijo el 18 de diciembre en una rueda de prensa en Dublín que las tarifas del trimestre octubre-diciembre suben más de lo previsto. En noviembre la aerolínea apuntaba a un alza de un dígito bajo a medio; ahora cree que se mueve «de un dígito medio a alto».",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Las reservas de Navidad están ligeramente por encima de las del año pasado, según recoge Reuters de la comparecencia del directivo.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "A los precios actuales del queroseno, Ryanair estima que su factura de combustible crecerá en 1.000 millones de euros el próximo año, y que una subida de tarifas del 10% la compensaría por completo. Según Airways, el directivo no dio por seguro que los precios lleguen a subir tanto.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Sobre las coberturas, O’Leary señaló que la compañía seguirá intentando aprovechar las caídas del petróleo. Airways recuerda que tiene cubierto el 80% del queroseno hasta marzo de 2027 a unos 67 dólares por barril y que el 10 de diciembre la cobertura del verano de 2027 rondaba el 30%, a unos 100 dólares.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "En flota, el primer Boeing 737 MAX 10 estaba previsto para enero y podría retrasarse hasta principios de febrero por la certificación europea, aunque la aerolínea sigue esperando los 16 aviones a tiempo para el verano.",
+    "s": [
+     1,
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Reuters (Euronext)",
+    "url": "https://live.euronext.com/en/financial-news/ryanair-seeing-high-single-digit-percentage-fare-rise-current-quarter-ceo-says",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "Airways",
+    "url": "https://airwaysmag.com/new-post/ryanair-fares-first-boeing-737-10",
+    "date": "2026-12-18"
+   }
+  ],
+  "why": "Es una señal de precios firmes en el corto radio europeo, donde Ryanair compite con Vueling, Iberia Express y Aer Lingus, y anticipa cuánto del sobrecoste de combustible de 2027 puede llegar al billete.",
+  "iagImpact": "indirecto",
+  "europe": true,
+  "aiScore": 75,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/c1d8c17a-bc48-4683-b41e-92961b502f52.jpeg",
+  "imageId": "ryanair-tarifas-trimestre-diciembre-2026",
+  "photoSource": "Airways",
+  "addedAt": "2026-12-21T10:48:41Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "€1.000 M",
+   "label": "sobrecoste de combustible previsto por Ryanair",
+   "sub": "Un 10% más en tarifas lo cubriría"
+  }
+ },
+ {
+  "id": "vueling-navidad-barcelona-2026",
+  "title": "Vueling prevé 6.500 vuelos en Barcelona en Navidad y más de 1,2 millones de asientos",
+  "category": "NET",
+  "publishedAt": "2026-12-18",
+  "source": "Crónica Global",
+  "url": "https://cronicaglobal.elespanol.com/vida/20261218/vueling-preve-operar-vuelos-barcelona-campana-navidad/1003742821865_0.html",
+  "summary": "La aerolínea de IAG ha programado 6.500 vuelos con origen o destino en Barcelona-El Prat y más de 1,2 millones de asientos entre el 18 de diciembre y el 3 de enero. En toda su red prevé más de 10.000 vuelos y cerca de dos millones de asientos durante la campaña navideña.",
+  "body": [
+   {
+    "t": "Vueling anunció el 18 de diciembre que prevé operar 6.500 vuelos con origen o destino en el aeropuerto de Barcelona-El Prat durante la campaña de Navidad, que va del 18 de diciembre al 3 de enero. Para esas fechas ha programado más de 1,2 millones de asientos en la ciudad.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "En el conjunto de la red, la compañía prevé más de 10.000 vuelos y cerca de dos millones de asientos en el mismo periodo.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Desde Barcelona, los destinos nacionales más demandados son Palma, Sevilla y Tenerife. Entre los internacionales, la aerolínea destaca Londres, París y Milán.",
+    "s": [
+     1,
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Crónica Global",
+    "url": "https://cronicaglobal.elespanol.com/vida/20261218/vueling-preve-operar-vuelos-barcelona-campana-navidad/1003742821865_0.html",
+    "date": "2026-12-18"
+   },
+   {
+    "name": "Agenttravel",
+    "url": "https://www.agenttravel.es/noticia-065279_Vueling-operara-6.500-vuelos-en-Barcelona-durante-la-campana-de-Navidad.html",
+    "date": "2026-12-21"
+   }
+  ],
+  "why": "Mide el peso de Vueling, filial de IAG, en El Prat en uno de los picos de demanda del año, y da una referencia de la capacidad que el grupo pone en Barcelona durante la campaña navideña.",
+  "iagImpact": "directo",
+  "europe": true,
+  "aiScore": 45,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/d55404b1-eda5-41ee-b077-3f65646ec34c.jpeg",
+  "imageId": "vueling-navidad-barcelona-2026",
+  "photoSource": "Crónica Global",
+  "addedAt": "2026-12-21T10:48:41Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "big",
+   "value": "6.500",
+   "label": "vuelos de Vueling en Barcelona esta Navidad",
+   "sub": "18 de diciembre - 3 de enero"
   }
  }
 ]
