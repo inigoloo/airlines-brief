@@ -294,6 +294,14 @@
    "google": true,
    "max": 40,
    "exclude": "\\bshares? (rose|fell|up|down)\\b|stock (price|forecast)|price target|deal of the day|cheap flights?"
+  },
+  {
+   "name": "Precio del queroseno (vía Google News)",
+   "url": "https://news.google.com/rss/search?q=%22jet+fuel+price%22+OR+%22jet+fuel+prices%22+OR+%22precio+del+queroseno%22+OR+%22precio+del+combustible+de+aviaci%C3%B3n%22+when%3A3d&hl=en&gl=US&ceid=US:en",
+   "lang": "EN",
+   "topic": "aerolineas",
+   "google": true,
+   "max": 12
   }
  ]
 }

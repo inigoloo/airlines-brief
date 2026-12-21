@@ -68,6 +68,13 @@ CORP_CO = re.compile(r"\b(IAG|Iberia|British Airways|Vueling|Aer Lingus|LEVEL|Ai
 CORP_KW = re.compile(r"\b(cambia de nombre|nuevo nombre|nueva (marca|identidad)|identidad corporativa|rebrand\w*|renames?|new name|corporate (name|identity)|tribunal(es)?|Audiencia Nacional|Supremo|sentencia|juzgado|demanda(s|do)?|ilegal(es)?|court|ruling|lawsuit|legal (challenge|process|action)|Bruselas|Comisi[óo]n Europea|European Commission|\bCNMC\b|\bCMA\b|antitrust|competencia|competition (authority|probe)|propiedad|accionariado|ownership|shareholding|consejero delegado|CEO|presidente|chief executive|dimite|nombra(miento)?|appoint\w*|steps down)\b", re.I)
 
 
+# Retrasos y certificación de aviones que IAG tiene pedidos o en flota, y precio del queroseno (criterios.md, 21-dic:
+# el nuevo retraso del 777X por el GE9X estuvo en candidatas con prio 2-4 y no entró).
+FLEET_TYPE = re.compile(r"\b(777X|777-9|777-8|GE9X|A350|A320neo|A321neo|A321XLR|XLR|737 ?MAX|MAX 10|MAX 8-200|787|Dreamliner|LEAP|GTF|PW1100|Trent (XWB|1000)|Rolls-Royce)\b", re.I)
+FLEET_ISSUE = re.compile(r"\b(retras\w*|demora\w*|certifica\w*|aplaza\w*|revés|fallo|falla|grieta\w*|inspecci[óo]n\w*|en tierra|delay\w*|setback|certif\w*|fails?|failed|crack\w*|grounded|grounding|postpone\w*|durability|revis\w*|redesign\w*|rediseñ\w*|airworthiness directive|recall)\b", re.I)
+FUEL_PRICE = re.compile(r"\b(precio|coste|cotizaci[óo]n|price|prices|cost)\b.{0,40}\b(queroseno|combustible de aviaci[óo]n|jet fuel|jet-fuel|kerosene)\b|\b(queroseno|jet fuel|kerosene)\b.{0,40}\b(sube|baja|cae|se dispara|se abarata|m[íi]nimo|m[áa]ximo|falls?|drops?|rises?|soars?|plunges?|lowest|highest)\b", re.I)
+
+
 def is_results(t):
     """Resultados financieros de IAG, Air Europa, Aena o un competidor directo: siempre arriba."""
     return bool(RESULTS_CO.search(t) and RESULTS_KW.search(t))
@@ -80,6 +87,10 @@ def prio_of(it):
         p += 2   # tráfico y rutas de aeropuertos españoles: a revisar siempre (Destacada al final de portada, criterios.md)
     if CORP_CO.search(t) and CORP_KW.search(t):
         p += 5   # IAG, Air Europa o competidores: identidad corporativa, tribunales, regulación UE, propiedad, dirección (criterios.md)
+    if FLEET_TYPE.search(t) and FLEET_ISSUE.search(t):
+        p += 6   # retrasos o problemas técnicos de aviones/motores que IAG tiene pedidos o en flota (criterios.md)
+    if FUEL_PRICE.search(t):
+        p += 5   # precio del queroseno: tema de fondo del sector (criterios.md)
     if is_results(it["title"]):
         p += 8   # resultados de IAG, Air Europa, Aena o competidores directos (criterios.md)
     if BIG_ES.search(it.get("source", "")):
@@ -149,7 +160,7 @@ def shortlist(items, news, now, hours):
         for r in n.get("refs") or []:
             if r.get("url"): pub.add(clean_url(r["url"]))
     fresh = [it for it in items if clean_url(it.get("url", "")) not in pub]
-    must = [it for it in fresh if it.get("urgent") or IAG_AE.search(it["title"]) or (BIG_ES.search(it.get("source", "")) and not PROMO.search(it["title"]))]
+    must = [it for it in fresh if it.get("urgent") or IAG_AE.search(it["title"]) or (FLEET_TYPE.search(it["title"]) and FLEET_ISSUE.search(it["title"])) or FUEL_PRICE.search(it["title"]) or (BIG_ES.search(it.get("source", "")) and not PROMO.search(it["title"]))]
     ids = {it["id"] for it in must}
     rest = [it for it in sorted(fresh, key=lambda x: (-x["prio"], x["published"])) if it["id"] not in ids and it["prio"] >= 3]
     keep = must + rest[:max(0, SHORT_MAX - len(must))]
