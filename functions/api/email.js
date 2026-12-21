@@ -10,6 +10,27 @@ const fmtDate = iso => { if(!iso) return "—"; const [y, m, d] = iso.slice(0, 1
 const isValid = n => n && n.title && n.source && /^https:\/\/\S+$/.test(n.url || "") && /^\d{4}-\d{2}-\d{2}$/.test(n.publishedAt || "");
 const tier = n => (n.aiScore || 0) < 60 ? 0 : (n.aiScore || 0) >= 80 ? 3 : n.iagImpact === "directo" ? 3 : n.iagImpact === "indirecto" ? 2 : n.europe ? 1 : 0;   // 80+ compite con IAG (igual que index.html)
 
+// Igual que index.html. Una historia, un hueco: noticias que siguen la misma historia (campo "story" o titulares casi iguales) cuentan como una (criterios.md, 21-dic)
+const STORY_COLL = [["british airways","ba"],["aer lingus","aerlingus"],["air europa","aireuropa"],["air france","airfrance"],["plus ultra","plusultra"],["lufthansa technik","lht"],["charles de gaulle","cdg"],["transavia france","transavia"],["iberia express","iberiaexpress"],["air canada","aircanada"]];
+const STORY_STOP = new Set("para entre desde hasta sobre tras ante pese contra como cada todo toda todos todas este esta estos estas otra otro otros otras mismo misma millones millon euros dolares libras ciento anos semana semanas meses dias vuelos vuelo rutas ruta aerolinea aerolineas aeropuerto aeropuertos pasajeros plazas verano invierno navidad enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre 2025 2026 2027 2028 nueva nuevo nuevas nuevos primer primera primero segunda segundo hace preve suma sube baja cae crece eleva recorta anuncia lanza estrena busca deja dejara quiere hacia segun tambien menos sera estara frente grupo logra record ingresos prevision resultado resultados beneficio aviones avion boeing airbus pedido mayor parte firma firman acuerdo".split(" "));
+const storyNorm = t => { let s = String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); STORY_COLL.forEach(([a, b]) => { s = s.split(a).join(b); }); return s; };
+const storyToks = t => new Set((storyNorm(t).match(/[a-z0-9]+/g) || []).filter(w => w === "ba" || (w.length >= 4 && !STORY_STOP.has(w))).map(w => w.slice(0, 6)));
+const storyProper = t => { const s = new Set(); (String(t || "").match(/[A-ZÁÉÍÓÚÑ][\wÁÉÍÓÚÑáéíóúñü]+/g) || []).slice(1).forEach(w => storyToks(w).forEach(x => s.add(x))); const n = storyNorm(t); STORY_COLL.forEach(([, b]) => { if(new RegExp(`\\b${b}\\b`).test(n)) s.add(b.slice(0, 6)); }); return s; };
+function sameStory(a, b){
+  const ka = a.story || a.id, kb = b.story || b.id;
+  if(ka === kb) return true;
+  const ta = storyToks(a.title), tb = storyToks(b.title), pr = new Set([...storyProper(a.title), ...storyProper(b.title)]);
+  const common = [...ta].filter(x => tb.has(x));
+  return common.length >= 4 && common.some(x => pr.has(x));
+}
+// Deja una noticia por historia: la que elija el editor, si no la más votada (con votos suficientes), si no la más reciente
+function onePerStory(list, keep){
+  const groups = [];
+  list.forEach(n => { const g = groups.find(g => g.some(m => sameStory(m, n))); g ? g.push(n) : groups.push([n]); });
+  const out = new Set(groups.map(g => g.slice().sort(keep)[0].id));
+  return list.filter(n => out.has(n.id));
+}
+
 export async function onRequestGet({ request, env }){
   try{
     const base = new URL(request.url).origin;
@@ -36,7 +57,8 @@ export async function onRequestGet({ request, env }){
     // Editor's manual changes for this edition (ignored once the send date changes)
     const okOv = cfg.overridesFor && cfg.overridesFor === (cfg.nextSend || "");
     const exc = new Set(okOv && Array.isArray(cfg.exclude) ? cfg.exclude : []), inc = okOv && Array.isArray(cfg.include) ? cfg.include : [];
-    const elig = (news || []).filter(n => isValid(n) && !sent.has(n.id) && !exc.has(n.id) && n.publishedAt >= ws && n.publishedAt < we);
+    const keepStory = (a, b) => (inc.includes(b.id) - inc.includes(a.id)) || ((net(b) >= X ? net(b) : -1) - (net(a) >= X ? net(a) : -1)) || b.publishedAt.localeCompare(a.publishedAt) || prio(b) - prio(a);
+    const elig = onePerStory((news || []).filter(n => isValid(n) && !sent.has(n.id) && !exc.has(n.id) && n.publishedAt >= ws && n.publishedAt < we), keepStory);
     const forced = inc.map(id => elig.find(n => n.id === id)).filter(Boolean).slice(0, max).map(n => ({ n, origin: "editor", net: net(n) }));
     const fid = new Set(forced.map(x => x.n.id));
     const byVotes = elig.filter(n => !fid.has(n.id) && net(n) >= X).sort((a, b) => net(b) - net(a) || prio(b) - prio(a)).slice(0, max - forced.length).map(n => ({ n, origin: "votes", net: net(n) }));
