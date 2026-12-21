@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-18T10:29+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-21T07:29+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -24,28 +24,28 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Likes por sección (noticias · likes)
 
-- FIN: 58 noticias · 21 likes
-- STR: 80 noticias · 11 likes
+- FIN: 54 noticias · 21 likes
+- STR: 79 noticias · 11 likes
 - NET: 118 noticias · 6 likes
-- FLT: 60 noticias · 5 likes
+- FLT: 57 noticias · 5 likes
 - CUS: 38 noticias · 1 likes
-- MRO: 96 noticias · 1 likes
-- APT: 72 noticias · 1 likes
-- REG: 52 noticias · 1 likes
-- TUR: 23 noticias · 1 likes
+- MRO: 98 noticias · 1 likes
+- APT: 74 noticias · 1 likes
+- REG: 53 noticias · 1 likes
+- TUR: 25 noticias · 1 likes
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 297 · 48
-- Breve: 300 · 0
+- Destacada: 287 · 48
+- Breve: 309 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
 
-- 2026-11-03 · FIN · aiScore 85 · Lufthansa logra récord de ingresos en el 3T, pero recorta su previsión anual por el combustible
-- 2026-11-03 · FIN · aiScore 72 · LATAM gana 441 M$ en el 3T, un 16,3% más, pero rebaja su guía de EBITDA por el combustible
-- 2026-11-04 · FLT · aiScore 80 · Avolon cierra 140 Boeing 737-10, el mayor pedido de 737 MAX hecho nunca por un arrendador
-- 2026-11-04 · FIN · aiScore 72 · Turkish Airlines gana 1.290 M$ en el 3T, un 6,4% menos, con el combustible un 58,5% más caro
-- 2026-11-05 · FIN · aiScore 82 · Air France-KLM eleva a 1.346 M€ su resultado operativo del 3T y supera las previsiones
-- 2026-11-05 · FLT · aiScore 72 · KLM renuncia al A320neo, apuesta por el E195-E2 y reorganiza unos 5.000 puestos de trabajo
 - 2026-11-06 · FLT · aiScore 72 · Airbus entrega 74 aviones en octubre y suma 202 pedidos; aún debe entregar 249 en dos meses
 - 2026-11-15 · NET · aiScore 74 · Un fallo de red en el control aéreo de EE. UU. obliga a parar todos los vuelos y cancela miles
+- 2026-11-18 · FIN · aiScore 70 · Jet2 gana un 19% menos en el semestre y recorta 240.000 plazas de invierno por el queroseno
+- 2026-11-17 · STR · aiScore 72 · Ryanair elige Sevilla para su primer taller de motores, con 500 M€ y más de 600 empleos
+- 2026-11-20 · APT · aiScore 75 · Air Europa recurre ante el Supremo el DORA III de Aena por frenar su crecimiento en Barajas
+- 2026-11-22 · FIN · aiScore 72 · airBaltic avisa al juez de que puede quedarse sin caja en la primera quincena de diciembre
+- 2026-11-21 · APT · aiScore 70 · Aena se dice «sorprendida» por el recurso de Air Europa contra el DORA III y apela al consenso
+- 2026-11-24 · APT · aiScore 74 · Air Europa recurre el DORA III en el Supremo: sus terminales de Barajas limitan sus A350
