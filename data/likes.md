@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-21T08:15+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-22T10:28+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -6,7 +6,6 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Más votadas
 
-- 4 ♥ · 2026-11-06 · FIN · Destacada · aiScore 90 · Proactive (Yahoo) · IAG gana 1.730 M€ en el 3T, un 16% menos, por el combustible y mantiene su margen del 12%
 - 3 ♥ · 2026-11-12 · FIN · Destacada · aiScore 72 · AskTraders · Wizz Air gana un 66,6% menos en el semestre por el combustible pese a ingresar un 13,8% más
 - 3 ♥ · 2026-12-01 · FIN · Destacada · aiScore 62 · Expansión · JPMorgan elige a IAG como su aerolínea favorita del transporte europeo para 2027
 - 2 ♥ · 2026-11-09 · FIN · Destacada · aiScore 70 · Raconteur · Las aerolíneas europeas agotan sus coberturas de combustible barato de cara a 2027
@@ -21,27 +20,27 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 1 ♥ · 2026-11-13 · STR · Destacada · aiScore 64 · Aviacionline · IAG lanza IAG Media para vender publicidad en sus cinco aerolíneas a 122 millones de clientes
 - 1 ♥ · 2026-11-16 · NET · Destacada · aiScore 62 · ON ECONOMIA · Vueling añadirá más de 500.000 plazas nacionales desde El Prat en verano de 2027, un 7% más
 - 1 ♥ · 2026-11-17 · STR · Destacada · aiScore 68 · FlightGlobal · Lufthansa ofrece a sus pilotos subidas salariales desde 2029 y el sindicato le da plazo al 23-N
+- 1 ♥ · 2026-11-18 · STR · Destacada · aiScore 76 · Travel Extra · Lufthansa plantea recortar su flota de corto y medio radio de unos 176 a unos 100 aviones
 
 ## Likes por sección (noticias · likes)
 
-- FIN: 56 noticias · 21 likes
+- FIN: 56 noticias · 17 likes
 - STR: 83 noticias · 11 likes
-- NET: 125 noticias · 6 likes
-- FLT: 65 noticias · 5 likes
+- NET: 126 noticias · 6 likes
+- FLT: 64 noticias · 5 likes
 - CUS: 40 noticias · 1 likes
-- MRO: 102 noticias · 1 likes
-- APT: 80 noticias · 1 likes
+- MRO: 104 noticias · 1 likes
+- APT: 82 noticias · 1 likes
 - REG: 55 noticias · 1 likes
 - TUR: 25 noticias · 1 likes
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 298 · 48
-- Breve: 333 · 0
+- Destacada: 298 · 44
+- Breve: 337 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
 
-- 2026-11-06 · FLT · aiScore 72 · Airbus entrega 74 aviones en octubre y suma 202 pedidos; aún debe entregar 249 en dos meses
 - 2026-11-15 · NET · aiScore 74 · Un fallo de red en el control aéreo de EE. UU. obliga a parar todos los vuelos y cancela miles
 - 2026-11-18 · FIN · aiScore 70 · Jet2 gana un 19% menos en el semestre y recorta 240.000 plazas de invierno por el queroseno
 - 2026-11-17 · STR · aiScore 72 · Ryanair elige Sevilla para su primer taller de motores, con 500 M€ y más de 600 empleos
@@ -49,3 +48,4 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 2026-11-22 · FIN · aiScore 72 · airBaltic avisa al juez de que puede quedarse sin caja en la primera quincena de diciembre
 - 2026-11-21 · APT · aiScore 70 · Aena se dice «sorprendida» por el recurso de Air Europa contra el DORA III y apela al consenso
 - 2026-11-24 · APT · aiScore 74 · Air Europa recurre el DORA III en el Supremo: sus terminales de Barajas limitan sus A350
+- 2026-11-24 · REG · aiScore 74 · Los Comunes preparan un informe muy crítico con la tercera pista de Heathrow, según el FT
