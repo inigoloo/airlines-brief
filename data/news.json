@@ -36989,7 +36989,6 @@
   "aiScore": 58,
   "iagImpact": "directo",
   "europe": true,
-  "promote": true,
   "addedAt": "2026-12-21T08:14:33Z",
   "addedBy": "claude"
  },
@@ -37627,5 +37626,82 @@
   "aiScore": 55,
   "addedAt": "2026-12-21T11:08:25Z",
   "addedBy": "claude"
+ },
+ {
+  "id": "lufthansa-emirates-sin-777x-2027",
+  "title": "Lufthansa y Emirates sacan el Boeing 777-9 de sus planes de 2027 tras el fallo del motor GE9X",
+  "category": "FLT",
+  "publishedAt": "2026-12-20",
+  "source": "aeroTELEGRAPH",
+  "url": "https://www.aerotelegraph.com/airlines/lufthansa-plant-2027-ohne-die-boeing-777x/0s73j3d",
+  "summary": "Lufthansa ya no prevé operar el Boeing 777X en 2027 y Emirates ha tachado el 777-9 de su programa de vuelos de ese año. El motivo es que el primer arreglo de GE para el sello del motor GE9X no superó las pruebas y no hay fechas firmes de entrega.",
+  "body": [
+   {
+    "t": "Lufthansa ya no prevé operar el Boeing 777X en 2027. Así se lo dijo la aerolínea a Bloomberg el domingo 20 de diciembre, según aeroTELEGRAPH. Un día después, una portavoz explicó al medio que la planificación de 2027 se ha elaborado por ahora sin el 777-9 y que seguirá usando aviones de tipos más antiguos durante más tiempo.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Hasta octubre, Lufthansa esperaba recibir su primer 777-9 en el segundo trimestre de 2027 y contar con un número de una sola cifra baja a final de año. Según aeroTELEGRAPH, debía ser la primera aerolínea en recibirlo, por delante de Emirates. A finales de septiembre, su consejero delegado, Carsten Spohr, ya había señalado que el A340-300, antes el plan B, se había convertido en el plan A.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "t": "Emirates había dado un paso parecido unos días antes. Su presidente, Tim Clark, dijo el 18 de diciembre a The Air Current que, por la ausencia de fechas firmes de entrega, la compañía ha sacado el 777-9 de su programa de vuelos de 2027. En una cita recogida por AeroCorner: «con el último parón del sello central hemos tachado el 777-9 de nuestro programa de vuelos de 2027».",
+    "s": [
+     2,
+     3
+    ]
+   },
+   {
+    "t": "En noviembre, Clark había estimado que Emirates recibiría entre tres y cinco aviones en 2027 y quizá diez el año siguiente. AeroCorner, que cita a Reuters, indica que la aerolínea tiene 270 777X en pedido.",
+    "s": [
+     2
+    ]
+   },
+   {
+    "t": "El origen está en el motor GE9X. Según los dos medios, el primer arreglo de GE Aerospace para el sello central no superó las pruebas. GE ha informado a Boeing y a la FAA de que sigue adelante con una segunda alternativa de diseño. Según aeroTELEGRAPH, no está claro cuándo podrá comenzar una fase de pruebas clave, y AeroCorner señala que ni GE ni Boeing han precisado cuánto tardará en probarse y aprobarse el nuevo diseño. Boeing había afirmado en sus resultados del 27 de octubre que el 777X seguía en camino de la primera entrega en 2027.",
+    "s": [
+     3,
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "aeroTELEGRAPH (Lufthansa)",
+    "url": "https://www.aerotelegraph.com/airlines/lufthansa-plant-2027-ohne-die-boeing-777x/0s73j3d",
+    "date": "2026-12-20"
+   },
+   {
+    "name": "AeroCorner",
+    "url": "https://aerocorner.com/news/emirates-777x-struck-from-2027-plans-ge9x-seal/",
+    "date": "2026-12-19"
+   },
+   {
+    "name": "aeroTELEGRAPH (Emirates)",
+    "url": "https://www.aerotelegraph.com/flugzeuge/emirates-streicht-boeing-777x-fuer-2027-aus-dem-flugplan/kceslxs",
+    "date": "2026-12-19"
+   }
+  ],
+  "why": "Si dos grandes clientes del 777-9 lo sacan de 2027, el retraso del 777X se confirma. Lufthansa, rival directo de IAG, alarga la flota antigua, con efecto en su capacidad y costes de largo radio.",
+  "iagImpact": "indirecto",
+  "europe": true,
+  "aiScore": 72,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/8a7df92d-d3d2-421e-af0a-bfaab036410f.jpeg",
+  "imageId": "lufthansa-emirates-sin-777x-2027",
+  "photoSource": "AeroCorner",
+  "addedAt": "2026-12-22T10:42:53Z",
+  "addedBy": "claude",
+  "story": "boeing-777x-sello-ge9x-plan-b",
+  "art": {
+   "kind": "big",
+   "value": "270",
+   "label": "Boeing 777X en pedido de Emirates",
+   "sub": "según Reuters, citado por AeroCorner"
+  }
  }
 ]
