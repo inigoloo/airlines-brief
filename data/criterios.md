@@ -35,8 +35,10 @@ Los leen las tareas de Destacadas y Breves antes de elegir y puntuar (aiScore). 
 
 ## 4. Que llegue a portada cuanto antes
 - La web debe estar lo más actualizada posible.
-- Resultados y compras/fusiones se publican en cuanto se detectan: si la tarea de Breves ve una que no está en el portal, no la deja como Breve, lanza Destacadas en ese momento (fire_trigger trig_01Ln8za1CBxQhd2r348BwxRk, con el hecho en el texto). Varios medios con el mismo hecho = una sola Destacada, con el otro medio como segunda fuente.
-- Si la tarea de Breves publica una Breve con peso de Destacada, le pone "promote": true y la tarea de Destacadas la convierte en su siguiente pasada (mismo id).
+- **Crisis financiera o venta de una aerolínea = operación corporativa (22-dic).** Preconcurso, concurso, quiebra, insolvencia, rescate o préstamo público, reestructuración de deuda, búsqueda de comprador o venta de la compañía: mismo trato que una compra o fusión. Destacada el mismo día, nunca Breve; aiScore 70+, y 75+ si la aerolínea opera en España o compite con IAG (Volotea, Air Nostrum, Binter, Plus Ultra, Iberojet, World2Fly, Wizz, TAP…). Ej.: «Volotea amplía hasta el 17 de marzo su preconcurso para buscar comprador» (22-dic) se quedó en Breve con 70; el editor la quería en portada ese día. El recolector las marca URG.
+- Resultados, compras/fusiones y crisis financieras se publican en cuanto se detectan. **Cualquier candidata marcada URG o con aiScore 70+ que no esté en el portal NO se queda como Breve**: la tarea de Breves lanza Destacadas en ese momento (fire_trigger trig_01Ln8za1CBxQhd2r348BwxRk, con el hecho y la URL en el texto) y no la publica ella. Si la fuente es débil, Destacadas busca la primaria (nota de la empresa, aviso al regulador o a la bolsa: SEC, CNMV, LSE) antes de descartar. Ej.: la aprobación de la fusión Volaris–Viva (22-dic) llegó por un medio menor y no entró; el aviso de Volaris a la SEC del 21-dic la confirmaba.
+- Si la tarea de Destacadas se salta una candidata URG de la lista corta, explica en su resumen por qué. Varios medios con el mismo hecho = una sola Destacada, con el otro medio como segunda fuente.
+- Si la tarea de Breves publica una Breve con peso de Destacada (aiScore 60–69, no urgente), le pone "promote": true y la tarea de Destacadas la convierte en su siguiente pasada (mismo id). Con 70+ o URG, ver arriba: Destacadas en el momento.
 - (El vigilante está en pausa desde el 14-dic-2026 para ahorrar: no hay pasadas fuera de las de Destacadas y Breves.)
 
 ## 5. Horario, pasadas y fin de semana

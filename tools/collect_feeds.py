@@ -55,9 +55,14 @@ MA_KW = re.compile(r"\b(compra[rn]?|adquiere|adquisici[óo]n|fusi[óo]n|fusionar
 MA_NOT = re.compile(r"\b(aviones|aeronaves|aircraft|jets?|A3\d\d\w*|7[3-8]7\w*|Airbus|Boeing|Embraer|ATR|motores|engines|billetes?|tickets?|asientos)\b", re.I)
 
 
+# Crisis financiera o venta de una aerolínea: cuenta como operación corporativa (criterios.md, 22-dic: el preconcurso
+# de Volotea se quedó en Breve).
+DISTRESS = re.compile(r"\b(preconcurso|pre-?concurso|concurso de acreedores|(evitar|solicita\w*|entra\w*|aboca\w*) (el|en|al) concurso|insolvencia|quiebra|bancarrota|suspensi[óo]n de pagos|(plan de |)rescate (financiero|p[úu]blico)|(rescate|reestructuraci[óo]n) de (la |su )?deuda|reestructuraci[óo]n financiera|busca\w* (un )?comprador|venta de la (compa[ñn][íi]a|aerol[íi]nea)|(pone|ponen|sale) a la venta (la compa[ñn][íi]a|la aerol[íi]nea|su filial|su negocio|su participaci[óo]n)|SEPI|bankrupt\w*|bankruptcy|chapter 11|insolven\w*|(enters?|into|goes into) administration|appoints? administrators|(debt|financial) restructuring|restructuring (plan|agreement|support)|reestructurar (su |la )?deuda|creditor protection|rescue (deal|package|plan|financing|loan)|bailout|seeks? (a )?buyers?|up for sale|sale process|going concern)\b", re.I)
+
+
 def is_ma(t):
-    """Compras, fusiones u ofertas sobre aerolíneas: se publican el mismo día (criterios.md)."""
-    return bool(MA_CO.search(t) and MA_KW.search(t)) and not MA_NOT.search(t)
+    """Compras, fusiones u ofertas sobre aerolíneas, y crisis financieras o ventas de una aerolínea: se publican el mismo día (criterios.md)."""
+    return (bool(MA_CO.search(t) and MA_KW.search(t)) and not MA_NOT.search(t)) or bool(MA_CO.search(t) and DISTRESS.search(t))
 
 
 ES_APT = re.compile(r"\b(aeropuertos? (de|del) (Bilbao|Madrid|Barcelona|M[áa]laga|Palma|Valencia|Sevilla|Alicante|Gran Canaria|Tenerife|Ibiza|Menorca|Lanzarote|Fuerteventura|Santiago|Vigo|A Coruña|Asturias|Santander|Zaragoza|Girona|Reus|Murcia|Almer[íi]a|Granada|Jerez|Vitoria|San Sebasti[áa]n|Pamplona|Valladolid|Le[óo]n|Badajoz|Castell[óo]n|Melilla|Ceuta)|Barajas|El Prat|Loiu|Son Sant Joan|Aena|aeropuertos? español(es)?|aeropuertos? de Aena)\b", re.I)
@@ -91,6 +96,8 @@ def prio_of(it):
         p += 6   # retrasos o problemas técnicos de aviones/motores que IAG tiene pedidos o en flota (criterios.md)
     if FUEL_PRICE.search(t):
         p += 5   # precio del queroseno: tema de fondo del sector (criterios.md)
+    if MA_CO.search(t) and DISTRESS.search(t):
+        p += 6   # crisis financiera o venta de una aerolínea = operación corporativa (criterios.md)
     if is_results(it["title"]):
         p += 8   # resultados de IAG, Air Europa, Aena o competidores directos (criterios.md)
     if BIG_ES.search(it.get("source", "")):
