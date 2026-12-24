@@ -38041,20 +38041,82 @@
  },
  {
   "id": "b-ees-caos-navidad-aerolineas-aeropuertos",
-  "kind": "brief",
-  "title": "Aerolíneas y aeropuertos alertan de que fallos del sistema de fronteras EES pueden causar caos en Navidad",
-  "summary": "Advierten de retrasos graves e incluso vuelos perdidos en estas fiestas si no se toman medidas urgentes con el sistema EES de control de fronteras.",
-  "en": {
-   "title": "Airlines and airports warn EU entry-exit system failures could cause Christmas chaos",
-   "summary": "They warn of severe delays and even missed flights over the holidays unless urgent action is taken on the EU's EES border control system."
-  },
+  "title": "Aerolíneas y aeropuertos piden flexibilidad en el EES por esperas de más de tres horas",
+  "category": "REG",
+  "publishedAt": "2026-12-21",
   "source": "Aerospace Global News",
   "url": "https://aerospaceglobalnews.com/news/eu-ees-travel-chaos-holiday-season/",
-  "thumb": "https://aerospaceglobalnews.com/wp-content/uploads/2026/02/AdobeStock_379943824-Large-1024x682.jpeg",
-  "publishedAt": "2026-12-21",
-  "category": "REG",
-  "aiScore": 65,
+  "summary": "IATA, ACI Europe, A4E y ERAA advierten de que el sistema de fronteras EES puede causar retrasos graves en Navidad, con esperas de más de tres horas en algunos puntos, y piden poder suspenderlo parcialmente cuando las colas sean inaceptables.",
+  "body": [
+   {
+    "t": "IATA, ACI Europe, Airlines for Europe (A4E) y la Asociación Europea de Aerolíneas Regionales (ERAA) advirtieron en una declaración conjunta, difundida el 17 de diciembre, de que las deficiencias del sistema de entrada y salida (EES) de la UE pueden provocar retrasos significativos en estas fiestas.",
+    "s": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Entre el 21 de diciembre y el 10 de enero se prevé una media de unos 25.000 vuelos diarios, un 3,5% más que en el mismo periodo del año anterior. El tráfico de noviembre estuvo un 36% por debajo del de los meses punta del verano, pero las esperas en muchos grandes aeropuertos superan de forma habitual los 60 a 90 minutos y en algunos puntos pasan de tres horas.",
+    "s": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "t": "Las asociaciones piden un enfoque pragmático a las autoridades nacionales y a la Comisión Europea y que los Estados miembros puedan suspender parcialmente los procesos del EES cuando las esperas rocen niveles inaceptables. También reclaman acelerar la app de preregistro «Travel to Europe», personal suficiente en los puntos de control fronterizo y sistemas informáticos más estables y fiables.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "t": "Los firmantes de la declaración son Olivier Jankovec (director general de ACI Europe), Ourania Georgoutsakou (directora gerente de A4E), Montserrat Barriga (directora general de ERAA) y Thomas Reynaert (vicepresidente senior de Asuntos Externos de IATA). Subrayan que el sistema «no debería convertirse en una fuente recurrente de perturbación e incertidumbre» para pasajeros, empresas turísticas y operadores de transporte.",
+    "s": [
+     1,
+     3
+    ]
+   },
+   {
+    "t": "Según estimaciones del WTTC recogidas en la declaración, hasta 41 millones de llegadas internacionales y 45.400 millones de dólares de gasto de visitantes están en riesgo. Skift añade que la capacidad de la Terminal 1 de Milán Malpensa baja de 4.300 a 4.100 pasajeros por hora el próximo verano y a 3.400 en julio y agosto, y que el mecanismo que permitía a las autoridades nacionales suspender temporalmente parte del registro biométrico expiró a principios de septiembre.",
+    "s": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Aerospace Global News",
+    "url": "https://aerospaceglobalnews.com/news/eu-ees-travel-chaos-holiday-season/",
+    "date": "2026-12-21"
+   },
+   {
+    "name": "Skift",
+    "url": "https://skift.com/2026/12/17/airlines-and-airports-warn-europes-border-crisis-is-far-from-over/",
+    "date": "2026-12-17"
+   },
+   {
+    "name": "Travel Weekly",
+    "url": "https://travelweekly.co.uk/news/warning-of-significant-festive-travel-delays-and-missed-flights-due-to-ees-shortcomings-",
+    "date": "2026-12-17"
+   }
+  ],
+  "why": "El EES afecta a la operativa de los hubs europeos de IAG en plena Navidad: esperas largas elevan el riesgo de vuelos perdidos y de costes para las aerolíneas, y el debate sobre su suspensión parcial es regulatorio.",
+  "iagImpact": "indirecto",
   "europe": true,
+  "aiScore": 66,
+  "photoSource": "Skift",
+  "art": {
+   "kind": "big",
+   "value": "3 h",
+   "label": "de espera en algunos puntos de control del EES",
+   "sub": "Esperas habituales de 60 a 90 minutos"
+  },
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/6bb32c8d-079b-48fc-ba94-76f4055758ae.jpeg",
+  "imageId": "b-ees-caos-navidad-aerolineas-aeropuertos",
   "addedAt": "2026-12-22T11:08:18Z",
   "addedBy": "claude"
  },
@@ -38099,20 +38161,71 @@
  },
  {
   "id": "b-boeing-777-9-75-certificacion-etops",
-  "kind": "brief",
-  "title": "El Boeing 777-9 completa el 75% de sus vuelos de certificación, pero aún no puede iniciar las pruebas ETOPS",
-  "summary": "El nuevo fuselaje ancho de Boeing tiene luz verde para su siguiente ronda de vuelos de prueba, que no incluirá las pruebas ETOPS.",
-  "en": {
-   "title": "Boeing 777-9 is 75% through certification flights but cannot yet begin ETOPS testing",
-   "summary": "Boeing's new widebody has been cleared for its next round of test flights, which will not cover ETOPS."
-  },
-  "source": "Simple Flying",
-  "url": "https://simpleflying.com/boeing-777-9-75-percent-certification-flights-etops-testing/",
-  "thumb": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2416278879-enhanced-1797931717854_cropped.jpg",
-  "publishedAt": "2026-12-22",
+  "title": "El 777-9 completa el 75% de sus vuelos de certificación con el fallo del GE9X aún sin resolver",
   "category": "FLT",
-  "aiScore": 66,
+  "publishedAt": "2026-12-21",
+  "source": "Boeing",
+  "url": "https://www.boeing.com/features/2026/12/777-9-completes-75-of-certification-flight-tests",
+  "summary": "Boeing ha completado el 75% de los vuelos de prueba del 777-9 y recibe luz verde para llegar a casi el 90%, pero reconoce que resolver el problema del motor GE9X es crítico para terminar el programa y poder iniciar las entregas posteriores.",
+  "body": [
+   {
+    "t": "Boeing informó el 21 de diciembre de que el 777-9 ha completado el 75% de los vuelos de prueba necesarios para su certificación. El programa ha recibido su 12.ª autorización incremental de inspección de tipo, que le permite acometer una nueva ronda de ensayos hasta alcanzar casi el 90% de los vuelos requeridos.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Según Boeing, queda por autorizar aproximadamente un 10%: algunas pruebas de sistemas con las últimas actualizaciones de software, ensayos con frío extremo, operaciones extendidas (ETOPS) y pruebas de funcionamiento y fiabilidad. Los cuatro aviones de pruebas, del WH001 al WH004, han terminado sus últimas preparaciones y siguen volando.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El fabricante explica que GE Aerospace le comunicó hace poco que los nuevos resultados no validaron su diseño para resolver el problema del sello central del motor GE9X. Los vuelos de prueba continúan mientras GE trabaja en un rediseño, y Boeing considera crítico resolver el camino de entrega del motor para completar el programa y las entregas posteriores.",
+    "s": [
+     1
+    ]
+   },
+   {
+    "t": "Air Data News añade, citando a Aviation Week, que GE persigue un diseño mecánico alternativo con modificaciones estructurales y un amortiguador de vibraciones, y que ni Boeing ni GE han detallado cuántos motores ya entregados necesitan modificarse. El medio recuerda que en octubre la FAA aclaró que la aprobación del componente rediseñado es necesaria para la certificación, aunque el avión podría hacer las pruebas ETOPS con la configuración original.",
+    "s": [
+     2
+    ]
+   },
+   {
+    "t": "Según Air Data News, Boeing no ha actualizado su objetivo anterior de entregar el primer 777-9 en 2027, y Lufthansa habría revisado sus planes de 2027 sin contar con este avión.",
+    "s": [
+     2
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Boeing",
+    "url": "https://www.boeing.com/features/2026/12/777-9-completes-75-of-certification-flight-tests",
+    "date": "2026-12-21"
+   },
+   {
+    "name": "Air Data News",
+    "url": "https://www.airdatanews.com/boeing-777-9-still-has-10-of-certification-flight-tests-awaiting-clearance/",
+    "date": "2026-12-21"
+   }
+  ],
+  "why": "Cada retraso del 777-9 y de su motor GE9X obliga a las aerolíneas con pedidos a prolongar sus aviones actuales, como ya planea Lufthansa para 2027: un riesgo de planificación de flota que afecta al largo radio europeo.",
+  "iagImpact": "indirecto",
+  "aiScore": 72,
+  "photoSource": "Boeing",
+  "art": {
+   "kind": "big",
+   "value": "75%",
+   "label": "de los vuelos de certificación del 777-9, completados",
+   "sub": "Queda un 10% por autorizar"
+  },
   "story": "lufthansa-emirates-sin-777x-2027",
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/dfdcf75c-7d5b-493c-9e79-1fc501a620b7.jpeg",
+  "imageId": "b-boeing-777-9-75-certificacion-etops",
   "addedAt": "2026-12-22T11:08:18Z",
   "addedBy": "claude"
  },
@@ -38724,7 +38837,6 @@
   "publishedAt": "2026-12-22",
   "category": "MRO",
   "aiScore": 66,
-  "promote": true,
   "addedAt": "2026-12-23T11:08:43Z",
   "addedBy": "claude"
  },
