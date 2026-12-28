@@ -39722,5 +39722,90 @@
   "aiScore": 40,
   "addedAt": "2026-12-28T08:13:16Z",
   "addedBy": "claude"
+ },
+ {
+  "id": "air-europa-cuba-habana-madrid-mantiene",
+  "title": "Air Europa mantiene sus cuatro vuelos semanales Madrid–La Habana tras el ataque de EEUU",
+  "category": "NET",
+  "publishedAt": "2026-12-28",
+  "source": "Demócrata",
+  "url": "https://www.democrata.es/economia/air-europa-mantiene-sus-cuatro-vuelos-semanales-entre-la-habana-y-madrid-tras-el-ataque-de-eeuu/",
+  "summary": "Air Europa seguirá volando cuatro veces por semana entre Madrid y La Habana pese al reciente ataque de Estados Unidos en el puerto de la capital cubana, según confirmó a Europa Press. Iberia, Cubana de Aviación y World2Fly suspendieron sus operaciones.",
+  "body": [
+   {
+    "t": "Air Europa mantendrá su ruta entre Madrid y La Habana con cuatro frecuencias semanales, a pesar del reciente ataque del Ejército de Estados Unidos contra una instalación situada en el puerto de la capital cubana. La aerolínea lo confirmó a Europa Press, según recoge Demócrata este 28 de diciembre.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Según Demócrata, la compañía es la única que conserva la conexión aérea con la isla. Iberia, Cubana de Aviación y World2Fly suspendieron sus operaciones por la situación; Madridiario atribuye esas suspensiones a las dificultades de suministro.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Esas dificultades de abastecimiento condicionan también la operativa de Air Europa: en los vuelos de regreso desde La Habana la aerolínea hace una escala técnica en Punta Cana para repostar, según ambos medios.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "Donald Trump describió la operación como un «bombardeo de precisión» para «eliminar su programa de drones y misiles» y afirmó que alcanzó la instalación militar y el astillero naval del puerto de La Habana. Ninguna de las dos páginas precisa la fecha exacta del ataque.",
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "t": "El contexto turístico es de fuerte caída. Según datos de la ONEI recogidos por Demócrata, entre enero y noviembre Cuba recibió 537.828 turistas internacionales, un 67% menos. Los visitantes procedentes de España fueron 12.929, con un descenso del 70%.",
+    "s": [
+     1
+    ]
+   }
+  ],
+  "refs": [
+   {
+    "name": "Demócrata",
+    "url": "https://www.democrata.es/economia/air-europa-mantiene-sus-cuatro-vuelos-semanales-entre-la-habana-y-madrid-tras-el-ataque-de-eeuu/",
+    "date": "2026-12-28"
+   },
+   {
+    "name": "Madridiario",
+    "url": "https://www.madridiario.es/air-europa-mantiene-vuelos-madrid-habana-ataque-estados-unidos-cuba",
+    "date": "2026-12-28"
+   }
+  ],
+  "why": "Air Europa, rival de Iberia en Latinoamérica, queda como única aerolínea con vuelos España–Cuba tras la retirada de Iberia: mantiene una ruta sin competencia directa, pero con riesgo operativo y de demanda.",
+  "iagImpact": "indirecto",
+  "europe": true,
+  "aiScore": 55,
+  "photoUrl": "https://cdn.klaviyomail.com/company/TuvBAF/images/ae42ef64-516d-4065-a46d-d6a334cd5915.jpeg",
+  "imageId": "air-europa-cuba-habana-madrid-mantiene",
+  "photoSource": "Madridiario",
+  "addedAt": "2026-12-28T10:41:41Z",
+  "addedBy": "claude",
+  "art": {
+   "kind": "route",
+   "title": "Madrid–La Habana: 4 vuelos semanales",
+   "badge": "Air Europa",
+   "points": [
+    {
+     "code": "MAD",
+     "city": "Madrid",
+     "lat": 40.47,
+     "lon": -3.56
+    },
+    {
+     "code": "HAV",
+     "city": "La Habana",
+     "lat": 22.99,
+     "lon": -82.41
+    }
+   ]
+  }
  }
 ]
