@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-25T10:41+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-28T07:28+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -6,14 +6,11 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 ## Más votadas
 
-- 3 ♥ · 2026-11-12 · FIN · Destacada · aiScore 72 · AskTraders · Wizz Air gana un 66,6% menos en el semestre por el combustible pese a ingresar un 13,8% más
 - 3 ♥ · 2026-12-01 · FIN · Destacada · aiScore 62 · Expansión · JPMorgan elige a IAG como su aerolínea favorita del transporte europeo para 2027
-- 2 ♥ · 2026-11-11 · STR · Destacada · aiScore 80 · Airliner World · Los accionistas de easyJet aprueban con un 97% la compra por Apollo, pendiente aún de la UE
 - 2 ♥ · 2026-11-17 · FIN · Destacada · aiScore 74 · Skift · El fin de los derechos de CO2 gratuitos eleva la factura de carbono de IAG, AF-KLM y Lufthansa
 - 2 ♥ · 2026-11-24 · NET · Destacada · aiScore 55 · Nexotur · Iberia y Air Europa descartan recortar plazas en verano pese a la subida del queroseno
 - 2 ♥ · 2026-11-25 · FIN · Destacada · aiScore 80 · Reuters · easyJet hunde un 89% su beneficio anual por el combustible y no da previsiones por Apollo
 - 2 ♥ · 2026-12-01 · FIN · Destacada · aiScore 70 · Cinco Días · Scope ve a IAG, Lufthansa y AF-KLM más resistentes que las low cost a la crisis del combustible
-- 1 ♥ · 2026-11-12 · NET · Destacada · aiScore 60 · Hosteltur · La red española de Aena crece un 3,5% en octubre: Barajas sube un 6,4% y El Prat, un 0,3%
 - 1 ♥ · 2026-11-13 · STR · Destacada · aiScore 64 · Aviacionline · IAG lanza IAG Media para vender publicidad en sus cinco aerolíneas a 122 millones de clientes
 - 1 ♥ · 2026-11-16 · NET · Destacada · aiScore 62 · ON ECONOMIA · Vueling añadirá más de 500.000 plazas nacionales desde El Prat en verano de 2027, un 7% más
 - 1 ♥ · 2026-11-17 · STR · Destacada · aiScore 68 · FlightGlobal · Lufthansa ofrece a sus pilotos subidas salariales desde 2029 y el sindicato le da plazo al 23-N
@@ -21,23 +18,26 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 1 ♥ · 2026-11-20 · NET · Destacada · aiScore 55 · Proactive · La capacidad aérea de Reino Unido cae un 1% en noviembre, según UBS, y España sube un 5%
 - 1 ♥ · 2026-11-23 · TUR · Destacada · aiScore 68 · Nexotur · Las reservas de vuelos desde España crecen un 32,8% a principios de noviembre, según Kiwi.com
 - 1 ♥ · 2026-11-23 · FLT · Destacada · aiScore 72 · Simple Flying · British Airways afronta el relevo de sus 43 Boeing 777-200ER sin un plan público para Heathrow
+- 1 ♥ · 2026-11-23 · STR · Destacada · aiScore 50 · Qué! · Los correos de la SEPI sitúan a Moncloa en el rescate de Air Europa el día que declara Aagesen
+- 1 ♥ · 2026-11-23 · FIN · Destacada · aiScore 72 · Mundiario · El queroseno y los recortes de plazas anticipan billetes hasta un 20% más caros en 2027
+- 1 ♥ · 2026-11-24 · CUS · Destacada · aiScore 40 · CAPA · Aer Lingus lleva el wifi gratis de Starlink a Europa y prevé 29 aviones de corto radio
 
 ## Likes por sección (noticias · likes)
 
-- FIN: 58 noticias · 15 likes
-- STR: 88 noticias · 9 likes
-- FLT: 72 noticias · 6 likes
-- NET: 133 noticias · 6 likes
-- CUS: 41 noticias · 1 likes
+- FIN: 57 noticias · 12 likes
+- STR: 87 noticias · 7 likes
+- FLT: 67 noticias · 6 likes
+- NET: 131 noticias · 5 likes
+- CUS: 40 noticias · 1 likes
 - MRO: 109 noticias · 1 likes
-- APT: 85 noticias · 1 likes
+- APT: 86 noticias · 1 likes
 - REG: 58 noticias · 1 likes
-- TUR: 29 noticias · 1 likes
+- TUR: 30 noticias · 1 likes
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 306 · 41
-- Breve: 367 · 0
+- Destacada: 297 · 35
+- Breve: 368 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
 
