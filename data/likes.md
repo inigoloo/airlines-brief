@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-30T10:29+00:00
+# Likes del portal (últimos 45 días) · generado 2026-12-31T10:28+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -26,22 +26,21 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 
 - FIN: 61 noticias · 12 likes
 - STR: 88 noticias · 6 likes
-- FLT: 68 noticias · 6 likes
+- FLT: 69 noticias · 6 likes
 - NET: 139 noticias · 5 likes
 - CUS: 42 noticias · 1 likes
-- MRO: 109 noticias · 1 likes
-- APT: 93 noticias · 1 likes
+- MRO: 112 noticias · 1 likes
+- APT: 95 noticias · 1 likes
 - REG: 59 noticias · 1 likes
 - TUR: 30 noticias · 1 likes
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 301 · 34
-- Breve: 388 · 0
+- Destacada: 300 · 34
+- Breve: 395 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
 
-- 2026-11-15 · NET · aiScore 74 · Un fallo de red en el control aéreo de EE. UU. obliga a parar todos los vuelos y cancela miles
 - 2026-11-18 · FIN · aiScore 70 · Jet2 gana un 19% menos en el semestre y recorta 240.000 plazas de invierno por el queroseno
 - 2026-11-17 · STR · aiScore 72 · Ryanair elige Sevilla para su primer taller de motores, con 500 M€ y más de 600 empleos
 - 2026-11-20 · APT · aiScore 75 · Air Europa recurre ante el Supremo el DORA III de Aena por frenar su crecimiento en Barajas
@@ -49,3 +48,4 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 2026-11-21 · APT · aiScore 70 · Aena se dice «sorprendida» por el recurso de Air Europa contra el DORA III y apela al consenso
 - 2026-11-24 · APT · aiScore 74 · Air Europa recurre el DORA III en el Supremo: sus terminales de Barajas limitan sus A350
 - 2026-11-24 · REG · aiScore 74 · Los Comunes preparan un informe muy crítico con la tercera pista de Heathrow, según el FT
+- 2026-11-25 · APT · aiScore 70 · El Supremo admite el recurso de El Prat contra el DORA III y las obras previas a la ampliación
