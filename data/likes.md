@@ -1,4 +1,4 @@
-# Likes del portal (últimos 45 días) · generado 2026-12-31T10:28+00:00
+# Likes del portal (últimos 45 días) · generado 2027-01-01T10:28+00:00
 
 Lo que el equipo marca con «me gusta» en la web. Úsalo para afinar el aiScore y la elección, junto con data/criterios.md:
 las noticias parecidas (mismo tipo, empresa o tema) a las más votadas tienen más peso; un tipo que nunca recibe likes, menos.
@@ -11,7 +11,6 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 2 ♥ · 2026-11-24 · NET · Destacada · aiScore 55 · Nexotur · Iberia y Air Europa descartan recortar plazas en verano pese a la subida del queroseno
 - 2 ♥ · 2026-11-25 · FIN · Destacada · aiScore 80 · Reuters · easyJet hunde un 89% su beneficio anual por el combustible y no da previsiones por Apollo
 - 2 ♥ · 2026-12-01 · FIN · Destacada · aiScore 70 · Cinco Días · Scope ve a IAG, Lufthansa y AF-KLM más resistentes que las low cost a la crisis del combustible
-- 1 ♥ · 2026-11-16 · NET · Destacada · aiScore 62 · ON ECONOMIA · Vueling añadirá más de 500.000 plazas nacionales desde El Prat en verano de 2027, un 7% más
 - 1 ♥ · 2026-11-17 · STR · Destacada · aiScore 68 · FlightGlobal · Lufthansa ofrece a sus pilotos subidas salariales desde 2029 y el sindicato le da plazo al 23-N
 - 1 ♥ · 2026-11-18 · STR · Destacada · aiScore 76 · Travel Extra · Lufthansa plantea recortar su flota de corto y medio radio de unos 176 a unos 100 aviones
 - 1 ♥ · 2026-11-20 · NET · Destacada · aiScore 55 · Proactive · La capacidad aérea de Reino Unido cae un 1% en noviembre, según UBS, y España sube un 5%
@@ -21,23 +20,24 @@ Los criterios explícitos del editor (data/criterios.md) mandan sobre esto si se
 - 1 ♥ · 2026-11-23 · FIN · Destacada · aiScore 72 · Mundiario · El queroseno y los recortes de plazas anticipan billetes hasta un 20% más caros en 2027
 - 1 ♥ · 2026-11-24 · CUS · Destacada · aiScore 40 · CAPA · Aer Lingus lleva el wifi gratis de Starlink a Europa y prevé 29 aviones de corto radio
 - 1 ♥ · 2026-11-25 · FLT · Destacada · aiScore 70 · Simple Flying · British Airways releva a sus cuatrimotores con 18 Airbus A350-1000 y seis más pendientes
+- 1 ♥ · 2026-11-25 · REG · Destacada · aiScore 60 · Hosteltur · España suministró 152.000 toneladas de SAF en 2025, un 2,59% frente al 2% exigido por la UE
 
 ## Likes por sección (noticias · likes)
 
-- FIN: 61 noticias · 12 likes
-- STR: 88 noticias · 6 likes
-- FLT: 69 noticias · 6 likes
-- NET: 139 noticias · 5 likes
-- CUS: 42 noticias · 1 likes
+- FIN: 63 noticias · 12 likes
+- STR: 86 noticias · 6 likes
+- FLT: 70 noticias · 6 likes
+- NET: 140 noticias · 4 likes
+- CUS: 41 noticias · 1 likes
 - MRO: 112 noticias · 1 likes
-- APT: 95 noticias · 1 likes
+- APT: 98 noticias · 1 likes
 - REG: 59 noticias · 1 likes
 - TUR: 30 noticias · 1 likes
 
 ## Destacadas frente a Breves (noticias · likes)
 
-- Destacada: 300 · 34
-- Breve: 395 · 0
+- Destacada: 298 · 33
+- Breve: 401 · 0
 
 ## Con aiScore alto (70+) y ningún like tras 3 días (quizá sobrevaloradas)
 
